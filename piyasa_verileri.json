@@ -1,3092 +1,3092 @@
 {
-  "guncelleme_zamani": "2026-11-29T16:09:30.712189+03:00",
+  "guncelleme_zamani": "2026-11-30T10:02:08.409789+03:00",
   "fonlar": [
     {
       "Fon Kodu": "AAL",
       "Fon Adı": "ATA PORTFÖY PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 3.784365,
-      "Günlük Değişim (%)": 0.08
+      "Fon Fiyatı": 3.792112,
+      "Günlük Değişim (%)": 0.2
     },
     {
       "Fon Kodu": "AAV",
       "Fon Adı": "ATA PORTFÖY İKİNCİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 54.527543,
-      "Günlük Değişim (%)": 0.71
+      "Fon Fiyatı": 55.661232,
+      "Günlük Değişim (%)": 2.08
     },
     {
       "Fon Kodu": "AC4",
       "Fon Adı": "PARDUS PORTFÖY PARA PİYASASI (TL) FON",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 0.002731,
-      "Günlük Değişim (%)": 0.18
+      "Fon Fiyatı": 0.002747,
+      "Günlük Değişim (%)": 0.59
     },
     {
       "Fon Kodu": "ACC",
       "Fon Adı": "İSTANBUL PORTFÖY DÖRDÜNCÜ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 37.993895,
-      "Günlük Değişim (%)": 0.71
+      "Fon Fiyatı": 38.396727,
+      "Günlük Değişim (%)": 1.06
     },
     {
       "Fon Kodu": "ACD",
       "Fon Adı": "İSTANBUL PORTFÖY İKİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 5.476686,
-      "Günlük Değişim (%)": 0.81
+      "Fon Fiyatı": 5.524968,
+      "Günlük Değişim (%)": 0.88
     },
     {
       "Fon Kodu": "ADE",
       "Fon Adı": "AK PORTFÖY MUTLAK GETİRİ HEDEFLİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.977175,
-      "Günlük Değişim (%)": 0.62
+      "Fon Fiyatı": 0.980029,
+      "Günlük Değişim (%)": 0.29
     },
     {
       "Fon Kodu": "ADP",
       "Fon Adı": "AK PORTFÖY BIST BANKA ENDEKSİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.166691,
-      "Günlük Değişim (%)": 0.01
+      "Fon Fiyatı": 1.15503,
+      "Günlük Değişim (%)": -1.0
     },
     {
       "Fon Kodu": "AED",
       "Fon Adı": "ATA PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 103.727557,
-      "Günlük Değişim (%)": 0.51
+      "Fon Fiyatı": 105.252849,
+      "Günlük Değişim (%)": 1.47
     },
     {
       "Fon Kodu": "AES",
       "Fon Adı": "AK PORTFÖY PETROL YABANCI BYF FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 0.200535,
-      "Günlük Değişim (%)": 0.06
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "AEV",
       "Fon Adı": "ALLBATROSS PORTFÖY SANAYİ ŞİRKETLERİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.507444,
-      "Günlük Değişim (%)": 1.78
+      "Fon Fiyatı": 1.550052,
+      "Günlük Değişim (%)": 2.83
     },
     {
       "Fon Kodu": "AFA",
       "Fon Adı": "AK PORTFÖY AMERİKA YABANCI HİSSE SENEDİ FONU",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.194675,
-      "Günlük Değişim (%)": 0.04
+      "Fon Fiyatı": 1.237835,
+      "Günlük Değişim (%)": 3.61
     },
     {
       "Fon Kodu": "AFO",
       "Fon Adı": "AK PORTFÖY ALTIN FONU",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 1.173972,
-      "Günlük Değişim (%)": 0.08
+      "Fon Fiyatı": 1.189679,
+      "Günlük Değişim (%)": 1.34
     },
     {
       "Fon Kodu": "AFS",
       "Fon Adı": "AK PORTFÖY SAĞLIK SEKTÖRÜ YABANCI HİSSE SENEDİ FONU",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.401089,
-      "Günlük Değişim (%)": 0.08
+      "Fon Fiyatı": 0.402253,
+      "Günlük Değişim (%)": 0.29
     },
     {
       "Fon Kodu": "AFT",
       "Fon Adı": "AK PORTFÖY YENİ TEKNOLOJİLER YABANCI HİSSE SENEDİ FONU",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.742823,
-      "Günlük Değişim (%)": 0.22
+      "Fon Fiyatı": 0.792344,
+      "Günlük Değişim (%)": 6.67
     },
     {
       "Fon Kodu": "AFV",
       "Fon Adı": "AK PORTFÖY AVRUPA YABANCI HİSSE SENEDİ FONU",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.591582,
-      "Günlük Değişim (%)": 0.66
+      "Fon Fiyatı": 0.596781,
+      "Günlük Değişim (%)": 0.88
     },
     {
       "Fon Kodu": "AGC",
       "Fon Adı": "AK PORTFÖY İKİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 10.026303,
-      "Günlük Değişim (%)": 0.07
+      "Fon Fiyatı": 10.031255,
+      "Günlük Değişim (%)": 0.05
     },
     {
       "Fon Kodu": "AHI",
       "Fon Adı": "ATLAS PORTFÖY BİRİNCİ HİSSE SENEDİ FONU(HİSSE SENEDİ YOĞUN)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 29.902989,
-      "Günlük Değişim (%)": 1.01
+      "Fon Fiyatı": 30.406806,
+      "Günlük Değişim (%)": 1.68
     },
     {
       "Fon Kodu": "AHU",
       "Fon Adı": "ATLAS PORTFÖY BİRİNCİ ÖZEL SEKTÖR BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 11.661623,
-      "Günlük Değişim (%)": 0.06
+      "Fon Fiyatı": 11.684641,
+      "Günlük Değişim (%)": 0.2
     },
     {
       "Fon Kodu": "AHV",
       "Fon Adı": "AZİMUT PORTFÖY DENGELİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 21.503834,
-      "Günlük Değişim (%)": 0.37
+      "Fon Fiyatı": 21.477845,
+      "Günlük Değişim (%)": -0.12
     },
     {
       "Fon Kodu": "AIS",
       "Fon Adı": "AK PORTFÖY PARA PİYASASI KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 0.11831,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 0.118673,
+      "Günlük Değişim (%)": 0.31
     },
     {
       "Fon Kodu": "AK2",
       "Fon Adı": "AK PORTFÖY UZUN VADELİ BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 0.561872,
-      "Günlük Değişim (%)": -0.59
+      "Fon Fiyatı": 0.559655,
+      "Günlük Değişim (%)": -0.39
     },
     {
       "Fon Kodu": "AK3",
       "Fon Adı": "AK PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 45.431776,
-      "Günlük Değişim (%)": 1.32
+      "Fon Fiyatı": 46.192777,
+      "Günlük Değişim (%)": 1.68
     },
     {
       "Fon Kodu": "AKE",
       "Fon Adı": "AK PORTFÖY EUROBOND (AMERİKAN DOLARI) BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 0.543644,
-      "Günlük Değişim (%)": 0.08
+      "Fon Fiyatı": 0.54735,
+      "Günlük Değişim (%)": 0.68
     },
     {
       "Fon Kodu": "AKU",
       "Fon Adı": "AK PORTFÖY BIST 30 ENDEKSİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.823517,
-      "Günlük Değişim (%)": 0.64
+      "Fon Fiyatı": 0.837803,
+      "Günlük Değişim (%)": 1.73
     },
     {
       "Fon Kodu": "ALC",
       "Fon Adı": "AK PORTFÖY KAR PAYI ÖDEYEN ŞİRKETLER HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.310933,
-      "Günlük Değişim (%)": 1.13
+      "Fon Fiyatı": 0.316436,
+      "Günlük Değişim (%)": 1.77
     },
     {
       "Fon Kodu": "AN1",
       "Fon Adı": "STRATEJİ PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 87.325363,
-      "Günlük Değişim (%)": 1.25
+      "Fon Fiyatı": 89.991527,
+      "Günlük Değişim (%)": 3.05
     },
     {
       "Fon Kodu": "AOY",
       "Fon Adı": "AK PORTFÖY ALTERNATİF ENERJİ YABANCI HİSSE SENEDİ FONU",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.29923,
-      "Günlük Değişim (%)": 0.46
+      "Fon Fiyatı": 0.311747,
+      "Günlük Değişim (%)": 4.18
     },
     {
       "Fon Kodu": "APJ",
       "Fon Adı": "AK PORTFÖY BIST ŞİRKETLERİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 5.9837,
-      "Günlük Değişim (%)": 0.92
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "APT",
       "Fon Adı": "AK PORTFÖY ORTA VADELI BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 0.171223,
-      "Günlük Değişim (%)": -0.49
+      "Fon Fiyatı": 0.170132,
+      "Günlük Değişim (%)": -0.64
     },
     {
       "Fon Kodu": "ARE",
       "Fon Adı": "İSTANBUL PORTFÖY YABANCI HİSSE SENEDİ FONU",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.252573,
-      "Günlük Değişim (%)": 0.04
+      "Fon Fiyatı": 0.259129,
+      "Günlük Değişim (%)": 2.6
     },
     {
       "Fon Kodu": "ARL",
       "Fon Adı": "AK PORTFÖY BİRİNCİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 17.888019,
-      "Günlük Değişim (%)": 0.12
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "ARM",
       "Fon Adı": "AK PORTFÖY İKİNCİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 20.174097,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "ASJ",
       "Fon Adı": "AKTİF PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 3.393116,
-      "Günlük Değişim (%)": 1.04
+      "Fon Fiyatı": 3.457578,
+      "Günlük Değişim (%)": 1.9
     },
     {
       "Fon Kodu": "ATJ",
       "Fon Adı": "AZİMUT PORTFÖY İKİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 20.090777,
-      "Günlük Değişim (%)": 1.02
+      "Fon Fiyatı": 20.511387,
+      "Günlük Değişim (%)": 2.09
     },
     {
       "Fon Kodu": "AU1",
       "Fon Adı": "A1 CAPİTAL PORTFÖY ALTIN FONU",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 1.051126,
-      "Günlük Değişim (%)": -0.32
+      "Fon Fiyatı": 1.06882,
+      "Günlük Değişim (%)": 1.68
     },
     {
       "Fon Kodu": "AYA",
       "Fon Adı": "ATA PORTFÖY KAR PAYI ÖDEYEN HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 15.044062,
-      "Günlük Değişim (%)": 0.97
+      "Fon Fiyatı": 15.380958,
+      "Günlük Değişim (%)": 2.24
     },
     {
       "Fon Kodu": "AYR",
       "Fon Adı": "AK PORTFÖY ÖZEL SEKTÖR BORÇLANMA ARAÇLARI (TL) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 0.152189,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 0.152663,
+      "Günlük Değişim (%)": 0.31
     },
     {
       "Fon Kodu": "BAG",
       "Fon Adı": "BULLS PORTFÖY ATAK DEĞIŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.028822,
-      "Günlük Değişim (%)": 0.04
+      "Fon Fiyatı": 1.031442,
+      "Günlük Değişim (%)": 0.25
     },
     {
       "Fon Kodu": "BBF",
       "Fon Adı": "PARDUS PORTFÖY BİRİNCİ BORÇLANMA ARAÇLARI (TL) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 3.574523,
-      "Günlük Değişim (%)": 0.06
+      "Fon Fiyatı": 3.57095,
+      "Günlük Değişim (%)": -0.1
     },
     {
       "Fon Kodu": "BBP",
       "Fon Adı": "ALLBATROSS PORTFÖY BİRİNCİ BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 2.411659,
-      "Günlük Değişim (%)": -0.21
+      "Fon Fiyatı": 2.404644,
+      "Günlük Değişim (%)": -0.29
     },
     {
       "Fon Kodu": "BCK",
       "Fon Adı": "DENİZ PORTFÖY BLOCKCHAİN VE FINTECH TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.702472,
-      "Günlük Değişim (%)": 0.89
+      "Fon Fiyatı": 1.758196,
+      "Günlük Değişim (%)": 3.27
     },
     {
       "Fon Kodu": "BCO",
       "Fon Adı": "BULLS PORTFÖY ÇOKLU VARLIK KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.705648,
-      "Günlük Değişim (%)": 1.42
+      "Fon Fiyatı": 1.730694,
+      "Günlük Değişim (%)": 1.47
     },
     {
       "Fon Kodu": "BDS",
       "Fon Adı": "PARDUS PORTFÖY BIST 30 DIŞI ŞİRKETLER HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.602123,
-      "Günlük Değişim (%)": 0.45
+      "Fon Fiyatı": 1.616345,
+      "Günlük Değişim (%)": 0.89
     },
     {
       "Fon Kodu": "BDY",
       "Fon Adı": "AK PORTFÖY BIST 100 DIŞI ŞİRKETLER HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.343187,
-      "Günlük Değişim (%)": 0.69
+      "Fon Fiyatı": 1.357511,
+      "Günlük Değişim (%)": 1.07
     },
     {
       "Fon Kodu": "BFE",
       "Fon Adı": "ALLBATROSS PORTFÖY BİRİNCİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 1.634873,
-      "Günlük Değişim (%)": 1.07
+      "Fon Fiyatı": 1.640774,
+      "Günlük Değişim (%)": 0.36
     },
     {
       "Fon Kodu": "BFS",
       "Fon Adı": "BULLS PORTFÖY EMTİA FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 0.984627,
-      "Günlük Değişim (%)": 1.43
+      "Fon Fiyatı": 1.001285,
+      "Günlük Değişim (%)": 1.69
     },
     {
       "Fon Kodu": "BFT",
       "Fon Adı": "AZİMUT PORTFÖY BANKA VE FİNANS SEKTÖRÜ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.077604,
-      "Günlük Değişim (%)": 0.39
+      "Fon Fiyatı": 1.062428,
+      "Günlük Değişim (%)": -1.41
     },
     {
       "Fon Kodu": "BGP",
       "Fon Adı": "AK PORTFÖY ÜÇÜNCÜ PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 7.194779,
-      "Günlük Değişim (%)": 0.07
+      "Fon Fiyatı": 7.211851,
+      "Günlük Değişim (%)": 0.24
     },
     {
       "Fon Kodu": "BHA",
       "Fon Adı": "BULLS PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.504456,
-      "Günlük Değişim (%)": 0.22
+      "Fon Fiyatı": 1.536326,
+      "Günlük Değişim (%)": 2.12
     },
     {
       "Fon Kodu": "BHF",
       "Fon Adı": "PARDUS PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 3.097062,
-      "Günlük Değişim (%)": 0.18
+      "Fon Fiyatı": 3.130724,
+      "Günlük Değişim (%)": 1.09
     },
     {
       "Fon Kodu": "BID",
       "Fon Adı": "QNB PORTFÖY BIST 100 DIŞI ŞİRKETLER HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 2.341177,
-      "Günlük Değişim (%)": 0.75
+      "Fon Fiyatı": 2.37578,
+      "Günlük Değişim (%)": 1.48
     },
     {
       "Fon Kodu": "BIG",
       "Fon Adı": "YAPI KREDİ PORTFÖY ÜÇÜNCÜ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.18418,
-      "Günlük Değişim (%)": 0.44
+      "Fon Fiyatı": 1.195751,
+      "Günlük Değişim (%)": 0.98
     },
     {
       "Fon Kodu": "BIH",
       "Fon Adı": "PARDUS PORTFÖY BİRİNCİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 8.753521,
-      "Günlük Değişim (%)": 0.36
+      "Fon Fiyatı": 8.790999,
+      "Günlük Değişim (%)": 0.43
     },
     {
       "Fon Kodu": "BIO",
       "Fon Adı": "İŞ PORTFÖY SÜRDÜRÜLEBİLİRLİK HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.94592,
-      "Günlük Değişim (%)": 0.39
+      "Fon Fiyatı": 1.966313,
+      "Günlük Değişim (%)": 1.05
     },
     {
       "Fon Kodu": "BIY",
       "Fon Adı": "AZİMUT PORTFÖY BIST 100 DIŞI ŞİRKETLER HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.734521,
-      "Günlük Değişim (%)": 0.09
+      "Fon Fiyatı": 0.776418,
+      "Günlük Değişim (%)": 5.7
     },
     {
       "Fon Kodu": "BLT",
       "Fon Adı": "BULLS PORTFÖY ALTIN FONU",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 1.648953,
-      "Günlük Değişim (%)": -0.34
+      "Fon Fiyatı": 1.677067,
+      "Günlük Değişim (%)": 1.7
     },
     {
       "Fon Kodu": "BOL",
       "Fon Adı": "AKTİF PORTFÖY BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 1.831696,
-      "Günlük Değişim (%)": -0.36
+      "Fon Fiyatı": 1.825665,
+      "Günlük Değişim (%)": -0.33
     },
     {
       "Fon Kodu": "BON",
       "Fon Adı": "A1 CAPİTAL PORTFÖY BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 1.517848,
-      "Günlük Değişim (%)": -0.17
+      "Fon Fiyatı": 1.512982,
+      "Günlük Değişim (%)": -0.32
     },
     {
       "Fon Kodu": "BPZ",
       "Fon Adı": "BULLS PORTFÖY PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 0.001634,
-      "Günlük Değişim (%)": 0.12
+      "Fon Fiyatı": 0.001641,
+      "Günlük Değişim (%)": 0.43
     },
     {
       "Fon Kodu": "BRF",
       "Fon Adı": "DENİZ PORTFÖY BİRİNCİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 1.439191,
-      "Günlük Değişim (%)": 1.12
+      "Fon Fiyatı": 1.470092,
+      "Günlük Değişim (%)": 2.15
     },
     {
       "Fon Kodu": "BRR",
       "Fon Adı": "AK PORTFÖY İKİNCİ KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 1.828072,
-      "Günlük Değişim (%)": -0.11
+      "Fon Fiyatı": 1.825603,
+      "Günlük Değişim (%)": -0.14
     },
     {
       "Fon Kodu": "BTE",
       "Fon Adı": "BV PORTFÖY OYUN VE TEKNOLOJİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 4.799056,
-      "Günlük Değişim (%)": 0.58
+      "Fon Fiyatı": 4.788469,
+      "Günlük Değişim (%)": -0.22
     },
     {
       "Fon Kodu": "BTK",
       "Fon Adı": "BV PORTFÖY TEKNOLOJİ KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.437828,
-      "Günlük Değişim (%)": 2.13
+      "Fon Fiyatı": 1.475183,
+      "Günlük Değişim (%)": 2.6
     },
     {
       "Fon Kodu": "BTZ",
       "Fon Adı": "ATLAS PORTFÖY BIST 30 DIŞI ŞİRKETLER HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.993745,
-      "Günlük Değişim (%)": 0.82
+      "Fon Fiyatı": 1.00824,
+      "Günlük Değişim (%)": 1.46
     },
     {
       "Fon Kodu": "BUB",
       "Fon Adı": "BULLS PORTFÖY BİRİNCİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 1.129511,
-      "Günlük Değişim (%)": 0.2
+      "Fon Fiyatı": 1.12928,
+      "Günlük Değişim (%)": -0.02
     },
     {
       "Fon Kodu": "BUY",
       "Fon Adı": "AK PORTFÖY BÜYÜYEN ŞİRKETLER HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.401883,
-      "Günlük Değişim (%)": 1.21
+      "Fon Fiyatı": 1.430214,
+      "Günlük Değişim (%)": 2.02
     },
     {
       "Fon Kodu": "BV1",
       "Fon Adı": "BV PORTFÖY BİRİNCİ HİSSE SENEDİ (TL) FON (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.269369,
-      "Günlük Değişim (%)": -0.1
+      "Fon Fiyatı": 1.267974,
+      "Günlük Değişim (%)": -0.11
     },
     {
       "Fon Kodu": "BVD",
       "Fon Adı": "BV PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.235727,
-      "Günlük Değişim (%)": -7.64
+      "Fon Fiyatı": 1.242088,
+      "Günlük Değişim (%)": 0.51
     },
     {
       "Fon Kodu": "BVF",
       "Fon Adı": "BV PORTFÖY PARA PİYASASI (TL) FON",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 1.153925,
-      "Günlük Değişim (%)": 0.14
+      "Fon Fiyatı": 1.16855,
+      "Günlük Değişim (%)": 1.27
     },
     {
       "Fon Kodu": "BVV",
       "Fon Adı": "BV PORTFÖY TEKNOLOJİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 2.788544,
-      "Günlük Değişim (%)": -3.92
+      "Fon Fiyatı": 2.84332,
+      "Günlük Değişim (%)": 1.96
     },
     {
       "Fon Kodu": "CFO",
       "Fon Adı": "ROTA PORTFÖY İKİNCİ PARA PİYASASI FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 2.769872,
-      "Günlük Değişim (%)": 0.08
+      "Fon Fiyatı": 2.776631,
+      "Günlük Değişim (%)": 0.24
     },
     {
       "Fon Kodu": "CKF",
       "Fon Adı": "ALBARAKA PORTFÖY ÇOKLU VARLIK KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.840128,
-      "Günlük Değişim (%)": 0.67
+      "Fon Fiyatı": 1.886111,
+      "Günlük Değişim (%)": 2.5
     },
     {
       "Fon Kodu": "CKL",
       "Fon Adı": "YAPI KREDİ PORTFÖY ÇOKLU VARLIK DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.423727,
-      "Günlük Değişim (%)": -0.33
+      "Fon Fiyatı": 1.423753,
+      "Günlük Değişim (%)": 0.0
     },
     {
       "Fon Kodu": "CPT",
       "Fon Adı": "ROTA PORTFÖY ÇİP TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 3.071779,
-      "Günlük Değişim (%)": 4.21
+      "Fon Fiyatı": 3.126195,
+      "Günlük Değişim (%)": 1.77
     },
     {
       "Fon Kodu": "CPU",
       "Fon Adı": "AKTİF PORTFÖY TEKNOLOJİ KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 3.396678,
-      "Günlük Değişim (%)": 1.23
+      "Fon Fiyatı": 3.517581,
+      "Günlük Değişim (%)": 3.56
     },
     {
       "Fon Kodu": "CVK",
       "Fon Adı": "INVEO PORTFÖY ÇOKLU VARLIK KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 5.462969,
-      "Günlük Değişim (%)": 0.23
+      "Fon Fiyatı": 5.497048,
+      "Günlük Değişim (%)": 0.62
     },
     {
       "Fon Kodu": "CVL",
       "Fon Adı": "A1 CAPİTAL PORTFÖY ÇOKLU VARLIK KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.552391,
-      "Günlük Değişim (%)": 0.27
+      "Fon Fiyatı": 1.557041,
+      "Günlük Değişim (%)": 0.3
     },
     {
       "Fon Kodu": "DAH",
       "Fon Adı": "DENİZ PORTFÖY HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 2.941142,
-      "Günlük Değişim (%)": 0.98
+      "Fon Fiyatı": 2.994948,
+      "Günlük Değişim (%)": 1.83
     },
     {
       "Fon Kodu": "DBA",
       "Fon Adı": "DENİZ PORTFÖY ALTIN FONU",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 0.666246,
-      "Günlük Değişim (%)": 0.25
+      "Fon Fiyatı": 0.674355,
+      "Günlük Değişim (%)": 1.22
     },
     {
       "Fon Kodu": "DBB",
       "Fon Adı": "DENİZ PORTFÖY BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 0.121204,
-      "Günlük Değişim (%)": -0.38
+      "Fon Fiyatı": 0.120399,
+      "Günlük Değişim (%)": -0.66
     },
     {
       "Fon Kodu": "DBH",
       "Fon Adı": "DENİZ PORTFÖY EUROBOND (DÖVİZ) BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 0.397425,
-      "Günlük Değişim (%)": 0.09
+      "Fon Fiyatı": 0.398974,
+      "Günlük Değişim (%)": 0.39
     },
     {
       "Fon Kodu": "DBK",
       "Fon Adı": "DENİZ PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 0.132471,
-      "Günlük Değişim (%)": -0.01
+      "Fon Fiyatı": 0.132542,
+      "Günlük Değişim (%)": 0.05
     },
     {
       "Fon Kodu": "DBP",
       "Fon Adı": "DENİZ PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.510407,
-      "Günlük Değişim (%)": -0.09
+      "Fon Fiyatı": 0.51255,
+      "Günlük Değişim (%)": 0.42
     },
     {
       "Fon Kodu": "DBZ",
       "Fon Adı": "DENİZ PORTFÖY ÖZEL SEKTÖR BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 0.152147,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 0.152612,
+      "Günlük Değişim (%)": 0.31
     },
     {
       "Fon Kodu": "DFC",
       "Fon Adı": "DENİZ PORTFÖY TARIM VE GIDA DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 2.958786,
-      "Günlük Değişim (%)": 2.1
+      "Fon Fiyatı": 2.997622,
+      "Günlük Değişim (%)": 1.31
     },
     {
       "Fon Kodu": "DGF",
       "Fon Adı": "A1 CAPİTAL PORTFÖY DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.63005,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 1.634842,
+      "Günlük Değişim (%)": 0.29
     },
     {
       "Fon Kodu": "DHJ",
       "Fon Adı": "DENİZ PORTFÖY TEKNOLOJİ ŞİRKETLERİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 4.632509,
-      "Günlük Değişim (%)": 1.11
+      "Fon Fiyatı": 4.736425,
+      "Günlük Değişim (%)": 2.24
     },
     {
       "Fon Kodu": "DHM",
       "Fon Adı": "DENİZ PORTFÖY ESG-SÜRDÜRÜLEBİLİRLİK FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 4.798627,
-      "Günlük Değişim (%)": 0.83
+      "Fon Fiyatı": 4.893517,
+      "Günlük Değişim (%)": 1.98
     },
     {
       "Fon Kodu": "DHT",
       "Fon Adı": "DENİZ PORTFÖY HAVACILIK VE SAVUNMA TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.060401,
-      "Günlük Değişim (%)": 1.22
+      "Fon Fiyatı": 1.087777,
+      "Günlük Değişim (%)": 2.58
     },
     {
       "Fon Kodu": "DID",
       "Fon Adı": "DENİZ PORTFÖY İKİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.388049,
-      "Günlük Değişim (%)": 0.69
+      "Fon Fiyatı": 1.407684,
+      "Günlük Değişim (%)": 1.41
     },
     {
       "Fon Kodu": "DKH",
       "Fon Adı": "DENİZ PORTFÖY KATILIM HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 3.02074,
-      "Günlük Değişim (%)": 1.29
+      "Fon Fiyatı": 3.08086,
+      "Günlük Değişim (%)": 1.99
     },
     {
       "Fon Kodu": "DL2",
       "Fon Adı": "DENİZ PORTFÖY İKİNCİ PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 2.723833,
-      "Günlük Değişim (%)": 0.04
+      "Fon Fiyatı": 2.727896,
+      "Günlük Değişim (%)": 0.15
     },
     {
       "Fon Kodu": "DLD",
       "Fon Adı": "DENİZ PORTFÖY SÜRDÜRÜLEBİLİRLİK HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 6.793806,
-      "Günlük Değişim (%)": 0.77
+      "Fon Fiyatı": 6.910281,
+      "Günlük Değişim (%)": 1.71
     },
     {
       "Fon Kodu": "DLY",
       "Fon Adı": "DENİZ PORTFÖY PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 6.667382,
-      "Günlük Değişim (%)": 0.04
+      "Fon Fiyatı": 6.680145,
+      "Günlük Değişim (%)": 0.19
     },
     {
       "Fon Kodu": "DMG",
       "Fon Adı": "DENİZ PORTFÖY GÜMÜŞ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 4.658422,
-      "Günlük Değişim (%)": 2.99
+      "Fon Fiyatı": 4.965101,
+      "Günlük Değişim (%)": 6.58
     },
     {
       "Fon Kodu": "DNF",
       "Fon Adı": "A1 CAPİTAL PORTFÖY DİNAMİK FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 1.470842,
-      "Günlük Değişim (%)": 0.06
+      "Fon Fiyatı": 1.470576,
+      "Günlük Değişim (%)": -0.02
     },
     {
       "Fon Kodu": "DPK",
       "Fon Adı": "DENİZ PORTFÖY KİRA SERTİFİKALARI KATILIM (TL) FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 9.464746,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 9.492618,
+      "Günlük Değişim (%)": 0.29
     },
     {
       "Fon Kodu": "DPT",
       "Fon Adı": "DENİZ PORTFÖY BİST TEMETTÜ 25 ENDEKSİ HİSSE SENEDİ FONU ( HİSSE SENEDİ YOĞUN FON )",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 15.622051,
-      "Günlük Değişim (%)": 1.11
+      "Fon Fiyatı": 15.876126,
+      "Günlük Değişim (%)": 1.63
     },
     {
       "Fon Kodu": "DRT",
       "Fon Adı": "DENİZ PORTFÖY ROBOTİK TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.978351,
-      "Günlük Değişim (%)": 0.92
+      "Fon Fiyatı": 1.015213,
+      "Günlük Değişim (%)": 3.77
     },
     {
       "Fon Kodu": "DSP",
       "Fon Adı": "DENİZ PORTFÖY DENGELİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 14.371439,
-      "Günlük Değişim (%)": 0.21
+      "Fon Fiyatı": 14.37301,
+      "Günlük Değişim (%)": 0.01
     },
     {
       "Fon Kodu": "DTH",
       "Fon Adı": "EMAA BLUE PORTFÖY DÖNÜŞÜM TEKNOLOJİLERİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.004971,
-      "Günlük Değişim (%)": 1.03
+      "Fon Fiyatı": 1.025233,
+      "Günlük Değişim (%)": 2.02
     },
     {
       "Fon Kodu": "DTL",
       "Fon Adı": "DENİZ PORTFÖY BIST 100 DIŞI ŞİRKETLER HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 3.067784,
-      "Günlük Değişim (%)": 1.17
+      "Fon Fiyatı": 3.106536,
+      "Günlük Değişim (%)": 1.26
     },
     {
       "Fon Kodu": "DTM",
       "Fon Adı": "DENİZ PORTFÖY TEMETTÜ ÖDEYEN ŞİRKETLER DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.380184,
-      "Günlük Değişim (%)": 1.0
+      "Fon Fiyatı": 1.398561,
+      "Günlük Değişim (%)": 1.33
     },
     {
       "Fon Kodu": "DTZ",
       "Fon Adı": "AK PORTFÖY ROBOTİK TEKNOLOJİLER DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 4.271914,
-      "Günlük Değişim (%)": 0.27
+      "Fon Fiyatı": 4.427124,
+      "Günlük Değişim (%)": 3.63
     },
     {
       "Fon Kodu": "DUV",
       "Fon Adı": "DENİZ PORTFÖY UZUN VADELİ BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 1.345008,
-      "Günlük Değişim (%)": -0.8
+      "Fon Fiyatı": 1.335375,
+      "Günlük Değişim (%)": -0.72
     },
     {
       "Fon Kodu": "DVT",
       "Fon Adı": "DENİZ PORTFÖY METAVERSE VE DİJİTAL YAŞAM TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 8.310665,
-      "Günlük Değişim (%)": 0.98
+      "Fon Fiyatı": 8.612761,
+      "Günlük Değişim (%)": 3.64
     },
     {
       "Fon Kodu": "DXP",
       "Fon Adı": "DENİZ PORTFÖY İHRACATÇI ŞİRKETLER HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.562332,
-      "Günlük Değişim (%)": 1.48
+      "Fon Fiyatı": 1.602337,
+      "Günlük Değişim (%)": 2.56
     },
     {
       "Fon Kodu": "DYN",
       "Fon Adı": "DENİZ PORTFÖY ELEKTRİKLİ VE OTONOM ARAÇ TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 3.869219,
-      "Günlük Değişim (%)": 1.07
+      "Fon Fiyatı": 3.986894,
+      "Günlük Değişim (%)": 3.04
     },
     {
       "Fon Kodu": "DZE",
       "Fon Adı": "DENİZ PORTFÖY BIST 100 ENDEKSİ HİSSE SENEDİ FONU(HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.799178,
-      "Günlük Değişim (%)": 0.82
+      "Fon Fiyatı": 0.815313,
+      "Günlük Değişim (%)": 2.02
     },
     {
       "Fon Kodu": "EBD",
       "Fon Adı": "GLOBAL MD PORTFÖY İKİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.241989,
-      "Günlük Değişim (%)": 1.31
+      "Fon Fiyatı": 0.245567,
+      "Günlük Değişim (%)": 1.48
     },
     {
       "Fon Kodu": "EC2",
       "Fon Adı": "GLOBAL MD PORTFÖY BİRİNCİ HİSSE SENEDİ FONU(HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 66.002631,
-      "Günlük Değişim (%)": 0.69
+      "Fon Fiyatı": 67.0164,
+      "Günlük Değişim (%)": 1.54
     },
     {
       "Fon Kodu": "ECA",
       "Fon Adı": "GLOBAL MD PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.77281,
-      "Günlük Değişim (%)": 0.48
+      "Fon Fiyatı": 1.810959,
+      "Günlük Değişim (%)": 2.15
     },
     {
       "Fon Kodu": "EDU",
       "Fon Adı": "İŞ PORTFÖY TEV EĞİTİME DESTEK DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 3.554355,
-      "Günlük Değişim (%)": 0.61
+      "Fon Fiyatı": 3.609586,
+      "Günlük Değişim (%)": 1.55
     },
     {
       "Fon Kodu": "EIB",
       "Fon Adı": "ASTRA PORTFÖY DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.705833,
-      "Günlük Değişim (%)": 0.07
+      "Fon Fiyatı": 0.707273,
+      "Günlük Değişim (%)": 0.2
     },
     {
       "Fon Kodu": "EID",
       "Fon Adı": "ASTRA PORTFÖY HİSSE SENEDİ FONU (HİSSE YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.571824,
-      "Günlük Değişim (%)": 0.78
+      "Fon Fiyatı": 1.591824,
+      "Günlük Değişim (%)": 1.27
     },
     {
       "Fon Kodu": "EIL",
       "Fon Adı": "ASTRA PORTFÖY PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 5.817325,
-      "Günlük Değişim (%)": 0.02
+      "Fon Fiyatı": 5.82377,
+      "Günlük Değişim (%)": 0.11
     },
     {
       "Fon Kodu": "EKF",
       "Fon Adı": "ASTRA PORTFÖY KİRA SERTİFİKASI KATILIM (TL) FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 0.127302,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 0.127684,
+      "Günlük Değişim (%)": 0.3
     },
     {
       "Fon Kodu": "ELZ",
       "Fon Adı": "ASTRA PORTFÖY KATILIM HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 10.589867,
-      "Günlük Değişim (%)": 1.26
+      "Fon Fiyatı": 10.790683,
+      "Günlük Değişim (%)": 1.9
     },
     {
       "Fon Kodu": "EML",
       "Fon Adı": "AK PORTFÖY EMLAK SEKTÖRÜ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.16429,
-      "Günlük Değişim (%)": 0.09
+      "Fon Fiyatı": 1.176794,
+      "Günlük Değişim (%)": 1.07
     },
     {
       "Fon Kodu": "ENJ",
       "Fon Adı": "AKTİF PORTFÖY ENERJİ ŞİRKETLERİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.045103,
-      "Günlük Değişim (%)": 0.49
+      "Fon Fiyatı": 1.067036,
+      "Günlük Değişim (%)": 2.1
     },
     {
       "Fon Kodu": "EPA",
       "Fon Adı": "EMAA BLUE PORTFÖY PARA PİYASASI KATILIM (TL) FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.51457,
-      "Günlük Değişim (%)": 0.09
+      "Fon Fiyatı": 1.519012,
+      "Günlük Değişim (%)": 0.29
     },
     {
       "Fon Kodu": "EPI",
       "Fon Adı": "EMAA BLUE PORTFÖY İNŞAAT SEKTÖRÜ KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 0.941525,
-      "Günlük Değişim (%)": 1.18
+      "Fon Fiyatı": 0.951142,
+      "Günlük Değişim (%)": 1.02
     },
     {
       "Fon Kodu": "EPK",
       "Fon Adı": "EMAA BLUE PORTFÖY KIYMETLİ MADENLER KATILIM FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 1.067033,
-      "Günlük Değişim (%)": 1.42
+      "Fon Fiyatı": 1.116587,
+      "Günlük Değişim (%)": 4.64
     },
     {
       "Fon Kodu": "EPT",
       "Fon Adı": "EMAA BLUE PORTFÖY PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 1.47014,
-      "Günlük Değişim (%)": 0.07
+      "Fon Fiyatı": 1.473346,
+      "Günlük Değişim (%)": 0.22
     },
     {
       "Fon Kodu": "EVM",
       "Fon Adı": "DENİZ PORTFÖY ENERJİ VE MADENCİLİK SEKTÖRÜ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.980203,
-      "Günlük Değişim (%)": 1.2
+      "Fon Fiyatı": 1.001251,
+      "Günlük Değişim (%)": 2.15
     },
     {
       "Fon Kodu": "EYT",
       "Fon Adı": "AKTİF PORTFÖY İKİNCİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
       "Fon Fiyatı": 2.911558,
-      "Günlük Değişim (%)": 0.74
+      "Günlük Değişim (%)": 0.0
     },
     {
       "Fon Kodu": "FAK",
       "Fon Adı": "FONMAP PORTFÖY ALTIN KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.177573,
-      "Günlük Değişim (%)": 0.89
+      "Fon Fiyatı": 1.19341,
+      "Günlük Değişim (%)": 1.34
     },
     {
       "Fon Kodu": "FAL",
       "Fon Adı": "ONE PORTFÖY ALTIN FONU",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 1.096349,
-      "Günlük Değişim (%)": 0.36
+      "Fon Fiyatı": 1.111154,
+      "Günlük Değişim (%)": 1.35
     },
     {
       "Fon Kodu": "FBC",
       "Fon Adı": "ONE PORTFÖY KAR PAYI ÖDEYEN KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.478664,
-      "Günlük Değişim (%)": 1.69
+      "Fon Fiyatı": 1.493437,
+      "Günlük Değişim (%)": 1.0
     },
     {
       "Fon Kodu": "FCK",
       "Fon Adı": "ONE PORTFÖY ÇOKLU VARLIK KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.504158,
-      "Günlük Değişim (%)": 1.44
+      "Fon Fiyatı": 1.536893,
+      "Günlük Değişim (%)": 2.18
     },
     {
       "Fon Kodu": "FD1",
       "Fon Adı": "ONE PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.856412,
-      "Günlük Değişim (%)": -0.38
+      "Fon Fiyatı": 1.862626,
+      "Günlük Değişim (%)": 0.33
     },
     {
       "Fon Kodu": "FDG",
       "Fon Adı": "FONMAP PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 2.656258,
-      "Günlük Değişim (%)": -0.01
+      "Fon Fiyatı": 2.655766,
+      "Günlük Değişim (%)": -0.02
     },
     {
       "Fon Kodu": "FFH",
       "Fon Adı": "QNB PORTFÖY ÇOKLU VARLIK KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 8.784149,
-      "Günlük Değişim (%)": 0.61
+      "Fon Fiyatı": 8.869883,
+      "Günlük Değişim (%)": 0.98
     },
     {
       "Fon Kodu": "FFP",
       "Fon Adı": "QNB PORTFÖY FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 7.689978,
-      "Günlük Değişim (%)": 0.27
+      "Fon Fiyatı": 7.743472,
+      "Günlük Değişim (%)": 0.7
     },
     {
       "Fon Kodu": "FI3",
       "Fon Adı": "QNB PORTFÖY BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 851.308687,
-      "Günlük Değişim (%)": -0.26
+      "Fon Fiyatı": 844.853318,
+      "Günlük Değişim (%)": -0.76
     },
     {
       "Fon Kodu": "FIB",
       "Fon Adı": "FİBA PORTFÖY ALTIN FONU",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 0.447889,
-      "Günlük Değişim (%)": 0.54
+      "Fon Fiyatı": 0.452888,
+      "Günlük Değişim (%)": 1.12
     },
     {
       "Fon Kodu": "FID",
       "Fon Adı": "FİBA PORTFÖY ÇOKLU VARLIK İKİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.930435,
-      "Günlük Değişim (%)": 0.26
+      "Fon Fiyatı": 0.942654,
+      "Günlük Değişim (%)": 1.31
     },
     {
       "Fon Kodu": "FIL",
       "Fon Adı": "FİBA PORTFÖY PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 0.408508,
-      "Günlük Değişim (%)": 0.05
+      "Fon Fiyatı": 0.409518,
+      "Günlük Değişim (%)": 0.25
     },
     {
       "Fon Kodu": "FIT",
       "Fon Adı": "FİBA PORTFÖY BORÇLANMA ARAÇLARI (TL) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 0.23742,
-      "Günlük Değişim (%)": -0.77
+      "Fon Fiyatı": 0.235667,
+      "Günlük Değişim (%)": -0.74
     },
     {
       "Fon Kodu": "FLY",
       "Fon Adı": "AKTİF PORTFÖY HAVACILIK VE SAVUNMA TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
       "Fon Fiyatı": 1.37908,
-      "Günlük Değişim (%)": 1.4
+      "Günlük Değişim (%)": 0.0
     },
     {
       "Fon Kodu": "FNO",
       "Fon Adı": "QNB PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.211639,
-      "Günlük Değişim (%)": 0.17
+      "Fon Fiyatı": 0.212125,
+      "Günlük Değişim (%)": 0.23
     },
     {
       "Fon Kodu": "FPE",
       "Fon Adı": "FİBA PORTFÖY EUROBOND BORÇLANMA ARAÇLARI (DÖVİZ) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 78.166968,
-      "Günlük Değişim (%)": 0.2
+      "Fon Fiyatı": 78.793197,
+      "Günlük Değişim (%)": 0.8
     },
     {
       "Fon Kodu": "FPH",
       "Fon Adı": "FİBA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 29.851467,
-      "Günlük Değişim (%)": 0.81
+      "Fon Fiyatı": 30.356239,
+      "Günlük Değişim (%)": 1.69
     },
     {
       "Fon Kodu": "FPI",
       "Fon Adı": "FONMAP PORTFÖY BİRİNCİ PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 2.902112,
-      "Günlük Değişim (%)": 0.07
+      "Fon Fiyatı": 2.909341,
+      "Günlük Değişim (%)": 0.25
     },
     {
       "Fon Kodu": "FPK",
       "Fon Adı": "FİBA PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 0.107121,
-      "Günlük Değişim (%)": -0.15
+      "Fon Fiyatı": 0.107099,
+      "Günlük Değişim (%)": -0.02
     },
     {
       "Fon Kodu": "FSK",
       "Fon Adı": "QNB PORTFÖY İKİNCİ PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 6.719367,
-      "Günlük Değişim (%)": 0.06
+      "Fon Fiyatı": 6.732444,
+      "Günlük Değişim (%)": 0.19
     },
     {
       "Fon Kodu": "FSU",
       "Fon Adı": "TERA PORTFÖY FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 1.081481,
-      "Günlük Değişim (%)": 0.28
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "FTL",
       "Fon Adı": "ONE PORTFÖY PARA PİYASASI KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.684178,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 1.689447,
+      "Günlük Değişim (%)": 0.31
     },
     {
       "Fon Kodu": "FUA",
       "Fon Adı": "AK PORTFÖY İHRACATÇI ŞİRKETLER HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 4.416961,
-      "Günlük Değişim (%)": 1.6
+      "Fon Fiyatı": 4.524643,
+      "Günlük Değişim (%)": 2.44
     },
     {
       "Fon Kodu": "FUB",
       "Fon Adı": "QNB PORTFÖY EUROBOND (DÖVİZ) BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 0.777198,
-      "Günlük Değişim (%)": 0.21
+      "Fon Fiyatı": 0.782842,
+      "Günlük Değişim (%)": 0.73
     },
     {
       "Fon Kodu": "FYD",
       "Fon Adı": "QNB PORTFÖY BİRİNCİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 10.072471,
-      "Günlük Değişim (%)": 0.73
+      "Fon Fiyatı": 10.262918,
+      "Günlük Değişim (%)": 1.89
     },
     {
       "Fon Kodu": "FYO",
       "Fon Adı": "QNB PORTFÖY ÖZEL SEKTÖR BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 1.282392,
-      "Günlük Değişim (%)": 0.11
+      "Fon Fiyatı": 1.286429,
+      "Günlük Değişim (%)": 0.31
     },
     {
       "Fon Kodu": "FZJ",
       "Fon Adı": "FİBA PORTFÖY BİRİNCİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 5.581302,
-      "Günlük Değişim (%)": 0.25
+      "Fon Fiyatı": 5.575427,
+      "Günlük Değişim (%)": -0.11
     },
     {
       "Fon Kodu": "GA1",
       "Fon Adı": "GARANTİ PORTFÖY BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 2.133496,
-      "Günlük Değişim (%)": -0.35
+      "Fon Fiyatı": 2.113987,
+      "Günlük Değişim (%)": -0.91
     },
     {
       "Fon Kodu": "GAE",
       "Fon Adı": "GARANTİ PORTFÖY BİST30 ENDEKSİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.376941,
-      "Günlük Değişim (%)": 0.77
+      "Fon Fiyatı": 0.385234,
+      "Günlük Değişim (%)": 2.2
     },
     {
       "Fon Kodu": "GAF",
       "Fon Adı": "INVEO PORTFÖY BİRİNCİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.42259,
-      "Günlük Değişim (%)": 0.93
+      "Fon Fiyatı": 1.450205,
+      "Günlük Değişim (%)": 1.94
     },
     {
       "Fon Kodu": "GAH",
       "Fon Adı": "GARANTİ PORTFÖY MUTLAK GETİRİ HEDEFLİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 12.655256,
-      "Günlük Değişim (%)": 0.23
+      "Fon Fiyatı": 12.658206,
+      "Günlük Değişim (%)": 0.02
     },
     {
       "Fon Kodu": "GBC",
       "Fon Adı": "AZİMUT PORTFÖY YABANCI HİSSE SENEDİ FONU",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.282583,
-      "Günlük Değişim (%)": 0.03
+      "Fon Fiyatı": 0.291565,
+      "Günlük Değişim (%)": 3.18
     },
     {
       "Fon Kodu": "GBG",
       "Fon Adı": "INVEO PORTFÖY G-20 ÜLKELERİ YABANCI HİSSE SENEDİ FONU",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.539314,
-      "Günlük Değişim (%)": 1.97
+      "Fon Fiyatı": 0.548776,
+      "Günlük Değişim (%)": 1.75
     },
     {
       "Fon Kodu": "GBL",
       "Fon Adı": "AZİMUT PYŞ KISA VADELİ BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 0.947785,
-      "Günlük Değişim (%)": 0.08
+      "Fon Fiyatı": 0.949862,
+      "Günlük Değişim (%)": 0.22
     },
     {
       "Fon Kodu": "GBV",
       "Fon Adı": "GARANTİ PORTFÖY BLOCKCHAİN TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 11.331679,
-      "Günlük Değişim (%)": 3.06
+      "Fon Fiyatı": 11.51648,
+      "Günlük Değişim (%)": 1.63
     },
     {
       "Fon Kodu": "GBZ",
       "Fon Adı": "AZİMUT PORTFÖY EMTİA FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 3.12866,
-      "Günlük Değişim (%)": 0.59
+      "Fon Fiyatı": 3.235348,
+      "Günlük Değişim (%)": 3.41
     },
     {
       "Fon Kodu": "GGK",
       "Fon Adı": "INVEO PORTFÖY ALTIN FON",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 12.432284,
-      "Günlük Değişim (%)": -0.25
+      "Fon Fiyatı": 12.633176,
+      "Günlük Değişim (%)": 1.62
     },
     {
       "Fon Kodu": "GHS",
       "Fon Adı": "GARANTİ PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 32.611056,
-      "Günlük Değişim (%)": 0.85
+      "Fon Fiyatı": 33.296116,
+      "Günlük Değişim (%)": 2.1
     },
     {
       "Fon Kodu": "GID",
       "Fon Adı": "GARANTİ PORTFÖY İNŞAAT SEKTÖRÜ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.276985,
-      "Günlük Değişim (%)": 1.0
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "GIE",
       "Fon Adı": "GARANTİ PORTFÖY GARANTİ BBVA İKLİM ENDEKSİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 3.212419,
-      "Günlük Değişim (%)": 0.76
+      "Fon Fiyatı": 3.261039,
+      "Günlük Değişim (%)": 1.51
     },
     {
       "Fon Kodu": "GIH",
       "Fon Adı": "ALLBATROSS PORTFÖY GIDA VE İÇECEK SEKTÖRÜ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.444796,
-      "Günlük Değişim (%)": 0.18
+      "Fon Fiyatı": 1.463211,
+      "Günlük Değişim (%)": 1.27
     },
     {
       "Fon Kodu": "GJB",
       "Fon Adı": "INVEO PORTFÖY BİRİNCİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 9.240722,
-      "Günlük Değişim (%)": 0.87
+      "Fon Fiyatı": 9.244336,
+      "Günlük Değişim (%)": 0.04
     },
     {
       "Fon Kodu": "GKF",
       "Fon Adı": "GLOBAL MD PORTFÖY KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 3.609796,
-      "Günlük Değişim (%)": 1.01
+      "Fon Fiyatı": 3.674792,
+      "Günlük Değişim (%)": 1.8
     },
     {
       "Fon Kodu": "GKG",
       "Fon Adı": "GARANTİ PORTFÖY KAR PAYI ÖDEYEN HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.242531,
-      "Günlük Değişim (%)": 0.85
+      "Fon Fiyatı": 1.263047,
+      "Günlük Değişim (%)": 1.65
     },
     {
       "Fon Kodu": "GKV",
       "Fon Adı": "GARANTİ PORTFÖY KATILIM HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 6.489209,
-      "Günlük Değişim (%)": 1.41
+      "Fon Fiyatı": 6.639461,
+      "Günlük Değişim (%)": 2.32
     },
     {
       "Fon Kodu": "GL1",
       "Fon Adı": "AZİMUT PYŞ BİRİNCİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1278.545788,
-      "Günlük Değişim (%)": 1.2
+      "Fon Fiyatı": 1312.399625,
+      "Günlük Değişim (%)": 2.65
     },
     {
       "Fon Kodu": "GLC",
       "Fon Adı": "AKTİF PORTFÖY ÜÇÜNCÜ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
       "Fon Fiyatı": 4.354807,
-      "Günlük Değişim (%)": 0.52
+      "Günlük Değişim (%)": 0.0
     },
     {
       "Fon Kodu": "GLL",
       "Fon Adı": "GOLDEN GLOBAL PORTFÖY ALTIN KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 0.911635,
-      "Günlük Değişim (%)": 0.56
+      "Fon Fiyatı": 0.922229,
+      "Günlük Değişim (%)": 1.16
     },
     {
       "Fon Kodu": "GLS",
       "Fon Adı": "AZİMUT PORTFÖY  KİRA SERTİFİKALARI (SUKUK) KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 0.186296,
-      "Günlük Değişim (%)": 0.09
+      "Fon Fiyatı": 0.186819,
+      "Günlük Değişim (%)": 0.28
     },
     {
       "Fon Kodu": "GMA",
       "Fon Adı": "AZİMUT PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 2.156279,
-      "Günlük Değişim (%)": 0.61
+      "Fon Fiyatı": 2.177335,
+      "Günlük Değişim (%)": 0.98
     },
     {
       "Fon Kodu": "GMC",
       "Fon Adı": "TEB PORTFÖY GÜMÜŞ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 5.041563,
-      "Günlük Değişim (%)": 2.64
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "GMD",
       "Fon Adı": "GLOBAL MD PORTFÖY BİRİNCİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 2.590647,
-      "Günlük Değişim (%)": 0.24
+      "Fon Fiyatı": 2.609945,
+      "Günlük Değişim (%)": 0.74
     },
     {
       "Fon Kodu": "GMR",
       "Fon Adı": "INVEO PORTFÖY BIST 30 DIŞI ŞİRKETLER HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.993484,
-      "Günlük Değişim (%)": 1.09
+      "Fon Fiyatı": 1.002391,
+      "Günlük Değişim (%)": 0.9
     },
     {
       "Fon Kodu": "GNH",
       "Fon Adı": "GLOBAL MD PORTFÖY ALGORİTMİK MODEL HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.990983,
-      "Günlük Değişim (%)": 0.73
+      "Fon Fiyatı": 1.005107,
+      "Günlük Değişim (%)": 1.43
     },
     {
       "Fon Kodu": "GNS",
       "Fon Adı": "GARANTİ PORTFÖY ENERJİ ŞİRKETLERİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.234548,
-      "Günlük Değişim (%)": 1.09
+      "Fon Fiyatı": 1.262167,
+      "Günlük Değişim (%)": 2.24
     },
     {
       "Fon Kodu": "GO1",
       "Fon Adı": "ONE PORTFÖY BİRİNCİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 4.568096,
-      "Günlük Değişim (%)": 0.71
+      "Fon Fiyatı": 4.609635,
+      "Günlük Değişim (%)": 0.91
     },
     {
       "Fon Kodu": "GO4",
       "Fon Adı": "ONE PORTFÖY DÖRDÜNCÜ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 4.603883,
-      "Günlük Değişim (%)": 0.82
+      "Fon Fiyatı": 4.634241,
+      "Günlük Değişim (%)": 0.66
     },
     {
       "Fon Kodu": "GO6",
       "Fon Adı": "ONE PORTFÖY PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 3.946156,
-      "Günlük Değişim (%)": 0.12
+      "Fon Fiyatı": 3.95704,
+      "Günlük Değişim (%)": 0.28
     },
     {
       "Fon Kodu": "GO9",
       "Fon Adı": "ONE PORTFÖY BİRİNCİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 2.143043,
-      "Günlük Değişim (%)": 1.24
+      "Fon Fiyatı": 2.182297,
+      "Günlük Değişim (%)": 1.83
     },
     {
       "Fon Kodu": "GOH",
       "Fon Adı": "GARANTİ PORTFÖY BIST 100 DIŞI ŞİRKETLER HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 11.567612,
-      "Günlük Değişim (%)": 0.8
+      "Fon Fiyatı": 11.68474,
+      "Günlük Değişim (%)": 1.01
     },
     {
       "Fon Kodu": "GOK",
       "Fon Adı": "GOLDEN GLOBAL PORTFÖY KISA VADELİ KİRA SERTİFİKALARI KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.068459,
-      "Günlük Değişim (%)": 0.05
+      "Fon Fiyatı": 1.069908,
+      "Günlük Değişim (%)": 0.14
     },
     {
       "Fon Kodu": "GOL",
       "Fon Adı": "GARANTİ PORTFÖY ALTIN KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 2.477484,
-      "Günlük Değişim (%)": -0.33
+      "Fon Fiyatı": 2.518855,
+      "Günlük Değişim (%)": 1.67
     },
     {
       "Fon Kodu": "GOP",
       "Fon Adı": "GOLDEN GLOBAL PORTFÖY PARA PİYASASI KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.302026,
-      "Günlük Değişim (%)": 0.06
+      "Fon Fiyatı": 1.304212,
+      "Günlük Değişim (%)": 0.17
     },
     {
       "Fon Kodu": "GPA",
       "Fon Adı": "GARANTİ PORTFÖY EUROBOND BORÇLANMA ARAÇLARI (DÖVİZ) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 24.02519,
-      "Günlük Değişim (%)": 0.26
+      "Fon Fiyatı": 24.291251,
+      "Günlük Değişim (%)": 1.11
     },
     {
       "Fon Kodu": "GPB",
       "Fon Adı": "GARANTİ PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 12.81771,
-      "Günlük Değişim (%)": 0.07
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "GPF",
       "Fon Adı": "GARANTİ PORTFÖY ÇOKLU VARLIK KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 8.688589,
-      "Günlük Değişim (%)": 0.48
+      "Fon Fiyatı": 8.753339,
+      "Günlük Değişim (%)": 0.75
     },
     {
       "Fon Kodu": "GPG",
       "Fon Adı": "INVEO PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 16.579825,
-      "Günlük Değişim (%)": 0.76
+      "Fon Fiyatı": 16.687656,
+      "Günlük Değişim (%)": 0.65
     },
     {
       "Fon Kodu": "GPI",
       "Fon Adı": "GARANTİ PORTFÖY İKİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 18.552531,
-      "Günlük Değişim (%)": 0.21
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "GPN",
       "Fon Adı": "GARANTİ PORTFÖY PARA PİYASASI KATILIM (TL) FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.531523,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 1.536208,
+      "Günlük Değişim (%)": 0.31
     },
     {
       "Fon Kodu": "GPT",
       "Fon Adı": "AKTİF PORTFÖY ROBOTİK TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 2.21234,
-      "Günlük Değişim (%)": 1.09
+      "Fon Fiyatı": 2.283111,
+      "Günlük Değişim (%)": 3.2
     },
     {
       "Fon Kodu": "GPU",
       "Fon Adı": "GARANTİ PORTFÖY ÜÇÜNCÜ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 20.283095,
-      "Günlük Değişim (%)": 0.55
+      "Fon Fiyatı": 20.412331,
+      "Günlük Değişim (%)": 0.64
     },
     {
       "Fon Kodu": "GPZ",
       "Fon Adı": "GARANTİ PORTFÖY ÜÇÜNCÜ PARA PİYASASI FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 2.161084,
-      "Günlük Değişim (%)": 0.05
+      "Fon Fiyatı": 2.166286,
+      "Günlük Değişim (%)": 0.24
     },
     {
       "Fon Kodu": "GRT",
       "Fon Adı": "GARANTİ PORTFÖY TEKNOLOJİ ŞİRKETLERİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.038341,
-      "Günlük Değişim (%)": 1.28
+      "Fon Fiyatı": 1.057357,
+      "Günlük Değişim (%)": 1.83
     },
     {
       "Fon Kodu": "GSP",
       "Fon Adı": "AZİMUT PYŞ KAR PAYI ÖDEYEN HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.507564,
-      "Günlük Değişim (%)": 0.91
+      "Fon Fiyatı": 0.514625,
+      "Günlük Değişim (%)": 1.39
     },
     {
       "Fon Kodu": "GTA",
       "Fon Adı": "GARANTİ PORTFÖY ALTIN FONU",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 1.41553,
-      "Günlük Değişim (%)": 0.16
+      "Fon Fiyatı": 1.434622,
+      "Günlük Değişim (%)": 1.35
     },
     {
       "Fon Kodu": "GTF",
       "Fon Adı": "AZİMUT PYŞ BİRİNCİ BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 15.9743,
-      "Günlük Değişim (%)": -0.35
+      "Fon Fiyatı": 15.930534,
+      "Günlük Değişim (%)": -0.27
     },
     {
       "Fon Kodu": "GTH",
       "Fon Adı": "GARANTİ PORTFÖY İHRACATÇI ŞİRKETLER HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.229957,
-      "Günlük Değişim (%)": 1.21
+      "Fon Fiyatı": 1.261047,
+      "Günlük Değişim (%)": 2.53
     },
     {
       "Fon Kodu": "GTM",
       "Fon Adı": "GARANTİ PORTFÖY TEMETTÜ ÖDEYEN ŞİRKETLER HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 6.762872,
-      "Günlük Değişim (%)": 0.86
+      "Fon Fiyatı": 6.895505,
+      "Günlük Değişim (%)": 1.96
     },
     {
       "Fon Kodu": "GTZ",
       "Fon Adı": "GARANTİ PORTFÖY GÜMÜŞ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 7.898261,
-      "Günlük Değişim (%)": 5.02
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "GUB",
       "Fon Adı": "GARANTİ PORTFÖY ÖZEL SEKTÖR BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 2.819547,
-      "Günlük Değişim (%)": 0.09
+      "Fon Fiyatı": 2.828005,
+      "Günlük Değişim (%)": 0.3
     },
     {
       "Fon Kodu": "GUF",
       "Fon Adı": "İŞ PORTFÖY GÜMÜŞ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 0.618192,
-      "Günlük Değişim (%)": 1.63
+      "Fon Fiyatı": 0.673283,
+      "Günlük Değişim (%)": 8.91
     },
     {
       "Fon Kodu": "GUH",
       "Fon Adı": "GARANTİ PORTFÖY YABANCI TEKNOLOJİ HİSSE SENEDİ FONU",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.361353,
-      "Günlük Değişim (%)": 4.03
+      "Fon Fiyatı": 0.370647,
+      "Günlük Değişim (%)": 2.57
     },
     {
       "Fon Kodu": "GUM",
       "Fon Adı": "AK PORTFÖY GÜMÜŞ FON SEPETI FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 8.234919,
-      "Günlük Değişim (%)": 2.27
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "GUV",
       "Fon Adı": "GARANTİ PORTFÖY UZUN VADELİ BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 1.8071,
-      "Günlük Değişim (%)": -0.66
+      "Fon Fiyatı": 1.791567,
+      "Günlük Değişim (%)": -0.86
     },
     {
       "Fon Kodu": "GVA",
       "Fon Adı": "GARANTİ PORTFÖY ELEKTRİKLİ VE OTONOM ARAÇLAR DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 3.413047,
-      "Günlük Değişim (%)": 3.23
+      "Fon Fiyatı": 3.493729,
+      "Günlük Değişim (%)": 2.36
     },
     {
       "Fon Kodu": "GVI",
       "Fon Adı": "GARANTİ PORTFÖY ÜÇÜNCÜ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 5.070025,
-      "Günlük Değişim (%)": 0.7
+      "Fon Fiyatı": 5.108496,
+      "Günlük Değişim (%)": 0.76
     },
     {
       "Fon Kodu": "GYK",
       "Fon Adı": "INVEO PORTFÖY BORÇLANMA ARAÇLARI (TL) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 0.124038,
-      "Günlük Değişim (%)": -0.08
+      "Fon Fiyatı": 0.12404,
+      "Günlük Değişim (%)": 0.0
     },
     {
       "Fon Kodu": "GZG",
       "Fon Adı": "GARANTİ PORTFÖY SAĞLIK VE GENETİK TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 7.721829,
-      "Günlük Değişim (%)": 0.55
+      "Fon Fiyatı": 7.731268,
+      "Günlük Değişim (%)": 0.12
     },
     {
       "Fon Kodu": "GZH",
       "Fon Adı": "GARANTİ PORTFÖY TEMİZ ENERJİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 4.164194,
-      "Günlük Değişim (%)": 2.35
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "GZJ",
       "Fon Adı": "GARANTİ PORTFÖY İKİNCİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 8.252226,
-      "Günlük Değişim (%)": 0.33
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "GZL",
       "Fon Adı": "GARANTİ PORTFÖY TARIM VE GIDA SEKTÖRÜ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 5.176183,
-      "Günlük Değişim (%)": 1.87
+      "Fon Fiyatı": 5.227646,
+      "Günlük Değişim (%)": 0.99
     },
     {
       "Fon Kodu": "GZP",
       "Fon Adı": "GARANTİ PORTFÖY BİRİNCİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 7.675742,
-      "Günlük Değişim (%)": 0.14
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "GZR",
       "Fon Adı": "GARANTİ PORTFÖY SÜRDÜRÜLEBİLİRLİK HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 9.797896,
-      "Günlük Değişim (%)": 0.67
+      "Fon Fiyatı": 9.952083,
+      "Günlük Değişim (%)": 1.57
     },
     {
       "Fon Kodu": "GZV",
       "Fon Adı": "GARANTİ PORTFÖY ESG SÜRDÜRÜLEBİLİRLİK FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 8.311654,
-      "Günlük Değişim (%)": 1.37
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "GZY",
       "Fon Adı": "GARANTİ PORTFÖY TURİZM VE SEYAHAT SEKTÖRÜ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 8.113615,
-      "Günlük Değişim (%)": 1.03
+      "Fon Fiyatı": 8.170352,
+      "Günlük Değişim (%)": 0.7
     },
     {
       "Fon Kodu": "GZZ",
       "Fon Adı": "GARANTİ PORTFÖY FİNANSAL TEKNOLOJİLER DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 6.399052,
-      "Günlük Değişim (%)": 2.3
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "HAI",
       "Fon Adı": "AHLATCI PORTFÖY ALTIN FONU",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 0.863916,
-      "Günlük Değişim (%)": 0.51
+      "Fon Fiyatı": 0.877539,
+      "Günlük Değişim (%)": 1.58
     },
     {
       "Fon Kodu": "HAM",
       "Fon Adı": "HEDEF PORTFÖY ALTIN KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 2.832313,
-      "Günlük Değişim (%)": 0.47
+      "Fon Fiyatı": 2.856663,
+      "Günlük Değişim (%)": 0.86
     },
     {
       "Fon Kodu": "HBF",
       "Fon Adı": "HSBC PORTFÖY ALTIN FONU",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 45.224071,
-      "Günlük Değişim (%)": 0.14
+      "Fon Fiyatı": 45.992781,
+      "Günlük Değişim (%)": 1.7
     },
     {
       "Fon Kodu": "HBN",
       "Fon Adı": "HSBC PORTFÖY BİRİNCİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 4.320492,
-      "Günlük Değişim (%)": 0.43
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "HBU",
       "Fon Adı": "HSBC PORTFÖY BİST 30 ENDEKSİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.167336,
-      "Günlük Değişim (%)": 0.74
+      "Fon Fiyatı": 1.194231,
+      "Günlük Değişim (%)": 2.3
     },
     {
       "Fon Kodu": "HCV",
       "Fon Adı": "HEDEF PORTFÖY ATAK ÇOKLU VARLIK KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 0.996668,
-      "Günlük Değişim (%)": 0.02
+      "Fon Fiyatı": 0.996602,
+      "Günlük Değişim (%)": -0.01
     },
     {
       "Fon Kodu": "HDD",
       "Fon Adı": "AHLATCI PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.110493,
-      "Günlük Değişim (%)": 0.31
+      "Fon Fiyatı": 1.100843,
+      "Günlük Değişim (%)": -0.87
     },
     {
       "Fon Kodu": "HFO",
       "Fon Adı": "AHLATCI PORTFÖY KATILIM HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.80663,
-      "Günlük Değişim (%)": 1.75
+      "Fon Fiyatı": 0.819514,
+      "Günlük Değişim (%)": 1.6
     },
     {
       "Fon Kodu": "HFR",
       "Fon Adı": "A1 CAPİTAL PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.414147,
-      "Günlük Değişim (%)": 0.32
+      "Fon Fiyatı": 1.413642,
+      "Günlük Değişim (%)": -0.04
     },
     {
       "Fon Kodu": "HGM",
       "Fon Adı": "HEDEF PORTFÖY İKİNCİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 3.432874,
-      "Günlük Değişim (%)": 0.6
+      "Fon Fiyatı": 3.509113,
+      "Günlük Değişim (%)": 2.22
     },
     {
       "Fon Kodu": "HIH",
       "Fon Adı": "GARANTİ  PORTFÖY HOLDİNGLER VE İŞTİRAKLERİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.176099,
-      "Günlük Değişim (%)": 1.22
+      "Fon Fiyatı": 1.190368,
+      "Günlük Değişim (%)": 1.21
     },
     {
       "Fon Kodu": "HIZ",
       "Fon Adı": "AZİMUT PORTFÖY DİNAMİK DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.982097,
-      "Günlük Değişim (%)": -0.15
+      "Fon Fiyatı": 2.005762,
+      "Günlük Değişim (%)": 1.19
     },
     {
       "Fon Kodu": "HJB",
       "Fon Adı": "HEDEF PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 4.320947,
-      "Günlük Değişim (%)": 0.32
+      "Fon Fiyatı": 4.382926,
+      "Günlük Değişim (%)": 1.43
     },
     {
       "Fon Kodu": "HKG",
       "Fon Adı": "ZİRAAT PORTFÖY HALK'IN ÜRETEN KADINLARI DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.357347,
-      "Günlük Değişim (%)": 1.08
+      "Fon Fiyatı": 1.380287,
+      "Günlük Değişim (%)": 1.69
     },
     {
       "Fon Kodu": "HKH",
       "Fon Adı": "HEDEF PORTFÖY KATILIM HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 7.169181,
-      "Günlük Değişim (%)": 1.26
+      "Fon Fiyatı": 7.296065,
+      "Günlük Değişim (%)": 1.77
     },
     {
       "Fon Kodu": "HMS",
       "Fon Adı": "HSBC PORTFÖY SÜRDÜRÜLEBİLİRLİK HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.080091,
-      "Günlük Değişim (%)": -0.02
+      "Fon Fiyatı": 0.081061,
+      "Günlük Değişim (%)": 1.21
     },
     {
       "Fon Kodu": "HOA",
       "Fon Adı": "HSBC PORTFÖY TEKNOLOJİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.20476,
-      "Günlük Değişim (%)": 0.52
+      "Fon Fiyatı": 0.211579,
+      "Günlük Değişim (%)": 3.33
     },
     {
       "Fon Kodu": "HOY",
       "Fon Adı": "HSBC PORTFÖY YABANCI BYF FON SEPETI",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 0.354834,
-      "Günlük Değişim (%)": 0.63
+      "Fon Fiyatı": 0.360497,
+      "Günlük Değişim (%)": 1.6
     },
     {
       "Fon Kodu": "HPD",
       "Fon Adı": "HSBC PORTFÖY İKİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.202099,
-      "Günlük Değişim (%)": 0.4
+      "Fon Fiyatı": 0.204385,
+      "Günlük Değişim (%)": 1.13
     },
     {
       "Fon Kodu": "HPH",
       "Fon Adı": "HEDEF PORTFÖY PARA PİYASASI KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 0.616952,
-      "Günlük Değişim (%)": 0.08
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "HPO",
       "Fon Adı": "HSBC PORTFÖY ÇOKLU VARLIK BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.185376,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 0.185938,
+      "Günlük Değişim (%)": 0.3
     },
     {
       "Fon Kodu": "HPT",
       "Fon Adı": "HSBC PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 0.123746,
-      "Günlük Değişim (%)": -0.07
+      "Fon Fiyatı": 0.12375,
+      "Günlük Değişim (%)": 0.0
     },
     {
       "Fon Kodu": "HRZ",
       "Fon Adı": "AKTİF PORTFÖY BIST HALKA ARZ ŞİRKETLERİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.364389,
-      "Günlük Değişim (%)": 1.77
+      "Fon Fiyatı": 1.383886,
+      "Günlük Değişim (%)": 1.43
     },
     {
       "Fon Kodu": "HSA",
       "Fon Adı": "HSBC PORTFÖY DEĞİŞKEN (TL) FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1567.746628,
-      "Günlük Değişim (%)": 0.78
+      "Fon Fiyatı": 1577.40204,
+      "Günlük Değişim (%)": 0.62
     },
     {
       "Fon Kodu": "HSL",
       "Fon Adı": "HSBC PORTFÖY PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 453.077613,
-      "Günlük Değişim (%)": 0.07
+      "Fon Fiyatı": 454.228547,
+      "Günlük Değişim (%)": 0.25
     },
     {
       "Fon Kodu": "HST",
       "Fon Adı": "HSBC PORTFÖY  BORÇLANMA ARAÇLARI (TL) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 1.064721,
-      "Günlük Değişim (%)": -0.42
+      "Fon Fiyatı": 1.057275,
+      "Günlük Değişim (%)": -0.7
     },
     {
       "Fon Kodu": "HTJ",
       "Fon Adı": "HEDEF PORTFÖY TEKNOLOJİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.606481,
-      "Günlük Değişim (%)": 2.9
+      "Fon Fiyatı": 1.631286,
+      "Günlük Değişim (%)": 1.54
     },
     {
       "Fon Kodu": "HTK",
       "Fon Adı": "QNB PORTFÖY HAVACILIK VE SAVUNMA TEKNOLOJİLERİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 0.93325,
-      "Günlük Değişim (%)": 1.6
+      "Fon Fiyatı": 0.955376,
+      "Günlük Değişim (%)": 2.37
     },
     {
       "Fon Kodu": "HVI",
       "Fon Adı": "DENİZ PORTFÖY HOLDİNGLER VE İŞTİRAKLERİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.100486,
-      "Günlük Değişim (%)": 1.19
+      "Fon Fiyatı": 1.120649,
+      "Günlük Değişim (%)": 1.83
     },
     {
       "Fon Kodu": "HVK",
       "Fon Adı": "HEDEF PORTFÖY BİRİNCİ BORÇLANMA ARAÇLARI (TL) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 4.511431,
-      "Günlük Değişim (%)": -0.13
+      "Fon Fiyatı": 4.519319,
+      "Günlük Değişim (%)": 0.17
     },
     {
       "Fon Kodu": "HVS",
       "Fon Adı": "HSBC PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.320162,
-      "Günlük Değişim (%)": 1.08
+      "Fon Fiyatı": 1.343061,
+      "Günlük Değişim (%)": 1.73
     },
     {
       "Fon Kodu": "HVT",
       "Fon Adı": "ALLBATROSS PORTFÖY BİRİNCİ PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 5.231302,
-      "Günlük Değişim (%)": 0.08
+      "Fon Fiyatı": 5.24606,
+      "Günlük Değişim (%)": 0.28
     },
     {
       "Fon Kodu": "HVU",
       "Fon Adı": "ALLBATROSS PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 5.123594,
-      "Günlük Değişim (%)": 0.21
+      "Fon Fiyatı": 5.17609,
+      "Günlük Değişim (%)": 1.02
     },
     {
       "Fon Kodu": "HVZ",
       "Fon Adı": "ALLBATROSS PORTFÖY BİRİNCİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 5.469495,
-      "Günlük Değişim (%)": 1.59
+      "Fon Fiyatı": 5.529499,
+      "Günlük Değişim (%)": 1.1
     },
     {
       "Fon Kodu": "HYV",
       "Fon Adı": "HEDEF PORTFÖY PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 0.205988,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 0.000978,
+      "Günlük Değişim (%)": -99.53
     },
     {
       "Fon Kodu": "IAE",
       "Fon Adı": "İSTANBUL PORTFÖY AGRESİF DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.982692,
-      "Günlük Değişim (%)": 0.69
+      "Fon Fiyatı": 2.015693,
+      "Günlük Değişim (%)": 1.66
     },
     {
       "Fon Kodu": "IAM",
       "Fon Adı": "İŞ PORTFÖY AGRESİF FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 1.699513,
-      "Günlük Değişim (%)": 0.27
+      "Fon Fiyatı": 1.713257,
+      "Günlük Değişim (%)": 0.81
     },
     {
       "Fon Kodu": "IAT",
       "Fon Adı": "İŞ PORTFÖY KİRA SERTİFİKALARI KATILIM (TL) FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 0.213766,
-      "Günlük Değişim (%)": 0.09
+      "Fon Fiyatı": 0.214341,
+      "Günlük Değişim (%)": 0.27
     },
     {
       "Fon Kodu": "IAY",
       "Fon Adı": "INVEO PORTFÖY ALTIN KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.341212,
-      "Günlük Değişim (%)": -0.26
+      "Fon Fiyatı": 1.362577,
+      "Günlük Değişim (%)": 1.59
     },
     {
       "Fon Kodu": "IBB",
       "Fon Adı": "İŞ PORTFÖY ATAK DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 15.025467,
-      "Günlük Değişim (%)": 3.76
+      "Fon Fiyatı": 15.671104,
+      "Günlük Değişim (%)": 4.3
     },
     {
       "Fon Kodu": "ICA",
       "Fon Adı": "TEB PORTFÖY ICBC TURKEY ALTIN FONU",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 0.486058,
-      "Günlük Değişim (%)": -0.33
+      "Fon Fiyatı": 0.494538,
+      "Günlük Değişim (%)": 1.74
     },
     {
       "Fon Kodu": "ICC",
       "Fon Adı": "TEB PORTFÖY BEŞİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.292995,
-      "Günlük Değişim (%)": 0.02
+      "Fon Fiyatı": 1.305167,
+      "Günlük Değişim (%)": 0.94
     },
     {
       "Fon Kodu": "ICD",
       "Fon Adı": "TEB PORTFÖY DÖRDÜNCÜ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 145.746029,
-      "Günlük Değişim (%)": -0.08
+      "Fon Fiyatı": 145.780082,
+      "Günlük Değişim (%)": 0.02
     },
     {
       "Fon Kodu": "ICE",
       "Fon Adı": "TEB PORTFÖY ICBC TURKEY PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 140.235465,
-      "Günlük Değişim (%)": 0.07
+      "Fon Fiyatı": 140.575847,
+      "Günlük Değişim (%)": 0.24
     },
     {
       "Fon Kodu": "ICF",
       "Fon Adı": "TEB PORTFÖY BİRİNCİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 165.029553,
-      "Günlük Değişim (%)": 0.41
+      "Fon Fiyatı": 168.29258,
+      "Günlük Değişim (%)": 1.98
     },
     {
       "Fon Kodu": "ICH",
       "Fon Adı": "PARDUS PORTFÖY İKİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 2.269935,
-      "Günlük Değişim (%)": 0.23
+      "Fon Fiyatı": 2.269378,
+      "Günlük Değişim (%)": -0.02
     },
     {
       "Fon Kodu": "ICZ",
       "Fon Adı": "AK PORTFÖY TEKNOLOJİ ŞİRKETLERİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 5.701258,
-      "Günlük Değişim (%)": 1.17
+      "Fon Fiyatı": 5.80218,
+      "Günlük Değişim (%)": 1.77
     },
     {
       "Fon Kodu": "IDH",
       "Fon Adı": "İŞ PORTFÖY BIST 100 DIŞI ŞİRKETLER HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 8.834775,
-      "Günlük Değişim (%)": 0.17
+      "Fon Fiyatı": 8.859953,
+      "Günlük Değişim (%)": 0.28
     },
     {
       "Fon Kodu": "IDI",
       "Fon Adı": "AZİMUT PORTFÖY İNŞAAT SEKTÖRÜ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.367895,
-      "Günlük Değişim (%)": 2.7
+      "Fon Fiyatı": 1.389753,
+      "Günlük Değişim (%)": 1.6
     },
     {
       "Fon Kodu": "IDL",
       "Fon Adı": "AKTİF PORTFÖY PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 6.608464,
-      "Günlük Değişim (%)": 0.03
+      "Fon Fiyatı": 6.617517,
+      "Günlük Değişim (%)": 0.14
     },
     {
       "Fon Kodu": "IDY",
       "Fon Adı": "TEB PORTFÖY İKİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.231756,
-      "Günlük Değişim (%)": 0.29
+      "Fon Fiyatı": 0.235163,
+      "Günlük Değişim (%)": 1.47
     },
     {
       "Fon Kodu": "IED",
       "Fon Adı": "İŞ PORTFÖY AGRESİF DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.937878,
-      "Günlük Değişim (%)": 0.37
+      "Fon Fiyatı": 0.961631,
+      "Günlük Değişim (%)": 2.53
     },
     {
       "Fon Kodu": "IEV",
       "Fon Adı": "İŞ PORTFÖY HAVACILIK VE SAVUNMA TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 4.399127,
-      "Günlük Değişim (%)": 0.28
+      "Fon Fiyatı": 4.550923,
+      "Günlük Değişim (%)": 3.45
     },
     {
       "Fon Kodu": "IFN",
       "Fon Adı": "TEB PORTFÖY SÜRDÜRÜLEBİLİRLİK HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 7.906896,
-      "Günlük Değişim (%)": 0.52
+      "Fon Fiyatı": 8.044975,
+      "Günlük Değişim (%)": 1.75
     },
     {
       "Fon Kodu": "IFV",
       "Fon Adı": "TEB PORTFÖY BİRİNCİ KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 5.087247,
-      "Günlük Değişim (%)": -0.14
+      "Fon Fiyatı": 5.077687,
+      "Günlük Değişim (%)": -0.19
     },
     {
       "Fon Kodu": "IHA",
       "Fon Adı": "ALLBATROSS PORTFÖY İKİNCİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 2.349921,
-      "Günlük Değişim (%)": 0.44
+      "Fon Fiyatı": 2.394253,
+      "Günlük Değişim (%)": 1.89
     },
     {
       "Fon Kodu": "IHK",
       "Fon Adı": "İŞ PORTFÖY İŞ'TE KADIN HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 13.526476,
-      "Günlük Değişim (%)": 0.36
+      "Fon Fiyatı": 13.681033,
+      "Günlük Değişim (%)": 1.14
     },
     {
       "Fon Kodu": "IHT",
       "Fon Adı": "İŞ PORTFÖY İHRACATÇI ŞİRKETLER HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 3.14659,
-      "Günlük Değişim (%)": 1.11
+      "Fon Fiyatı": 3.214502,
+      "Günlük Değişim (%)": 2.16
     },
     {
       "Fon Kodu": "IIH",
       "Fon Adı": "İSTANBUL PORTFÖY ÜÇÜNCÜ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 28.240238,
-      "Günlük Değişim (%)": 0.45
+      "Fon Fiyatı": 28.710329,
+      "Günlük Değişim (%)": 1.66
     },
     {
       "Fon Kodu": "IJA",
       "Fon Adı": "INVEO PORTFÖY ATAK DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 12.219166,
-      "Günlük Değişim (%)": 0.53
+      "Fon Fiyatı": 12.391273,
+      "Günlük Değişim (%)": 1.41
     },
     {
       "Fon Kodu": "IJB",
       "Fon Adı": "İŞ PORTFÖY DİJİTAL OYUN SEKTÖRÜ KARMA FON",
       "Fon Türü": "Karma Şemsiye Fonu",
-      "Fon Fiyatı": 6.94888,
-      "Günlük Değişim (%)": 0.28
+      "Fon Fiyatı": 7.056908,
+      "Günlük Değişim (%)": 1.55
     },
     {
       "Fon Kodu": "IJC",
       "Fon Adı": "İŞ PORTFÖY YARI İLETKEN TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 11.430298,
-      "Günlük Değişim (%)": 0.36
+      "Fon Fiyatı": 12.267065,
+      "Günlük Değişim (%)": 7.32
     },
     {
       "Fon Kodu": "IJH",
       "Fon Adı": "TEB PORTFÖY ICBC TURKEY FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 7.529317,
-      "Günlük Değişim (%)": 0.08
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "IJP",
       "Fon Adı": "İŞ PORTFÖY BLOCKCHAİN TEKNOLOJİLERİ KARMA FON",
       "Fon Türü": "Karma Şemsiye Fonu",
-      "Fon Fiyatı": 8.046107,
-      "Günlük Değişim (%)": -0.86
+      "Fon Fiyatı": 8.358508,
+      "Günlük Değişim (%)": 3.88
     },
     {
       "Fon Kodu": "IJV",
       "Fon Adı": "İSTANBUL PORTFÖY BİRİNCİ PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 6.175957,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 6.193498,
+      "Günlük Değişim (%)": 0.28
     },
     {
       "Fon Kodu": "IJZ",
       "Fon Adı": "İŞ PORTFÖY SİBER GÜVENLİK TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 13.079321,
-      "Günlük Değişim (%)": 0.31
+      "Fon Fiyatı": 13.555407,
+      "Günlük Değişim (%)": 3.64
     },
     {
       "Fon Kodu": "IKL",
       "Fon Adı": "İŞ PORTFÖY SAĞLIK ŞİRKETLERİ KARMA FON",
       "Fon Türü": "Karma Şemsiye Fonu",
-      "Fon Fiyatı": 10.939936,
-      "Günlük Değişim (%)": 0.06
+      "Fon Fiyatı": 10.944506,
+      "Günlük Değişim (%)": 0.04
     },
     {
       "Fon Kodu": "IKP",
       "Fon Adı": "İŞ PORTFÖY YENİLENEBİLİR ENERJİ KARMA FON",
       "Fon Türü": "Karma Şemsiye Fonu",
-      "Fon Fiyatı": 8.030112,
-      "Günlük Değişim (%)": 0.36
+      "Fon Fiyatı": 8.241699,
+      "Günlük Değişim (%)": 2.63
     },
     {
       "Fon Kodu": "IKV",
       "Fon Adı": "İŞ PORTFÖY İKİNCİ KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 1.663695,
-      "Günlük Değişim (%)": -0.02
+      "Fon Fiyatı": 1.666351,
+      "Günlük Değişim (%)": 0.16
     },
     {
       "Fon Kodu": "ILZ",
       "Fon Adı": "İŞ PORTFÖY TEMKİNLİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 8.502502,
-      "Günlük Değişim (%)": 0.94
+      "Fon Fiyatı": 8.607251,
+      "Günlük Değişim (%)": 1.23
     },
     {
       "Fon Kodu": "IMB",
       "Fon Adı": "İSTANBUL PORTFÖY ALGORİTMİK MODEL HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.049719,
-      "Günlük Değişim (%)": 0.73
+      "Fon Fiyatı": 1.049853,
+      "Günlük Değişim (%)": 0.01
     },
     {
       "Fon Kodu": "IML",
       "Fon Adı": "İŞ PORTFÖY MODEL PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.424796,
-      "Günlük Değişim (%)": 0.6
+      "Fon Fiyatı": 1.437965,
+      "Günlük Değişim (%)": 0.92
     },
     {
       "Fon Kodu": "IOO",
       "Fon Adı": "İŞ PORTFÖY İKİNCİ PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 5.062656,
-      "Günlük Değişim (%)": 0.03
+      "Fon Fiyatı": 5.071392,
+      "Günlük Değişim (%)": 0.17
     },
     {
       "Fon Kodu": "IPB",
       "Fon Adı": "İSTANBUL PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.716842,
-      "Günlük Değişim (%)": 0.25
+      "Fon Fiyatı": 0.72415,
+      "Günlük Değişim (%)": 1.02
     },
     {
       "Fon Kodu": "IPG",
       "Fon Adı": "İŞ PORTFÖY ATAK FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 9.402315,
-      "Günlük Değişim (%)": 1.0
+      "Fon Fiyatı": 9.618994,
+      "Günlük Değişim (%)": 2.3
     },
     {
       "Fon Kodu": "IPJ",
       "Fon Adı": "İŞ PORTFÖY ELEKTRİKLİ ARAÇLAR KARMA FON",
       "Fon Türü": "Karma Şemsiye Fonu",
-      "Fon Fiyatı": 16.654055,
-      "Günlük Değişim (%)": 0.52
+      "Fon Fiyatı": 17.33967,
+      "Günlük Değişim (%)": 4.12
     },
     {
       "Fon Kodu": "IPV",
       "Fon Adı": "İŞ PORTFÖY EUROBOND BORÇLANMA ARAÇLARI (DÖVİZ) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 82.113054,
-      "Günlük Değişim (%)": 0.08
+      "Fon Fiyatı": 82.274656,
+      "Günlük Değişim (%)": 0.2
     },
     {
       "Fon Kodu": "IRF",
       "Fon Adı": "İSTANBUL PORTFÖY BİRİNCİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 6.625034,
-      "Günlük Değişim (%)": 0.12
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "IRT",
       "Fon Adı": "INVEO PORTFÖY TEKNOLOJİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 6.499433,
-      "Günlük Değişim (%)": 2.48
+      "Fon Fiyatı": 6.688908,
+      "Günlük Değişim (%)": 2.92
     },
     {
       "Fon Kodu": "IRY",
       "Fon Adı": "INVEO PORTFÖY PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 4.421737,
-      "Günlük Değişim (%)": 0.08
+      "Fon Fiyatı": 4.433921,
+      "Günlük Değişim (%)": 0.28
     },
     {
       "Fon Kodu": "IST",
       "Fon Adı": "İSTANBUL PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 0.187256,
-      "Günlük Değişim (%)": 0.12
+      "Fon Fiyatı": 0.187898,
+      "Günlük Değişim (%)": 0.34
     },
     {
       "Fon Kodu": "ITC",
       "Fon Adı": "INVEO PORTFÖY TEMETTÜ ÖDEYEN ŞİRKETLER HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.991117,
-      "Günlük Değişim (%)": 1.0
+      "Fon Fiyatı": 1.012216,
+      "Günlük Değişim (%)": 2.13
     },
     {
       "Fon Kodu": "ITP",
       "Fon Adı": "İŞ PORTFÖY TEKNOLOJİ KARMA FON",
       "Fon Türü": "Karma Şemsiye Fonu",
-      "Fon Fiyatı": 12.103319,
-      "Günlük Değişim (%)": 0.13
+      "Fon Fiyatı": 12.509861,
+      "Günlük Değişim (%)": 3.36
     },
     {
       "Fon Kodu": "IUH",
       "Fon Adı": "INVEO PORTFÖY DÖNÜŞTÜRÜCÜ TEKNOLOJİLER FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 5.466171,
-      "Günlük Değişim (%)": 1.15
+      "Fon Fiyatı": 5.465202,
+      "Günlük Değişim (%)": -0.02
     },
     {
       "Fon Kodu": "IV8",
       "Fon Adı": "INVEO PORTFÖY KİRA SERTİFİKALARI KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 2.508498,
-      "Günlük Değişim (%)": 0.09
+      "Fon Fiyatı": 2.515108,
+      "Günlük Değişim (%)": 0.26
     },
     {
       "Fon Kodu": "IVF",
       "Fon Adı": "İSTANBUL PORTFÖY KATILIM HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 5.086159,
-      "Günlük Değişim (%)": 1.48
+      "Fon Fiyatı": 5.188599,
+      "Günlük Değişim (%)": 2.01
     },
     {
       "Fon Kodu": "IVY",
       "Fon Adı": "İSTANBUL PORTFÖY BLOCKCHAIN TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 5.159091,
-      "Günlük Değişim (%)": 0.08
+      "Fon Fiyatı": 5.386155,
+      "Günlük Değişim (%)": 4.4
     },
     {
       "Fon Kodu": "IYB",
       "Fon Adı": "AURA PORTFÖY DEĞİŞKEN FONU",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 5.188694,
-      "Günlük Değişim (%)": -0.51
+      "Fon Fiyatı": 5.182133,
+      "Günlük Değişim (%)": -0.13
     },
     {
       "Fon Kodu": "JET",
       "Fon Adı": "ATA PORTFÖY HAVACILIK VE SAVUNMA TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 2.070789,
-      "Günlük Değişim (%)": 2.2
+      "Fon Fiyatı": 2.113585,
+      "Günlük Değişim (%)": 2.07
     },
     {
       "Fon Kodu": "KCL",
       "Fon Adı": "KARE PORTFÖY ÇOKLU VARLIK KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.637938,
-      "Günlük Değişim (%)": 0.91
+      "Fon Fiyatı": 1.657569,
+      "Günlük Değişim (%)": 1.2
     },
     {
       "Fon Kodu": "KCV",
       "Fon Adı": "KUVEYT TÜRK PORTFÖY ÇOKLU VARLIK KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 5.102911,
-      "Günlük Değişim (%)": 0.19
+      "Fon Fiyatı": 5.135842,
+      "Günlük Değişim (%)": 0.65
     },
     {
       "Fon Kodu": "KDE",
       "Fon Adı": "KUVEYT TÜRK PORTFÖY DENGELİ KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.719159,
-      "Günlük Değişim (%)": -0.02
+      "Fon Fiyatı": 1.740798,
+      "Günlük Değişim (%)": 1.26
     },
     {
       "Fon Kodu": "KGM",
       "Fon Adı": "KUVEYT TÜRK PORTFÖY GÜMÜŞ KATILIM FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 1.980034,
-      "Günlük Değişim (%)": 3.3
+      "Fon Fiyatı": 2.130677,
+      "Günlük Değişim (%)": 7.61
     },
     {
       "Fon Kodu": "KH1",
       "Fon Adı": "AK PORTFÖY KATILIM HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.112349,
-      "Günlük Değişim (%)": 1.36
+      "Fon Fiyatı": 1.134194,
+      "Günlük Değişim (%)": 1.96
     },
     {
       "Fon Kodu": "KHA",
       "Fon Adı": "PARDUS PORTFÖY İKİNCİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.002051,
-      "Günlük Değişim (%)": 0.44
+      "Fon Fiyatı": 0.002078,
+      "Günlük Değişim (%)": 1.32
     },
     {
       "Fon Kodu": "KHB",
       "Fon Adı": "KARE PORTFÖY BIST 100 DIŞI ŞİRKETLER HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.11923,
-      "Günlük Değişim (%)": 1.59
+      "Fon Fiyatı": 1.132894,
+      "Günlük Değişim (%)": 1.22
     },
     {
       "Fon Kodu": "KHC",
       "Fon Adı": "PARDUS PORTFÖY KATILIM HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.436266,
-      "Günlük Değişim (%)": 1.01
+      "Fon Fiyatı": 1.46207,
+      "Günlük Değişim (%)": 1.8
     },
     {
       "Fon Kodu": "KHJ",
       "Fon Adı": "ATLAS PORTFÖY KATILIM HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.851059,
-      "Günlük Değişim (%)": 0.69
+      "Fon Fiyatı": 0.859559,
+      "Günlük Değişim (%)": 1.0
     },
     {
       "Fon Kodu": "KIA",
       "Fon Adı": "TRIVE PORTFÖY MUTLAK GETİRİ HEDEFLİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 4.555739,
-      "Günlük Değişim (%)": -0.18
+      "Fon Fiyatı": 4.555139,
+      "Günlük Değişim (%)": -0.01
     },
     {
       "Fon Kodu": "KIB",
       "Fon Adı": "TRIVE PORTFÖY ROBOTİK TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 3.350074,
-      "Günlük Değişim (%)": 0.76
+      "Fon Fiyatı": 3.465073,
+      "Günlük Değişim (%)": 3.43
     },
     {
       "Fon Kodu": "KIE",
       "Fon Adı": "TRIVE PORTFÖY PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 4.81886,
-      "Günlük Değişim (%)": 0.08
+      "Fon Fiyatı": 4.837006,
+      "Günlük Değişim (%)": 0.38
     },
     {
       "Fon Kodu": "KIK",
       "Fon Adı": "KUVEYT TÜRK PORTFÖY İKİNCİ KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.27929,
-      "Günlük Değişim (%)": 0.39
+      "Fon Fiyatı": 1.330543,
+      "Günlük Değişim (%)": 4.01
     },
     {
       "Fon Kodu": "KIS",
       "Fon Adı": "ASTRA PORTFÖY KİRA SERTİFİKASI KATILIM (DÖVİZ) FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 0.230246,
-      "Günlük Değişim (%)": 0.08
+      "Fon Fiyatı": 0.230829,
+      "Günlük Değişim (%)": 0.25
     },
     {
       "Fon Kodu": "KKH",
       "Fon Adı": "İŞ PORTFÖY DENGELİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 6.67274,
-      "Günlük Değişim (%)": 0.75
+      "Fon Fiyatı": 6.788311,
+      "Günlük Değişim (%)": 1.73
     },
     {
       "Fon Kodu": "KLU",
       "Fon Adı": "KUVEYT TÜRK PORTFÖY PARA PİYASASI KATILIM (TL) FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 5.314953,
-      "Günlük Değişim (%)": 0.09
+      "Fon Fiyatı": 5.330095,
+      "Günlük Değişim (%)": 0.28
     },
     {
       "Fon Kodu": "KME",
       "Fon Adı": "KUVEYT TÜRK PORTFÖY TEMKİNLİ KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.69582,
-      "Günlük Değişim (%)": -0.03
+      "Fon Fiyatı": 1.701532,
+      "Günlük Değişim (%)": 0.34
     },
     {
       "Fon Kodu": "KMF",
       "Fon Adı": "AZİMUT PORTFÖY ALTIN KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 3.095748,
-      "Günlük Değişim (%)": 0.29
+      "Fon Fiyatı": 3.132318,
+      "Günlük Değişim (%)": 1.18
     },
     {
       "Fon Kodu": "KMN",
       "Fon Adı": "YAPI KREDİ PORTFÖY KIYMETLİ MADENLER KATILIM FONU",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 0.755943,
-      "Günlük Değişim (%)": 1.45
+      "Fon Fiyatı": 0.787841,
+      "Günlük Değişim (%)": 4.22
     },
     {
       "Fon Kodu": "KNJ",
       "Fon Adı": "KUVEYT TÜRK PORTFÖY ENERJİ KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.815882,
-      "Günlük Değişim (%)": 0.19
+      "Fon Fiyatı": 1.890627,
+      "Günlük Değişim (%)": 4.12
     },
     {
       "Fon Kodu": "KOD",
       "Fon Adı": "YAPI KREDİ PORTFÖY KÜÇÜK ÖLÇEKLİ ŞİRKETLER DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.878365,
-      "Günlük Değişim (%)": 0.57
+      "Fon Fiyatı": 0.910279,
+      "Günlük Değişim (%)": 3.63
     },
     {
       "Fon Kodu": "KOT",
       "Fon Adı": "AZİMUT PORTFÖY KOÇ TOPLULUĞU ŞİRKETLERİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.335249,
-      "Günlük Değişim (%)": 1.6
+      "Fon Fiyatı": 1.358876,
+      "Günlük Değişim (%)": 1.77
     },
     {
       "Fon Kodu": "KPA",
       "Fon Adı": "KUVEYT TÜRK PORTFÖY KAR PAYI ÖDEYEN KATILIM HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.345138,
-      "Günlük Değişim (%)": 0.54
+      "Fon Fiyatı": 1.372155,
+      "Günlük Değişim (%)": 2.01
     },
     {
       "Fon Kodu": "KPC",
       "Fon Adı": "KUVEYT TÜRK PORTFÖY KATILIM HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 17.711066,
-      "Günlük Değişim (%)": 1.17
+      "Fon Fiyatı": 18.072334,
+      "Günlük Değişim (%)": 2.04
     },
     {
       "Fon Kodu": "KPH",
       "Fon Adı": "İŞ PORTFÖY KAR PAYI ÖDEYEN HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.054907,
-      "Günlük Değişim (%)": 0.4
+      "Fon Fiyatı": 1.065339,
+      "Günlük Değişim (%)": 0.99
     },
     {
       "Fon Kodu": "KPI",
       "Fon Adı": "İŞ PORTFÖY PARA PİYASASI KATILIM (TL) FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.617885,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 1.622713,
+      "Günlük Değişim (%)": 0.3
     },
     {
       "Fon Kodu": "KPP",
       "Fon Adı": "KARE PORTFÖY PARA PİYASASI FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 3.370535,
-      "Günlük Değişim (%)": 0.02
+      "Fon Fiyatı": 3.378374,
+      "Günlük Değişim (%)": 0.23
     },
     {
       "Fon Kodu": "KPU",
       "Fon Adı": "KUVEYT TÜRK PORTFÖY İKİNCİ KATILIM HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 3.199414,
-      "Günlük Değişim (%)": 1.0
+      "Fon Fiyatı": 3.262544,
+      "Günlük Değişim (%)": 1.97
     },
     {
       "Fon Kodu": "KRC",
       "Fon Adı": "KARE PORTFÖY BİRİNCİ BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 0.153086,
-      "Günlük Değişim (%)": -0.09
+      "Fon Fiyatı": 0.152682,
+      "Günlük Değişim (%)": -0.26
     },
     {
       "Fon Kodu": "KRF",
       "Fon Adı": "KARE PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 21.519205,
-      "Günlük Değişim (%)": 0.04
+      "Fon Fiyatı": 21.53913,
+      "Günlük Değişim (%)": 0.09
     },
     {
       "Fon Kodu": "KRR",
       "Fon Adı": "İŞ PORTFÖY KARMA FON",
       "Fon Türü": "Karma Şemsiye Fonu",
-      "Fon Fiyatı": 1.078043,
-      "Günlük Değişim (%)": 0.46
+      "Fon Fiyatı": 1.093386,
+      "Günlük Değişim (%)": 1.42
     },
     {
       "Fon Kodu": "KSK",
       "Fon Adı": "AZİMUT PORTFÖY İKİNCİ PARA PİYASASI KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 3.216562,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 3.225772,
+      "Günlük Değişim (%)": 0.29
     },
     {
       "Fon Kodu": "KSR",
       "Fon Adı": "KUVEYT TÜRK PORTFÖY SÜRDÜRÜLEBİLİRLİK KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 4.838545,
-      "Günlük Değişim (%)": 0.47
+      "Fon Fiyatı": 4.984988,
+      "Günlük Değişim (%)": 3.03
     },
     {
       "Fon Kodu": "KST",
       "Fon Adı": "ALLBATROSS PORTFÖY KATILIM HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.526755,
-      "Günlük Değişim (%)": 1.6
+      "Fon Fiyatı": 1.551695,
+      "Günlük Değişim (%)": 1.63
     },
     {
       "Fon Kodu": "KTI",
       "Fon Adı": "AZİMUT PORTFÖY KATILIM HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.714564,
-      "Günlük Değişim (%)": 2.11
+      "Fon Fiyatı": 1.741333,
+      "Günlük Değişim (%)": 1.56
     },
     {
       "Fon Kodu": "KTJ",
       "Fon Adı": "KUVEYT TÜRK PORTFÖY TEKNOLOJİ KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 2.312554,
-      "Günlük Değişim (%)": 0.24
+      "Fon Fiyatı": 2.430848,
+      "Günlük Değişim (%)": 5.12
     },
     {
       "Fon Kodu": "KTM",
       "Fon Adı": "KUVEYT TÜRK PORTFÖY BİRİNCİ KATILIM (TL) FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 21.350381,
-      "Günlük Değişim (%)": 0.33
+      "Fon Fiyatı": 21.51093,
+      "Günlük Değişim (%)": 0.75
     },
     {
       "Fon Kodu": "KTN",
       "Fon Adı": "KUVEYT TÜRK PORTFÖY KİRA SERTİFİKALARI KATILIM (TL) FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 8.532586,
-      "Günlük Değişim (%)": 0.09
+      "Fon Fiyatı": 8.554184,
+      "Günlük Değişim (%)": 0.25
     },
     {
       "Fon Kodu": "KTV",
       "Fon Adı": "KUVEYT TÜRK PORTFÖY KISA VADELİ KİRA SERTİFİKALARI KATILIM (TL) FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 8.433383,
-      "Günlük Değişim (%)": 0.09
+      "Fon Fiyatı": 8.457175,
+      "Günlük Değişim (%)": 0.28
     },
     {
       "Fon Kodu": "KU3",
       "Fon Adı": "KUVEYT TÜRK PORTFÖY ÜÇÜNCÜ KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 0.934033,
-      "Günlük Değişim (%)": 0.68
+      "Fon Fiyatı": 0.967731,
+      "Günlük Değişim (%)": 3.61
     },
     {
       "Fon Kodu": "KUA",
       "Fon Adı": "KUVEYT TÜRK PORTFÖY AGRESİF KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.256944,
-      "Günlük Değişim (%)": 1.04
+      "Fon Fiyatı": 1.283261,
+      "Günlük Değişim (%)": 2.09
     },
     {
       "Fon Kodu": "KUB",
       "Fon Adı": "KARE PORTFÖY DEĞİŞKEN  (DÖVİZ) FONU",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.751437,
-      "Günlük Değişim (%)": 0.28
+      "Fon Fiyatı": 0.760789,
+      "Günlük Değişim (%)": 1.24
     },
     {
       "Fon Kodu": "KUD",
       "Fon Adı": "KUVEYT TÜRK PORTFÖY DİNAMİK KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.634277,
-      "Günlük Değişim (%)": 0.48
+      "Fon Fiyatı": 1.649653,
+      "Günlük Değişim (%)": 0.94
     },
     {
       "Fon Kodu": "KUT",
       "Fon Adı": "KUVEYT TÜRK PORTFÖY KIYMETLİ MADENLER KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 9.611406,
-      "Günlük Değişim (%)": 1.34
+      "Fon Fiyatı": 10.02357,
+      "Günlük Değişim (%)": 4.29
     },
     {
       "Fon Kodu": "KVT",
       "Fon Adı": "AK PORTFÖY ENERJİ ŞİRKETLERİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.057116,
-      "Günlük Değişim (%)": 0.41
+      "Fon Fiyatı": 1.075781,
+      "Günlük Değişim (%)": 1.77
     },
     {
       "Fon Kodu": "KYA",
       "Fon Adı": "KARE PORTFÖY HİSSE SENEDİ FONU(HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.985713,
-      "Günlük Değişim (%)": 0.74
+      "Fon Fiyatı": 0.996194,
+      "Günlük Değişim (%)": 1.06
     },
     {
       "Fon Kodu": "KZL",
       "Fon Adı": "KUVEYT TÜRK PORTFÖY ALTIN KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 24.943392,
-      "Günlük Değişim (%)": -0.33
+      "Fon Fiyatı": 25.38476,
+      "Günlük Değişim (%)": 1.77
     },
     {
       "Fon Kodu": "KZU",
       "Fon Adı": "KUVEYT TÜRK PORTFÖY İKİNCİ ALTIN KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 2.12229,
-      "Günlük Değişim (%)": 0.42
+      "Fon Fiyatı": 2.154007,
+      "Günlük Değişim (%)": 1.49
     },
     {
       "Fon Kodu": "LKF",
       "Fon Adı": "İŞ PORTFÖY ALTIN KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 0.940127,
-      "Günlük Değişim (%)": -0.06
+      "Fon Fiyatı": 0.954985,
+      "Günlük Değişim (%)": 1.58
     },
     {
       "Fon Kodu": "LKT",
       "Fon Adı": "AKTİF PORTFÖY İKİNCİ PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 2.057319,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 2.061977,
+      "Günlük Değişim (%)": 0.23
     },
     {
       "Fon Kodu": "LTL",
       "Fon Adı": "AHLATCI PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.09108,
-      "Günlük Değişim (%)": 1.07
+      "Fon Fiyatı": 1.107529,
+      "Günlük Değişim (%)": 1.51
     },
     {
       "Fon Kodu": "MAC",
       "Fon Adı": "MARMARA CAPITAL PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.588607,
-      "Günlük Değişim (%)": 0.58
+      "Fon Fiyatı": 0.594737,
+      "Günlük Değişim (%)": 1.04
     },
     {
       "Fon Kodu": "MAD",
       "Fon Adı": "MEKSA PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.888822,
-      "Günlük Değişim (%)": 1.09
+      "Fon Fiyatı": 0.897492,
+      "Günlük Değişim (%)": 0.98
     },
     {
       "Fon Kodu": "MBL",
       "Fon Adı": "MEKSA PORTFÖY İKİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.315168,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 0.316097,
+      "Günlük Değişim (%)": 0.29
     },
     {
       "Fon Kodu": "MBR",
       "Fon Adı": "MT PORTFÖY BİRİNCİ BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 1.735166,
-      "Günlük Değişim (%)": 0.05
+      "Fon Fiyatı": 1.737999,
+      "Günlük Değişim (%)": 0.16
     },
     {
       "Fon Kodu": "MD1",
       "Fon Adı": "MT PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.596108,
-      "Günlük Değişim (%)": 0.86
+      "Fon Fiyatı": 1.619799,
+      "Günlük Değişim (%)": 1.48
     },
     {
       "Fon Kodu": "MD2",
       "Fon Adı": "MT PORTFÖY İKİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.749414,
-      "Günlük Değişim (%)": -0.01
+      "Fon Fiyatı": 1.752942,
+      "Günlük Değişim (%)": 0.2
     },
     {
       "Fon Kodu": "MET",
       "Fon Adı": "GARANTİ PORTFÖY METAVERSE VE YENİ TEKNOLOJİLER DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 5.574182,
-      "Günlük Değişim (%)": 2.76
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "MHF",
       "Fon Adı": "MT PORTFÖY BIST HALKA ARZ ŞİRKETLERİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.097582,
-      "Günlük Değişim (%)": 1.49
+      "Fon Fiyatı": 1.119538,
+      "Günlük Değişim (%)": 2.0
     },
     {
       "Fon Kodu": "MJB",
       "Fon Adı": "AKTİF PORTFÖY BİRİNCİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
       "Fon Fiyatı": 6.531512,
-      "Günlük Değişim (%)": 1.2
+      "Günlük Değişim (%)": 0.0
     },
     {
       "Fon Kodu": "MJG",
       "Fon Adı": "AKTİF PORTFÖY GÜMÜŞ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
       "Fon Fiyatı": 7.56084,
-      "Günlük Değişim (%)": 3.06
+      "Günlük Değişim (%)": 0.0
     },
     {
       "Fon Kodu": "MKA",
       "Fon Adı": "MARMARA CAPİTAL PORTFÖY KATILIM HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.94802,
-      "Günlük Değişim (%)": 0.99
+      "Fon Fiyatı": 0.96136,
+      "Günlük Değişim (%)": 1.41
     },
     {
       "Fon Kodu": "MKG",
       "Fon Adı": "AKTİF PORTFÖY ALTIN KATILIM FONU",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 15.677975,
-      "Günlük Değişim (%)": 0.51
+      "Fon Fiyatı": 15.835462,
+      "Günlük Değişim (%)": 1.0
     },
     {
       "Fon Kodu": "MMH",
       "Fon Adı": "AKTİF PORTFÖY BIST 30 ENDEKSİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 14.437246,
-      "Günlük Değişim (%)": 0.75
+      "Fon Fiyatı": 14.729349,
+      "Günlük Değişim (%)": 2.02
     },
     {
       "Fon Kodu": "MPE",
       "Fon Adı": "MT PORTFÖY PARA PİYASASI KATILIM (TL) FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.49661,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 1.5013,
+      "Günlük Değişim (%)": 0.31
     },
     {
       "Fon Kodu": "MPF",
       "Fon Adı": "AKTİF PORTFÖY KISA VADELİ KİRA SERTİFİKASI KATILIM (TL) FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 9.146125,
-      "Günlük Değişim (%)": 0.09
+      "Fon Fiyatı": 9.172302,
+      "Günlük Değişim (%)": 0.29
     },
     {
       "Fon Kodu": "MPK",
       "Fon Adı": "AKTİF PORTFÖY KİRA SERTİFİKASI KATILIM (TL) FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 10.838781,
-      "Günlük Değişim (%)": 0.09
+      "Fon Fiyatı": 10.86554,
+      "Günlük Değişim (%)": 0.25
     },
     {
       "Fon Kodu": "MPL",
       "Fon Adı": "MT PORTFÖY PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 2.215615,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 2.220498,
+      "Günlük Değişim (%)": 0.22
     },
     {
       "Fon Kodu": "MPS",
       "Fon Adı": "AKTİF PORTFÖY KATILIM HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 19.537702,
-      "Günlük Değişim (%)": 1.99
+      "Fon Fiyatı": 19.822493,
+      "Günlük Değişim (%)": 1.46
     },
     {
       "Fon Kodu": "MTD",
       "Fon Adı": "BV PORTFÖY MALZEME TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.970092,
-      "Günlük Değişim (%)": 2.23
+      "Fon Fiyatı": 0.992883,
+      "Günlük Değişim (%)": 2.35
     },
     {
       "Fon Kodu": "MTH",
       "Fon Adı": "MT PORTFÖY BİRİNCİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.605875,
-      "Günlük Değişim (%)": 1.23
+      "Fon Fiyatı": 1.637587,
+      "Günlük Değişim (%)": 1.97
     },
     {
       "Fon Kodu": "MTK",
       "Fon Adı": "MT PORTFÖY KATILIM HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.170677,
-      "Günlük Değişim (%)": 1.54
+      "Fon Fiyatı": 1.195215,
+      "Günlük Değişim (%)": 2.1
     },
     {
       "Fon Kodu": "MTS",
       "Fon Adı": "AKTİF PORTFÖY TARIM VE SÜRDÜRÜLEBİLİRLİK FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
       "Fon Fiyatı": 2.474265,
-      "Günlük Değişim (%)": 0.94
+      "Günlük Değişim (%)": 0.0
     },
     {
       "Fon Kodu": "MTV",
       "Fon Adı": "AK PORTFÖY METAVERSE VE DİJİTAL YAŞAM TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 4.793571,
-      "Günlük Değişim (%)": 0.14
+      "Fon Fiyatı": 4.999729,
+      "Günlük Değişim (%)": 4.3
     },
     {
       "Fon Kodu": "MTX",
       "Fon Adı": "TEB PORTFÖY ÜÇÜNCÜ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 4.466545,
-      "Günlük Değişim (%)": 0.18
+      "Fon Fiyatı": 4.62095,
+      "Günlük Değişim (%)": 3.46
     },
     {
       "Fon Kodu": "NAK",
       "Fon Adı": "NEO PORTFÖY ALTIN KATILIM FONU",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 0.957186,
-      "Günlük Değişim (%)": -0.3
+      "Fon Fiyatı": 0.972672,
+      "Günlük Değişim (%)": 1.62
     },
     {
       "Fon Kodu": "NAU",
       "Fon Adı": "NEO PORTFÖY ALTIN FONU",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 2.756427,
-      "Günlük Değişim (%)": -0.51
+      "Fon Fiyatı": 2.790384,
+      "Günlük Değişim (%)": 1.23
     },
     {
       "Fon Kodu": "NBO",
       "Fon Adı": "NEO PORTFÖY BORÇLANMA ARACI FONLARI FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 1.650741,
-      "Günlük Değişim (%)": -0.02
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "NHP",
       "Fon Adı": "NEO PORTFÖY BİRİNCİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 5.808773,
-      "Günlük Değişim (%)": -0.11
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "NHY",
       "Fon Adı": "NEO PORTFÖY BİRİNCİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 4.051081,
-      "Günlük Değişim (%)": 1.69
+      "Fon Fiyatı": 4.068213,
+      "Günlük Değişim (%)": 0.42
     },
     {
       "Fon Kodu": "NJF",
       "Fon Adı": "NUROL PORTFÖY ALTIN KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 11.362408,
-      "Günlük Değişim (%)": -0.08
+      "Fon Fiyatı": 11.527898,
+      "Günlük Değişim (%)": 1.46
     },
     {
       "Fon Kodu": "NJR",
       "Fon Adı": "NUROL PORTFÖY BİRİNCİ BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 6.26062,
-      "Günlük Değişim (%)": -0.01
+      "Fon Fiyatı": 6.268049,
+      "Günlük Değişim (%)": 0.12
     },
     {
       "Fon Kodu": "NJY",
       "Fon Adı": "NUROL PORTFÖY BİRİNCİ KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 8.254668,
-      "Günlük Değişim (%)": 0.11
+      "Fon Fiyatı": 8.276589,
+      "Günlük Değişim (%)": 0.27
     },
     {
       "Fon Kodu": "NKC",
       "Fon Adı": "NEO PORTFÖY İKİNCİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.983607,
-      "Günlük Değişim (%)": 0.48
+      "Fon Fiyatı": 1.002436,
+      "Günlük Değişim (%)": 1.91
     },
     {
       "Fon Kodu": "NKM",
       "Fon Adı": "NEO PORTFÖY KATILIM HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.756653,
-      "Günlük Değişim (%)": -0.03
+      "Fon Fiyatı": 0.772419,
+      "Günlük Değişim (%)": 2.08
     },
     {
       "Fon Kodu": "NKP",
       "Fon Adı": "NEO PORTFÖY KAR PAYI ÖDEYEN DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.966746,
-      "Günlük Değişim (%)": 1.63
+      "Fon Fiyatı": 0.979786,
+      "Günlük Değişim (%)": 1.35
     },
     {
       "Fon Kodu": "NKT",
       "Fon Adı": "NUROL PORTFÖY BİRİNCİ KATILIM HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.255191,
-      "Günlük Değişim (%)": 0.9
+      "Fon Fiyatı": 1.279216,
+      "Günlük Değişim (%)": 1.91
     },
     {
       "Fon Kodu": "NLE",
       "Fon Adı": "NUROL PORTFÖY EMLAK SEKTÖRÜ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.327749,
-      "Günlük Değişim (%)": 1.1
+      "Fon Fiyatı": 1.32976,
+      "Günlük Değişim (%)": 0.15
     },
     {
       "Fon Kodu": "NNF",
       "Fon Adı": "HEDEF PORTFÖY BİRİNCİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 17.674795,
-      "Günlük Değişim (%)": 0.46
+      "Fon Fiyatı": 18.032461,
+      "Günlük Değişim (%)": 2.02
     },
     {
       "Fon Kodu": "NPH",
       "Fon Adı": "NUROL PORTFÖY BİRİNCİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.274083,
-      "Günlük Değişim (%)": 0.42
+      "Fon Fiyatı": 1.289415,
+      "Günlük Değişim (%)": 1.2
     },
     {
       "Fon Kodu": "NRC",
       "Fon Adı": "NEO PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 7.990336,
-      "Günlük Değişim (%)": 1.61
+      "Fon Fiyatı": 8.032324,
+      "Günlük Değişim (%)": 0.53
     },
     {
       "Fon Kodu": "NRG",
       "Fon Adı": "NEO PORTFÖY BİRİNCİ PARA PİYASASI FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 6.062039,
-      "Günlük Değişim (%)": 0.08
+      "Fon Fiyatı": 6.075953,
+      "Günlük Değişim (%)": 0.23
     },
     {
       "Fon Kodu": "NSP",
       "Fon Adı": "NUROL PORTFÖY PARA PİYASASI KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 2.033588,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 2.039867,
+      "Günlük Değişim (%)": 0.31
     },
     {
       "Fon Kodu": "NST",
       "Fon Adı": "İŞ PORTFÖY EMLAK SEKTÖRÜ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.933361,
-      "Günlük Değişim (%)": 0.76
+      "Fon Fiyatı": 0.936113,
+      "Günlük Değişim (%)": 0.29
     },
     {
       "Fon Kodu": "NTI",
       "Fon Adı": "NEO PORTFÖY TEKNOLOJİ VE İNOVASYON DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.197413,
-      "Günlük Değişim (%)": 1.48
+      "Fon Fiyatı": 1.226035,
+      "Günlük Değişim (%)": 2.39
     },
     {
       "Fon Kodu": "NUH",
       "Fon Adı": "NEO PORTFÖY ÜÇÜNCÜ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.045705,
-      "Günlük Değişim (%)": 0.75
+      "Fon Fiyatı": 1.063706,
+      "Günlük Değişim (%)": 1.72
     },
     {
       "Fon Kodu": "NVB",
       "Fon Adı": "NEO PORTFÖY İKİNCİ PARA PİYASASI (TL) FON",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 5.251267,
-      "Günlük Değişim (%)": 0.08
+      "Fon Fiyatı": 5.26337,
+      "Günlük Değişim (%)": 0.23
     },
     {
       "Fon Kodu": "NZH",
       "Fon Adı": "NEO PORTFÖY İKİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 3.020275,
-      "Günlük Değişim (%)": 1.15
+      "Fon Fiyatı": 3.095173,
+      "Günlük Değişim (%)": 2.48
     },
     {
       "Fon Kodu": "OBI",
       "Fon Adı": "OYAK PORTFÖY İKİNCİ BORÇLANMA ARAÇLARI (TL) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 3.362886,
-      "Günlük Değişim (%)": -0.62
+      "Fon Fiyatı": 3.340799,
+      "Günlük Değişim (%)": -0.66
     },
     {
       "Fon Kodu": "OBP",
       "Fon Adı": "OYAK PORTFÖY İKİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.208281,
-      "Günlük Değişim (%)": -0.44
+      "Fon Fiyatı": 0.207742,
+      "Günlük Değişim (%)": -0.26
     },
     {
       "Fon Kodu": "ODG",
       "Fon Adı": "ONE PORTFÖY İKİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.234347,
-      "Günlük Değişim (%)": 0.12
+      "Fon Fiyatı": 1.237664,
+      "Günlük Değişim (%)": 0.27
     },
     {
       "Fon Kodu": "ODV",
       "Fon Adı": "AK PORTFÖY ÜÇÜNCÜ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 20.813146,
-      "Günlük Değişim (%)": 0.14
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "OFI",
       "Fon Adı": "OYAK PORTFÖY İKİNCİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 3.776708,
-      "Günlük Değişim (%)": 1.61
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "OFS",
       "Fon Adı": "OYAK PORTFÖY BİRİNCİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 7.956039,
-      "Günlük Değişim (%)": 1.05
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "OGD",
       "Fon Adı": "OYAK PORTFÖY ALTIN KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 10.336574,
-      "Günlük Değişim (%)": -0.13
+      "Fon Fiyatı": 10.512915,
+      "Günlük Değişim (%)": 1.71
     },
     {
       "Fon Kodu": "OHB",
       "Fon Adı": "OYAK PORTFÖY BİRİNCİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 20.305767,
-      "Günlük Değişim (%)": 0.8
+      "Fon Fiyatı": 20.679343,
+      "Günlük Değişim (%)": 1.84
     },
     {
       "Fon Kodu": "OHK",
       "Fon Adı": "OYAK PORTFÖY KATILIM HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 2.387842,
-      "Günlük Değişim (%)": 1.29
+      "Fon Fiyatı": 2.435687,
+      "Günlük Değişim (%)": 2.0
     },
     {
       "Fon Kodu": "OIL",
       "Fon Adı": "OSMANLI PORTFÖY ALTIN FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 3.471327,
-      "Günlük Değişim (%)": 0.39
+      "Fon Fiyatı": 3.475483,
+      "Günlük Değişim (%)": 0.12
     },
     {
       "Fon Kodu": "OIR",
       "Fon Adı": "OSMANLI PORTFÖY DENGELİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 5.038977,
-      "Günlük Değişim (%)": 0.21
+      "Fon Fiyatı": 5.038217,
+      "Günlük Değişim (%)": -0.02
     },
     {
       "Fon Kodu": "OJK",
       "Fon Adı": "QNB PORTFÖY ALTIN FONU",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 12.019914,
-      "Günlük Değişim (%)": 0.22
+      "Fon Fiyatı": 12.171956,
+      "Günlük Değişim (%)": 1.26
     },
     {
       "Fon Kodu": "OJT",
       "Fon Adı": "QNB PORTFÖY TEKNOLOJİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 10.91954,
-      "Günlük Değişim (%)": 1.33
+      "Fon Fiyatı": 11.321461,
+      "Günlük Değişim (%)": 3.68
     },
     {
       "Fon Kodu": "OKD",
       "Fon Adı": "OYAK PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.565459,
-      "Günlük Değişim (%)": 0.46
+      "Fon Fiyatı": 0.571576,
+      "Günlük Değişim (%)": 1.08
     },
     {
       "Fon Kodu": "OKP",
       "Fon Adı": "OYAK PORTFÖY BİRİNCİ KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 7.098473,
-      "Günlük Değişim (%)": 0.03
+      "Fon Fiyatı": 7.111505,
+      "Günlük Değişim (%)": 0.18
     },
     {
       "Fon Kodu": "OKT",
       "Fon Adı": "OYAK PORTFÖY BİRİNCİ BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 0.179941,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 0.180499,
+      "Günlük Değişim (%)": 0.31
     },
     {
       "Fon Kodu": "OLD",
       "Fon Adı": "QNB PORTFÖY TEMİZ ENERJİ VE SU FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 2.892203,
-      "Günlük Değişim (%)": 1.34
+      "Fon Fiyatı": 2.976776,
+      "Günlük Değişim (%)": 2.92
     },
     {
       "Fon Kodu": "OLE",
       "Fon Adı": "OSMANLI PORTFÖY BİRİNCİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 5.564407,
-      "Günlük Değişim (%)": 0.08
+      "Fon Fiyatı": 5.567345,
+      "Günlük Değişim (%)": 0.05
     },
     {
       "Fon Kodu": "OMG",
       "Fon Adı": "AZİMUT PORTFÖY İKİNCİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.588645,
-      "Günlük Değişim (%)": 1.29
+      "Fon Fiyatı": 1.620451,
+      "Günlük Değişim (%)": 2.0
     },
     {
       "Fon Kodu": "OPB",
       "Fon Adı": "OSMANLI PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 12.244634,
-      "Günlük Değişim (%)": -0.2
+      "Fon Fiyatı": 12.333188,
+      "Günlük Değişim (%)": 0.72
     },
     {
       "Fon Kodu": "OPF",
       "Fon Adı": "OSMANLI PORTFÖY AGRESİF DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 2.88917,
-      "Günlük Değişim (%)": 0.49
+      "Fon Fiyatı": 2.968146,
+      "Günlük Değişim (%)": 2.73
     },
     {
       "Fon Kodu": "OPH",
       "Fon Adı": "OSMANLI PORTFÖY BİRİNCİ HİSSE SENEDİ FONU(HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 20.782428,
-      "Günlük Değişim (%)": 0.72
+      "Fon Fiyatı": 21.215746,
+      "Günlük Değişim (%)": 2.09
     },
     {
       "Fon Kodu": "OPI",
       "Fon Adı": "OSMANLI PORTFÖY KAR PAYI ÖDEYEN HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 18.553796,
-      "Günlük Değişim (%)": 0.91
+      "Fon Fiyatı": 18.893482,
+      "Günlük Değişim (%)": 1.83
     },
     {
       "Fon Kodu": "OPL",
       "Fon Adı": "OSMANLI PORTFÖY İKİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 8.988135,
-      "Günlük Değişim (%)": 0.65
+      "Fon Fiyatı": 9.068484,
+      "Günlük Değişim (%)": 0.89
     },
     {
       "Fon Kodu": "OSD",
       "Fon Adı": "OSMANLI PORTFÖY ÖZEL SEKTÖR BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 14.929293,
-      "Günlük Değişim (%)": 0.12
+      "Fon Fiyatı": 14.979864,
+      "Günlük Değişim (%)": 0.34
     },
     {
       "Fon Kodu": "OSL",
       "Fon Adı": "OSMANLI PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 0.171045,
-      "Günlük Değişim (%)": -0.01
+      "Fon Fiyatı": 0.171216,
+      "Günlük Değişim (%)": 0.1
     },
     {
       "Fon Kodu": "OTJ",
       "Fon Adı": "OYAK PORTFÖY KIYMETLİ MADENLER KATILIM FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 5.489964,
-      "Günlük Değişim (%)": 3.62
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "OTM",
       "Fon Adı": "AZİMUT PORTFÖY OTOMOTİV SEKTÖRÜ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.286757,
-      "Günlük Değişim (%)": 0.9
+      "Fon Fiyatı": 1.314949,
+      "Günlük Değişim (%)": 2.19
     },
     {
       "Fon Kodu": "OVD",
       "Fon Adı": "QNB PORTFÖY EMTİA FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 3.273776,
-      "Günlük Değişim (%)": 1.52
+      "Fon Fiyatı": 3.334156,
+      "Günlük Değişim (%)": 1.84
     },
     {
       "Fon Kodu": "PAB",
       "Fon Adı": "A1 CAPİTAL PORTFÖY PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 0.008874,
-      "Günlük Değişim (%)": 0.05
+      "Fon Fiyatı": 0.008886,
+      "Günlük Değişim (%)": 0.14
     },
     {
       "Fon Kodu": "PAF",
       "Fon Adı": "PARDUS PORTFÖY ALTIN FONU",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 3.154469,
-      "Günlük Değişim (%)": -0.21
+      "Fon Fiyatı": 3.206764,
+      "Günlük Değişim (%)": 1.66
     },
     {
       "Fon Kodu": "PBI",
       "Fon Adı": "PARDUS PORTFÖY BİRİNCİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 1.97158,
-      "Günlük Değişim (%)": 0.46
+      "Fon Fiyatı": 1.970609,
+      "Günlük Değişim (%)": -0.05
     },
     {
       "Fon Kodu": "PBR",
@@ -3099,43 +3099,43 @@
       "Fon Kodu": "PDD",
       "Fon Adı": "ASTRA PORTFÖY KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 6.087758,
-      "Günlük Değişim (%)": -0.06
+      "Fon Fiyatı": 6.093908,
+      "Günlük Değişim (%)": 0.1
     },
     {
       "Fon Kodu": "PEA",
       "Fon Adı": "PERFORM PORTFÖY ALTIN FONU",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 1.299239,
-      "Günlük Değişim (%)": -0.34
+      "Fon Fiyatı": 1.321454,
+      "Günlük Değişim (%)": 1.71
     },
     {
       "Fon Kodu": "PFO",
       "Fon Adı": "PHİLLİP PORTFÖY FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 2.148546,
-      "Günlük Değişim (%)": -0.29
+      "Fon Fiyatı": 2.152875,
+      "Günlük Değişim (%)": 0.2
     },
     {
       "Fon Kodu": "PFS",
       "Fon Adı": "ATLAS PORTFÖY FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 2.577595,
-      "Günlük Değişim (%)": 0.65
+      "Fon Fiyatı": 2.58238,
+      "Günlük Değişim (%)": 0.19
     },
     {
       "Fon Kodu": "PGD",
       "Fon Adı": "ASTRA PORTFÖY AGRESİF DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.895635,
-      "Günlük Değişim (%)": 0.12
+      "Fon Fiyatı": 1.897742,
+      "Günlük Değişim (%)": 0.11
     },
     {
       "Fon Kodu": "PGS",
       "Fon Adı": "AZİMUT PORTFÖY PAY GERİ ALIMI YAPAN ŞİRKETLER HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.027762,
-      "Günlük Değişim (%)": 0.98
+      "Fon Fiyatı": 1.03432,
+      "Günlük Değişim (%)": 0.64
     },
     {
       "Fon Kodu": "PHE",
@@ -3148,659 +3148,659 @@
       "Fon Kodu": "PHI",
       "Fon Adı": "PİRAMİT PORTFÖY HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.282031,
-      "Günlük Değişim (%)": 0.35
+      "Fon Fiyatı": 1.306874,
+      "Günlük Değişim (%)": 1.94
     },
     {
       "Fon Kodu": "PHK",
       "Fon Adı": "PHİLLİP PORTFÖY KATILIM HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.346971,
-      "Günlük Değişim (%)": 1.23
+      "Fon Fiyatı": 1.370556,
+      "Günlük Değişim (%)": 1.75
     },
     {
       "Fon Kodu": "PID",
       "Fon Adı": "PİRAMİT PORTFÖY DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.839886,
-      "Günlük Değişim (%)": 0.7
+      "Fon Fiyatı": 1.854562,
+      "Günlük Değişim (%)": 0.8
     },
     {
       "Fon Kodu": "PIL",
       "Fon Adı": "ROTA PORTFÖY PİL TEKNOLOJİLERİ VE ENERJİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 3.160304,
-      "Günlük Değişim (%)": 2.8
+      "Fon Fiyatı": 3.216733,
+      "Günlük Değişim (%)": 1.79
     },
     {
       "Fon Kodu": "PIR",
       "Fon Adı": "PİRAMİT PORTFÖY ALTIN FONU",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 1.496837,
-      "Günlük Değişim (%)": 1.01
+      "Fon Fiyatı": 1.519623,
+      "Günlük Değişim (%)": 1.52
     },
     {
       "Fon Kodu": "PJL",
       "Fon Adı": "PHİLLİP PORTFÖY PARA PİYASASI FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 5.712993,
-      "Günlük Değişim (%)": 0.08
+      "Fon Fiyatı": 5.726556,
+      "Günlük Değişim (%)": 0.24
     },
     {
       "Fon Kodu": "PKF",
       "Fon Adı": "ATA PORTFÖY ALTIN KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 4.25345,
-      "Günlük Değişim (%)": -0.2
+      "Fon Fiyatı": 4.322014,
+      "Günlük Değişim (%)": 1.61
     },
     {
       "Fon Kodu": "PKR",
       "Fon Adı": "ROTA PORTFÖY PARA PİYASASI KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.68694,
-      "Günlük Değişim (%)": 0.09
+      "Fon Fiyatı": 1.69204,
+      "Günlük Değişim (%)": 0.3
     },
     {
       "Fon Kodu": "PLR",
       "Fon Adı": "OSMANLI PORTFÖY PARA PİYASASI FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 1.830203,
-      "Günlük Değişim (%)": 0.05
+      "Fon Fiyatı": 1.834265,
+      "Günlük Değişim (%)": 0.22
     },
     {
       "Fon Kodu": "PNU",
       "Fon Adı": "PUSULA PORTFÖY İKİNCİ PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 1.2579,
-      "Günlük Değişim (%)": -0.05
+      "Fon Fiyatı": 1.257894,
+      "Günlük Değişim (%)": 0.0
     },
     {
       "Fon Kodu": "PP1",
       "Fon Adı": "PARDUS PORTFÖY BİRİNCİ KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.260683,
-      "Günlük Değişim (%)": 1.08
+      "Fon Fiyatı": 1.27316,
+      "Günlük Değişim (%)": 0.99
     },
     {
       "Fon Kodu": "PPB",
       "Fon Adı": "PHİLLİP PORTFÖY BİRİNCİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 8.449927,
-      "Günlük Değişim (%)": 0.74
+      "Fon Fiyatı": 8.55378,
+      "Günlük Değişim (%)": 1.23
     },
     {
       "Fon Kodu": "PPG",
       "Fon Adı": "ALBARAKA PORTFÖY PARA PİYASASI KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.597068,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 1.601881,
+      "Günlük Değişim (%)": 0.3
     },
     {
       "Fon Kodu": "PPH",
       "Fon Adı": "PARDUS PORTFÖY BIST 100 DIŞI ŞİRKETLER HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.964561,
-      "Günlük Değişim (%)": 0.52
+      "Fon Fiyatı": 0.972224,
+      "Günlük Değişim (%)": 0.79
     },
     {
       "Fon Kodu": "PPI",
       "Fon Adı": "YAPI KREDİ PORTFÖY ÜÇÜNCÜ PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 2.511831,
-      "Günlük Değişim (%)": 0.05
+      "Fon Fiyatı": 2.516329,
+      "Günlük Değişim (%)": 0.18
     },
     {
       "Fon Kodu": "PPK",
       "Fon Adı": "QNB PORTFÖY PARA PİYASASI KATILIM (TL) FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 2.476068,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 2.483489,
+      "Günlük Değişim (%)": 0.3
     },
     {
       "Fon Kodu": "PPN",
       "Fon Adı": "NUROL PORTFÖY PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 6.335753,
-      "Günlük Değişim (%)": 0.06
+      "Fon Fiyatı": 6.350515,
+      "Günlük Değişim (%)": 0.23
     },
     {
       "Fon Kodu": "PPP",
       "Fon Adı": "PERFORM PORTFÖY PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 3.435919,
-      "Günlük Değişim (%)": 0.15
+      "Fon Fiyatı": 3.443398,
+      "Günlük Değişim (%)": 0.22
     },
     {
       "Fon Kodu": "PPT",
       "Fon Adı": "ATLAS PORTFÖY PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 2.061955,
-      "Günlük Değişim (%)": 0.03
+      "Fon Fiyatı": 2.063538,
+      "Günlük Değişim (%)": 0.08
     },
     {
       "Fon Kodu": "PPZ",
       "Fon Adı": "AZİMUT PORTFÖY PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 7.235814,
-      "Günlük Değişim (%)": 0.06
+      "Fon Fiyatı": 7.253634,
+      "Günlük Değişim (%)": 0.25
     },
     {
       "Fon Kodu": "PRD",
       "Fon Adı": "PİRAMİT PORTFÖY PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 2.591494,
-      "Günlük Değişim (%)": 0.08
+      "Fon Fiyatı": 2.598439,
+      "Günlük Değişim (%)": 0.27
     },
     {
       "Fon Kodu": "PRH",
       "Fon Adı": "AURA PORTFÖY PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 2.293898,
-      "Günlük Değişim (%)": 0.09
+      "Fon Fiyatı": 2.298046,
+      "Günlük Değişim (%)": 0.18
     },
     {
       "Fon Kodu": "PRR",
       "Fon Adı": "INVEO PORTFÖY PARA PİYASASI KATILIM (TL) FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.471199,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 1.475721,
+      "Günlük Değişim (%)": 0.31
     },
     {
       "Fon Kodu": "PRY",
       "Fon Adı": "PUSULA PORTFÖY PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 3.020506,
-      "Günlük Değişim (%)": -6.57
+      "Fon Fiyatı": 3.02049,
+      "Günlük Değişim (%)": 0.0
     },
     {
       "Fon Kodu": "PSH",
       "Fon Adı": "DENİZ PORTFÖY PERAKENDE SEKTÖRÜ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.764863,
-      "Günlük Değişim (%)": 0.09
+      "Fon Fiyatı": 0.773079,
+      "Günlük Değişim (%)": 1.07
     },
     {
       "Fon Kodu": "PTN",
       "Fon Adı": "PHİLLİP PORTFÖY ALTIN FONU",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 1.461742,
-      "Günlük Değişim (%)": 0.61
+      "Fon Fiyatı": 1.486072,
+      "Günlük Değişim (%)": 1.66
     },
     {
       "Fon Kodu": "PTO",
       "Fon Adı": "PARDUS PORTFÖY TEMETTÜ ÖDEYEN ŞİRKETLER HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.851729,
-      "Günlük Değişim (%)": 1.04
+      "Fon Fiyatı": 1.880226,
+      "Günlük Değişim (%)": 1.54
     },
     {
       "Fon Kodu": "PTP",
       "Fon Adı": "AHLATCI PORTFÖY PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 1.311105,
-      "Günlük Değişim (%)": 0.03
+      "Fon Fiyatı": 1.313422,
+      "Günlük Değişim (%)": 0.18
     },
     {
       "Fon Kodu": "PUK",
       "Fon Adı": "PUSULA PORTFÖY KATILIM HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.0921,
-      "Günlük Değişim (%)": 0.32
+      "Fon Fiyatı": 1.10093,
+      "Günlük Değişim (%)": 0.81
     },
     {
       "Fon Kodu": "RBA",
       "Fon Adı": "ALBARAKA PORTFÖY BEREKET VAKFI NA DESTEK ALTIN KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 19.356433,
-      "Günlük Değişim (%)": -0.14
+      "Fon Fiyatı": 19.667246,
+      "Günlük Değişim (%)": 1.61
     },
     {
       "Fon Kodu": "RBB",
       "Fon Adı": "RE-PIE PORTFÖY BİRİNCİ BORÇLANMA ARAÇLARI (TL) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 1.624365,
-      "Günlük Değişim (%)": 0.04
+      "Fon Fiyatı": 1.621405,
+      "Günlük Değişim (%)": -0.18
     },
     {
       "Fon Kodu": "RBF",
       "Fon Adı": "ROTA PORTFÖY BİRİNCİ BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 1.908932,
-      "Günlük Değişim (%)": -0.31
+      "Fon Fiyatı": 1.898937,
+      "Günlük Değişim (%)": -0.52
     },
     {
       "Fon Kodu": "RBH",
       "Fon Adı": "ALBARAKA PORTFÖY KATILIM HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 27.665698,
-      "Günlük Değişim (%)": 1.19
+      "Fon Fiyatı": 28.178271,
+      "Günlük Değişim (%)": 1.85
     },
     {
       "Fon Kodu": "RBK",
       "Fon Adı": "ALBARAKA PORTFÖY KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 9.350325,
-      "Günlük Değişim (%)": 0.11
+      "Fon Fiyatı": 9.397476,
+      "Günlük Değişim (%)": 0.5
     },
     {
       "Fon Kodu": "RBP",
       "Fon Adı": "RE-PIE PORTFÖY BİRİNCİ PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 2.505774,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 2.512386,
+      "Günlük Değişim (%)": 0.26
     },
     {
       "Fon Kodu": "RBT",
       "Fon Adı": "ALBARAKA PORTFÖY KİRA SERTİFİKALARI  KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 7.236169,
-      "Günlük Değişim (%)": 0.09
+      "Fon Fiyatı": 7.256539,
+      "Günlük Değişim (%)": 0.28
     },
     {
       "Fon Kodu": "RBV",
       "Fon Adı": "ALBARAKA PORTFÖY KISA VADELİ KİRA SERTİFİKALARI KATILIM (TL) FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 7.590693,
-      "Günlük Değişim (%)": 0.09
+      "Fon Fiyatı": 7.611586,
+      "Günlük Değişim (%)": 0.28
     },
     {
       "Fon Kodu": "RCV",
       "Fon Adı": "AZİMUT PORTFÖY BİRİNCİ ÇOKLU VARLIK KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.642783,
-      "Günlük Değişim (%)": 0.65
+      "Fon Fiyatı": 1.654255,
+      "Günlük Değişim (%)": 0.7
     },
     {
       "Fon Kodu": "RD1",
       "Fon Adı": "ROTA PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 2.046935,
-      "Günlük Değişim (%)": 0.87
+      "Fon Fiyatı": 2.030165,
+      "Günlük Değişim (%)": -0.82
     },
     {
       "Fon Kodu": "RGD",
       "Fon Adı": "RE-PIE PORTFÖY AGRESİF DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.049255,
-      "Günlük Değişim (%)": 1.08
+      "Fon Fiyatı": 1.060291,
+      "Günlük Değişim (%)": 1.05
     },
     {
       "Fon Kodu": "RHI",
       "Fon Adı": "RE-PIE PORTFÖY BİRİNCİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.561617,
-      "Günlük Değişim (%)": 0.67
+      "Fon Fiyatı": 1.581644,
+      "Günlük Değişim (%)": 1.28
     },
     {
       "Fon Kodu": "RHS",
       "Fon Adı": "ROTA PORTFÖY HİSSE SENEDİ (TL) FON (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 6.297604,
-      "Günlük Değişim (%)": 0.59
+      "Fon Fiyatı": 6.411922,
+      "Günlük Değişim (%)": 1.82
     },
     {
       "Fon Kodu": "RIK",
       "Fon Adı": "RE-PIE PORTFÖY İKİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 4.232953,
-      "Günlük Değişim (%)": -0.01
+      "Fon Fiyatı": 4.251507,
+      "Günlük Değişim (%)": 0.44
     },
     {
       "Fon Kodu": "RJG",
       "Fon Adı": "RE-PIE PORTFÖY ALTIN KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 3.085429,
-      "Günlük Değişim (%)": 0.53
+      "Fon Fiyatı": 3.115714,
+      "Günlük Değişim (%)": 0.98
     },
     {
       "Fon Kodu": "RKC",
       "Fon Adı": "ROTA PORTFÖY İKİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.758076,
-      "Günlük Değişim (%)": -0.52
+      "Fon Fiyatı": 1.769186,
+      "Günlük Değişim (%)": 0.63
     },
     {
       "Fon Kodu": "RKS",
       "Fon Adı": "ROTA PORTFÖY KİRA SERTİFİKALARI KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 2.227921,
-      "Günlük Değişim (%)": 0.09
+      "Fon Fiyatı": 2.234265,
+      "Günlük Değişim (%)": 0.28
     },
     {
       "Fon Kodu": "RPC",
       "Fon Adı": "ROTA PORTFÖY İKLİM DEĞİŞİKLİĞİ ÇÖZÜMLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 4.834222,
-      "Günlük Değişim (%)": 1.51
+      "Fon Fiyatı": 4.88619,
+      "Günlük Değişim (%)": 1.08
     },
     {
       "Fon Kodu": "RPD",
       "Fon Adı": "RE-PIE PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 11.698498,
-      "Günlük Değişim (%)": 0.06
+      "Fon Fiyatı": 11.719518,
+      "Günlük Değişim (%)": 0.18
     },
     {
       "Fon Kodu": "RPG",
       "Fon Adı": "ROTA PORTFÖY ALTIN FONU",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 5.443366,
-      "Günlük Değişim (%)": 1.02
+      "Fon Fiyatı": 5.531542,
+      "Günlük Değişim (%)": 1.62
     },
     {
       "Fon Kodu": "RPI",
       "Fon Adı": "ROTA PORTFÖY KATILIM HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.275867,
-      "Günlük Değişim (%)": 1.12
+      "Fon Fiyatı": 1.29641,
+      "Günlük Değişim (%)": 1.61
     },
     {
       "Fon Kodu": "RPM",
       "Fon Adı": "ROTA PORTFÖY İLAÇ VE MEDİKAL TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 4.354499,
-      "Günlük Değişim (%)": 0.93
+      "Fon Fiyatı": 4.360979,
+      "Günlük Değişim (%)": 0.15
     },
     {
       "Fon Kodu": "RPP",
       "Fon Adı": "ROTA PORTFÖY PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 5.413784,
-      "Günlük Değişim (%)": 0.08
+      "Fon Fiyatı": 5.42637,
+      "Günlük Değişim (%)": 0.23
     },
     {
       "Fon Kodu": "RRP",
       "Fon Adı": "RE-PIE PORTFÖY PARA PİYASASI KATILIM (TL) FON",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.809082,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 1.814646,
+      "Günlük Değişim (%)": 0.31
     },
     {
       "Fon Kodu": "RTD",
       "Fon Adı": "RE-PIE PORTFÖY TEKNOLOJİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.61264,
-      "Günlük Değişim (%)": 0.22
+      "Fon Fiyatı": 1.682245,
+      "Günlük Değişim (%)": 4.32
     },
     {
       "Fon Kodu": "RTG",
       "Fon Adı": "ATA PORTFÖY ROBOTİK TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 4.510796,
-      "Günlük Değişim (%)": 3.21
+      "Fon Fiyatı": 4.575903,
+      "Günlük Değişim (%)": 1.44
     },
     {
       "Fon Kodu": "RUT",
       "Fon Adı": "BV PORTFÖY ROBOTİK VE UZAY TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 2.079429,
-      "Günlük Değişim (%)": -0.18
+      "Fon Fiyatı": 2.112414,
+      "Günlük Değişim (%)": 1.59
     },
     {
       "Fon Kodu": "SAS",
       "Fon Adı": "AK PORTFÖY SABANCI TOPLULUĞU ŞİRKETLERİ ENDEKSİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.367422,
-      "Günlük Değişim (%)": 0.76
+      "Fon Fiyatı": 1.37874,
+      "Günlük Değişim (%)": 0.83
     },
     {
       "Fon Kodu": "SFS",
       "Fon Adı": "AZİMUT PORTFÖY AGRESİF FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 1.321785,
-      "Günlük Değişim (%)": 0.5
+      "Fon Fiyatı": 1.31981,
+      "Günlük Değişim (%)": -0.15
     },
     {
       "Fon Kodu": "SGT",
       "Fon Adı": "GARANTİ PORTFÖY SİBER GÜVENLİK TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.93105,
-      "Günlük Değişim (%)": 2.78
+      "Fon Fiyatı": 1.952399,
+      "Günlük Değişim (%)": 1.11
     },
     {
       "Fon Kodu": "SHE",
       "Fon Adı": "TEB PORTFÖY ÖNCE KADIN DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 2.935692,
-      "Günlük Değişim (%)": 0.68
+      "Fon Fiyatı": 2.984453,
+      "Günlük Değişim (%)": 1.66
     },
     {
       "Fon Kodu": "SKO",
       "Fon Adı": "STRATEJİ PORTFÖY KAR PAYI ÖDEYEN HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.459217,
-      "Günlük Değişim (%)": 0.8
+      "Fon Fiyatı": 1.481838,
+      "Günlük Değişim (%)": 1.55
     },
     {
       "Fon Kodu": "SLG",
       "Fon Adı": "QNB PORTFÖY ALGORİTMİK STRATEJİLER HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.141895,
-      "Günlük Değişim (%)": 1.32
+      "Fon Fiyatı": 1.159771,
+      "Günlük Değişim (%)": 1.57
     },
     {
       "Fon Kodu": "SOS",
       "Fon Adı": "HEDEF PORTFÖY SAĞLIK SEKTÖRÜ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.634655,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 1.641955,
+      "Günlük Değişim (%)": 0.45
     },
     {
       "Fon Kodu": "SPP",
       "Fon Adı": "SPARTA PORTFÖY BİRİNCİ PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 1.762736,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 1.766426,
+      "Günlük Değişim (%)": 0.21
     },
     {
       "Fon Kodu": "SPR",
       "Fon Adı": "BV PORTFÖY SPOR ENDÜSTRİSİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.633671,
-      "Günlük Değişim (%)": 0.8
+      "Fon Fiyatı": 1.64349,
+      "Günlük Değişim (%)": 0.6
     },
     {
       "Fon Kodu": "SPT",
       "Fon Adı": "AKTİF PORTFÖY KATILIM FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
       "Fon Fiyatı": 2.137285,
-      "Günlük Değişim (%)": 0.54
+      "Günlük Değişim (%)": 0.0
     },
     {
       "Fon Kodu": "SRL",
       "Fon Adı": "PARDUS PORTFÖY SÜRDÜRÜLEBİLİRLİK HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.648899,
-      "Günlük Değişim (%)": 0.69
+      "Fon Fiyatı": 1.669494,
+      "Günlük Değişim (%)": 1.25
     },
     {
       "Fon Kodu": "SSK",
       "Fon Adı": "DENİZ PORTFÖY SAĞLIK SEKTÖRÜ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.855902,
-      "Günlük Değişim (%)": 0.22
+      "Fon Fiyatı": 1.865361,
+      "Günlük Değişim (%)": 0.51
     },
     {
       "Fon Kodu": "SSS",
       "Fon Adı": "YAPI KREDİ PORTFÖY SAVUNMA SANAYİİ ŞİRKETLERİ ENDEKSİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.166274,
-      "Günlük Değişim (%)": 0.93
+      "Fon Fiyatı": 1.184107,
+      "Günlük Değişim (%)": 1.53
     },
     {
       "Fon Kodu": "ST1",
       "Fon Adı": "STRATEJİ PORTFÖY BİRİNCİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 140.394864,
-      "Günlük Değişim (%)": 0.74
+      "Fon Fiyatı": 142.265194,
+      "Günlük Değişim (%)": 1.33
     },
     {
       "Fon Kodu": "SUA",
       "Fon Adı": "ÜNLÜ PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.617083,
-      "Günlük Değişim (%)": 0.28
+      "Fon Fiyatı": 0.62104,
+      "Günlük Değişim (%)": 0.64
     },
     {
       "Fon Kodu": "SUB",
       "Fon Adı": "ÜNLÜ PORTFÖY İKİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.358057,
-      "Günlük Değişim (%)": 0.94
+      "Fon Fiyatı": 0.363319,
+      "Günlük Değişim (%)": 1.47
     },
     {
       "Fon Kodu": "SUC",
       "Fon Adı": "ÜNLÜ PORTFÖY ÜÇÜNCÜ DEĞIŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 20.728805,
-      "Günlük Değişim (%)": 4.35
+      "Fon Fiyatı": 21.051037,
+      "Günlük Değişim (%)": 1.55
     },
     {
       "Fon Kodu": "SUR",
       "Fon Adı": "EMAA BLUE PORTFÖY SÜRDÜRÜLEBİLİRLİK HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.018025,
-      "Günlük Değişim (%)": 0.69
+      "Fon Fiyatı": 1.033008,
+      "Günlük Değişim (%)": 1.47
     },
     {
       "Fon Kodu": "SVB",
       "Fon Adı": "STRATEJİ PORTFÖY AGRESİF DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 7.810488,
-      "Günlük Değişim (%)": 0.68
+      "Fon Fiyatı": 7.971051,
+      "Günlük Değişim (%)": 2.06
     },
     {
       "Fon Kodu": "TAL",
       "Fon Adı": "ATLAS PORTFÖY ALTIN KATILIM FONU",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 2.393261,
-      "Günlük Değişim (%)": -0.3
+      "Fon Fiyatı": 2.43568,
+      "Günlük Değişim (%)": 1.77
     },
     {
       "Fon Kodu": "TAR",
       "Fon Adı": "AK PORTFÖY TARIM VE GIDA TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 2.27497,
-      "Günlük Değişim (%)": 0.7
+      "Fon Fiyatı": 2.31322,
+      "Günlük Değişim (%)": 1.68
     },
     {
       "Fon Kodu": "TAU",
       "Fon Adı": "İŞ PORTFÖY BIST BANKA ENDEKSİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.570387,
-      "Günlük Değişim (%)": 0.0
+      "Fon Fiyatı": 0.564395,
+      "Günlük Değişim (%)": -1.05
     },
     {
       "Fon Kodu": "TBT",
       "Fon Adı": "TEB PORTFÖY BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 54.880977,
-      "Günlük Değişim (%)": -0.83
+      "Fon Fiyatı": 54.433623,
+      "Günlük Değişim (%)": -0.82
     },
     {
       "Fon Kodu": "TBV",
       "Fon Adı": "İŞ PORTFÖY ÖZEL SEKTÖR BORÇLANMA ARAÇLARI (TL) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 0.448663,
-      "Günlük Değişim (%)": 0.11
+      "Fon Fiyatı": 0.450105,
+      "Günlük Değişim (%)": 0.32
     },
     {
       "Fon Kodu": "TCA",
       "Fon Adı": "ZİRAAT PORTFÖY ALTIN KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 0.700373,
-      "Günlük Değişim (%)": 0.13
+      "Fon Fiyatı": 0.710229,
+      "Günlük Değişim (%)": 1.41
     },
     {
       "Fon Kodu": "TCB",
       "Fon Adı": "TACİRLER PORTFÖY PARA PİYASASI FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 0.253541,
-      "Günlük Değişim (%)": 0.06
+      "Fon Fiyatı": 0.254149,
+      "Günlük Değişim (%)": 0.24
     },
     {
       "Fon Kodu": "TCD",
       "Fon Adı": "TACİRLER PORTFÖY DEĞIŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 40.796801,
-      "Günlük Değişim (%)": 0.33
+      "Fon Fiyatı": 41.705948,
+      "Günlük Değişim (%)": 2.23
     },
     {
       "Fon Kodu": "TCF",
       "Fon Adı": "TEB PORTFÖY ÜÇÜNCÜ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 4.914543,
-      "Günlük Değişim (%)": 0.0
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "TDG",
       "Fon Adı": "İŞ PORTFÖY YABANCI BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 0.55771,
-      "Günlük Değişim (%)": 0.07
+      "Fon Fiyatı": 0.556403,
+      "Günlük Değişim (%)": -0.23
     },
     {
       "Fon Kodu": "TE3",
       "Fon Adı": "TEB PORTFÖY MUTLAK GETİRİ HEDEFLİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 38.03959,
-      "Günlük Değişim (%)": 0.04
+      "Fon Fiyatı": 38.447569,
+      "Günlük Değişim (%)": 1.07
     },
     {
       "Fon Kodu": "TE4",
       "Fon Adı": "TEB PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 7.059317,
-      "Günlük Değişim (%)": -0.28
+      "Fon Fiyatı": 7.056695,
+      "Günlük Değişim (%)": -0.04
     },
     {
       "Fon Kodu": "TEJ",
       "Fon Adı": "AZİMUT PORTFÖY TEKNOLOJİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 2.314685,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 2.421859,
+      "Günlük Değişim (%)": 4.63
     },
     {
       "Fon Kodu": "TFF",
       "Fon Adı": "TEB PORTFÖY AMERİKA TEKNOLOJİ YABANCI BYF FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 38.738495,
-      "Günlük Değişim (%)": 1.26
+      "Fon Fiyatı": 40.031033,
+      "Günlük Değişim (%)": 3.34
     },
     {
       "Fon Kodu": "TFU",
       "Fon Adı": "İŞ PORTFÖY TÜFEYE ENDEKSLİ BORÇLANMA ARAÇLARI (TL) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 1.374047,
-      "Günlük Değişim (%)": 0.08
+      "Fon Fiyatı": 1.377393,
+      "Günlük Değişim (%)": 0.24
     },
     {
       "Fon Kodu": "TGA",
       "Fon Adı": "GARANTİ PORTFÖY AGRESİF DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.442052,
-      "Günlük Değişim (%)": 0.74
+      "Fon Fiyatı": 0.448542,
+      "Günlük Değişim (%)": 1.47
     },
     {
       "Fon Kodu": "TGE",
       "Fon Adı": "İŞ PORTFÖY EMTİA YABANCI BYF FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 0.28026,
-      "Günlük Değişim (%)": 0.09
+      "Fon Fiyatı": 0.289904,
+      "Günlük Değişim (%)": 3.44
     },
     {
       "Fon Kodu": "TGR",
       "Fon Adı": "AK PORTFÖY TURİZM VE SEYAHAT SEKTÖRÜ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 6.896664,
-      "Günlük Değişim (%)": 0.05
+      "Fon Fiyatı": 7.01467,
+      "Günlük Değişim (%)": 1.71
     },
     {
       "Fon Kodu": "THD",
       "Fon Adı": "TRIVE PORTFÖY BİRİNCİ HİSSE SENEDİ (TL) FON (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 2.253654,
-      "Günlük Değişim (%)": 0.86
+      "Fon Fiyatı": 2.284989,
+      "Günlük Değişim (%)": 1.39
     },
     {
       "Fon Kodu": "THF",
@@ -3813,92 +3813,92 @@
       "Fon Kodu": "TI2",
       "Fon Adı": "İŞ PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.105828,
-      "Günlük Değişim (%)": 0.33
+      "Fon Fiyatı": 0.10704,
+      "Günlük Değişim (%)": 1.15
     },
     {
       "Fon Kodu": "TI3",
       "Fon Adı": "İŞ PORTFÖY İŞ BANKASI İŞTİRAKLERİ ENDEKSİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.086638,
-      "Günlük Değişim (%)": 0.42
+      "Fon Fiyatı": 0.086907,
+      "Günlük Değişim (%)": 0.31
     },
     {
       "Fon Kodu": "TI4",
       "Fon Adı": "İŞ PORTFÖY TEMKİNLİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.067605,
-      "Günlük Değişim (%)": 0.37
+      "Fon Fiyatı": 0.068463,
+      "Günlük Değişim (%)": 1.27
     },
     {
       "Fon Kodu": "TI6",
       "Fon Adı": "İŞ PORTFÖY BORÇLANMA ARAÇLARI (TL) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 0.057546,
-      "Günlük Değişim (%)": -0.31
+      "Fon Fiyatı": 0.056974,
+      "Günlük Değişim (%)": -0.99
     },
     {
       "Fon Kodu": "TI7",
       "Fon Adı": "İŞ PORTFÖY DENGELİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 74.437889,
-      "Günlük Değişim (%)": 1.1
+      "Fon Fiyatı": 76.064328,
+      "Günlük Değişim (%)": 2.18
     },
     {
       "Fon Kodu": "TIE",
       "Fon Adı": "İŞ PORTFÖY BIST 30 ENDEKSİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.605394,
-      "Günlük Değişim (%)": 0.71
+      "Fon Fiyatı": 0.619072,
+      "Günlük Değişim (%)": 2.26
     },
     {
       "Fon Kodu": "TIL",
       "Fon Adı": "İŞ PORTFÖY KATILIM HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.064311,
-      "Günlük Değişim (%)": 1.24
+      "Fon Fiyatı": 1.085428,
+      "Günlük Değişim (%)": 1.98
     },
     {
       "Fon Kodu": "TJF",
       "Fon Adı": "TEB PORTFÖY SÜRDÜRÜLEBİLİRLİK FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 4.625716,
-      "Günlük Değişim (%)": 0.97
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "TJI",
       "Fon Adı": "TEB PORTFÖY İKİNCİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 5.815598,
-      "Günlük Değişim (%)": 0.65
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "TKF",
       "Fon Adı": "TACİRLER PORTFÖY HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 57.362424,
-      "Günlük Değişim (%)": 0.33
+      "Fon Fiyatı": 58.540306,
+      "Günlük Değişim (%)": 2.05
     },
     {
       "Fon Kodu": "TLE",
       "Fon Adı": "AURA PORTFÖY YABANCI BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 25.876246,
-      "Günlük Değişim (%)": -0.54
+      "Fon Fiyatı": 25.974435,
+      "Günlük Değişim (%)": 0.38
     },
     {
       "Fon Kodu": "TLH",
       "Fon Adı": "AURA PORTFÖY HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 20.377616,
-      "Günlük Değişim (%)": 0.14
+      "Fon Fiyatı": 20.678953,
+      "Günlük Değişim (%)": 1.48
     },
     {
       "Fon Kodu": "TLK",
       "Fon Adı": "AKTİF PORTFÖY PARA PİYASASI KATILIM (TL) FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.943123,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 1.949038,
+      "Günlük Değişim (%)": 0.3
     },
     {
       "Fon Kodu": "TLV",
@@ -3911,50 +3911,50 @@
       "Fon Kodu": "TLZ",
       "Fon Adı": "ATA PORTFÖY KATILIM HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 15.154001,
-      "Günlük Değişim (%)": 1.36
+      "Fon Fiyatı": 15.489412,
+      "Günlük Değişim (%)": 2.21
     },
     {
       "Fon Kodu": "TMC",
       "Fon Adı": "İŞ PORTFÖY TEMA DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.161916,
-      "Günlük Değişim (%)": 0.89
+      "Fon Fiyatı": 0.165616,
+      "Günlük Değişim (%)": 2.29
     },
     {
       "Fon Kodu": "TMG",
       "Fon Adı": "İŞ PORTFÖY YABANCI HİSSE SENEDİ FONU",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.380853,
-      "Günlük Değişim (%)": 0.11
+      "Fon Fiyatı": 1.41757,
+      "Günlük Değişim (%)": 2.66
     },
     {
       "Fon Kodu": "TMU",
       "Fon Adı": "AZİMUT PORTFÖY TEMKİNLİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 1.478427,
-      "Günlük Değişim (%)": 0.22
+      "Fon Fiyatı": 1.477913,
+      "Günlük Değişim (%)": -0.03
     },
     {
       "Fon Kodu": "TMZ",
       "Fon Adı": "İŞ PORTFÖY SÜRDÜRÜLEBİLİRLİK VE TARIM FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 1.754321,
-      "Günlük Değişim (%)": 0.48
+      "Fon Fiyatı": 1.792762,
+      "Günlük Değişim (%)": 2.19
     },
     {
       "Fon Kodu": "TND",
       "Fon Adı": "İŞ PORTFÖY TTF TENİSE DESTEK DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.649193,
-      "Günlük Değişim (%)": 0.11
+      "Fon Fiyatı": 1.65449,
+      "Günlük Değişim (%)": 0.32
     },
     {
       "Fon Kodu": "TOT",
       "Fon Adı": "TEB PORTFÖY ÖZEL SEKTÖR BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 1046.595697,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 1049.932728,
+      "Günlük Değişim (%)": 0.32
     },
     {
       "Fon Kodu": "TP2",
@@ -3967,624 +3967,624 @@
       "Fon Kodu": "TPC",
       "Fon Adı": "TEB PORTFÖY KIYMETLİ MADENLER FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 9.761123,
-      "Günlük Değişim (%)": 1.27
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "TPF",
       "Fon Adı": "TACİRLER PORTFÖY BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 11.576381,
-      "Günlük Değişim (%)": -0.13
+      "Fon Fiyatı": 11.586629,
+      "Günlük Değişim (%)": 0.09
     },
     {
       "Fon Kodu": "TPL",
       "Fon Adı": "TEB PORTFÖY EUROBOND (DÖVİZ) BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 21.972909,
-      "Günlük Değişim (%)": 0.08
+      "Fon Fiyatı": 22.136091,
+      "Günlük Değişim (%)": 0.74
     },
     {
       "Fon Kodu": "TPV",
       "Fon Adı": "AURA PORTFÖY İKİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 10.590561,
-      "Günlük Değişim (%)": 0.18
+      "Fon Fiyatı": 10.637159,
+      "Günlük Değişim (%)": 0.44
     },
     {
       "Fon Kodu": "TPZ",
       "Fon Adı": "TEB PORTFÖY KİRA SERTİFİKALARI (DÖVİZ) KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 30.136556,
-      "Günlük Değişim (%)": 0.08
+      "Fon Fiyatı": 30.256341,
+      "Günlük Değişim (%)": 0.4
     },
     {
       "Fon Kodu": "TRJ",
       "Fon Adı": "TERA PORTFÖY BİRİNCİ BORÇLANMA ARAÇLARI (TL) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 2.281006,
-      "Günlük Değişim (%)": 0.04
+      "Fon Fiyatı": 2.285012,
+      "Günlük Değişim (%)": 0.18
     },
     {
       "Fon Kodu": "TRO",
       "Fon Adı": "TRIVE PORTFÖY ALTIN FONU",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 2.211274,
-      "Günlük Değişim (%)": -0.33
+      "Fon Fiyatı": 2.249584,
+      "Günlük Değişim (%)": 1.73
     },
     {
       "Fon Kodu": "TTA",
       "Fon Adı": "İŞ PORTFÖY ALTIN FONU",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 0.557552,
-      "Günlük Değişim (%)": 1.06
+      "Fon Fiyatı": 0.569381,
+      "Günlük Değişim (%)": 2.12
     },
     {
       "Fon Kodu": "TTE",
       "Fon Adı": "İŞ PORTFÖY BIST TEKNOLOJİ AĞIRLIK SINIRLAMALI ENDEKSİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.915228,
-      "Günlük Değişim (%)": 1.23
+      "Fon Fiyatı": 0.934242,
+      "Günlük Değişim (%)": 2.08
     },
     {
       "Fon Kodu": "TUA",
       "Fon Adı": "TEB PORTFÖY ALTIN FONU",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 1.288822,
-      "Günlük Değişim (%)": 0.21
+      "Fon Fiyatı": 1.305275,
+      "Günlük Değişim (%)": 1.28
     },
     {
       "Fon Kodu": "TVE",
       "Fon Adı": "EMAA BLUE PORTFÖY TARIM VE GIDA SEKTÖRÜ KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 0.961367,
-      "Günlük Değişim (%)": 0.48
+      "Fon Fiyatı": 0.97187,
+      "Günlük Değişim (%)": 1.09
     },
     {
       "Fon Kodu": "TVN",
       "Fon Adı": "TRIVE PORTFÖY BİRİNCİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 2.673322,
-      "Günlük Değişim (%)": 1.16
+      "Fon Fiyatı": 2.720597,
+      "Günlük Değişim (%)": 1.77
     },
     {
       "Fon Kodu": "TYH",
       "Fon Adı": "TEB PORTFÖY HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.734102,
-      "Günlük Değişim (%)": 0.53
+      "Fon Fiyatı": 1.769284,
+      "Günlük Değişim (%)": 2.03
     },
     {
       "Fon Kodu": "TZD",
       "Fon Adı": "ZİRAAT PORTFÖY HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 2.034955,
-      "Günlük Değişim (%)": 0.73
+      "Fon Fiyatı": 2.071338,
+      "Günlük Değişim (%)": 1.79
     },
     {
       "Fon Kodu": "TZT",
       "Fon Adı": "ZİRAAT PORTFÖY BORÇLANMA ARAÇLARI (TL) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 0.179029,
-      "Günlük Değişim (%)": -0.4
+      "Fon Fiyatı": 0.178077,
+      "Günlük Değişim (%)": -0.53
     },
     {
       "Fon Kodu": "UP1",
       "Fon Adı": "ÜNLÜ PORTFÖY ALTIN FONU",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 5.509897,
-      "Günlük Değişim (%)": -0.11
+      "Fon Fiyatı": 5.591629,
+      "Günlük Değişim (%)": 1.48
     },
     {
       "Fon Kodu": "UPH",
       "Fon Adı": "ÜNLÜ PORTFÖY HİSSE SENEDİ (TL) FONU(HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 26.909556,
-      "Günlük Değişim (%)": 0.85
+      "Fon Fiyatı": 27.469441,
+      "Günlük Değişim (%)": 2.08
     },
     {
       "Fon Kodu": "UPP",
       "Fon Adı": "ÜNLÜ PORTFÖY PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 7.72779,
-      "Günlük Değişim (%)": 0.07
+      "Fon Fiyatı": 7.747588,
+      "Günlük Değişim (%)": 0.26
     },
     {
       "Fon Kodu": "URA",
       "Fon Adı": "ATA PORTFÖY ENERJİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.365404,
-      "Günlük Değişim (%)": 3.65
+      "Fon Fiyatı": 1.398827,
+      "Günlük Değişim (%)": 2.45
     },
     {
       "Fon Kodu": "VAY",
       "Fon Adı": "AK PORTFÖY DEĞER ODAKLI 100 ŞİRKETLERİ HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.386579,
-      "Günlük Değişim (%)": 0.73
+      "Fon Fiyatı": 1.389277,
+      "Günlük Değişim (%)": 0.19
     },
     {
       "Fon Kodu": "VCY",
       "Fon Adı": "AK PORTFÖY ELEKTRİKLİ VE OTONOM ARAÇ TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 2.982612,
-      "Günlük Değişim (%)": 0.49
+      "Fon Fiyatı": 3.120126,
+      "Günlük Değişim (%)": 4.61
     },
     {
       "Fon Kodu": "VFK",
       "Fon Adı": "ZİRAAT PORTFÖY İKİNCİ KISA VADELİ KİRA SERTİFİKALARI KATILIM (TL) FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 5.985554,
-      "Günlük Değişim (%)": 0.09
+      "Fon Fiyatı": 6.002274,
+      "Günlük Değişim (%)": 0.28
     },
     {
       "Fon Kodu": "VFO",
       "Fon Adı": "V PORTFÖY ALTIN KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 0.889912,
-      "Günlük Değişim (%)": 0.08
+      "Fon Fiyatı": 0.903732,
+      "Günlük Değişim (%)": 1.55
     },
     {
       "Fon Kodu": "VHS",
       "Fon Adı": "VAKIF KATILIM PORTFÖY KATILIM HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.772968,
-      "Günlük Değişim (%)": 1.38
+      "Fon Fiyatı": 0.785241,
+      "Günlük Değişim (%)": 1.59
     },
     {
       "Fon Kodu": "VKK",
       "Fon Adı": "VAKIF KATILIM PORTFÖY KİRA SERTİFİKALARI KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.191491,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 1.194879,
+      "Günlük Değişim (%)": 0.28
     },
     {
       "Fon Kodu": "VKV",
       "Fon Adı": "VAKIF KATILIM PORTFÖY KISA VADELİ KİRA SERTİFİKALARI KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.187921,
-      "Günlük Değişim (%)": 0.09
+      "Fon Fiyatı": 1.191214,
+      "Günlük Değişim (%)": 0.28
     },
     {
       "Fon Kodu": "VLT",
       "Fon Adı": "VAKIF KATILIM PORTFÖY ALTIN KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 0.897032,
-      "Günlük Değişim (%)": -0.25
+      "Fon Fiyatı": 0.912511,
+      "Günlük Değişim (%)": 1.73
     },
     {
       "Fon Kodu": "VPA",
       "Fon Adı": "VAKIF KATILIM PORTFÖY PARA PİYASASI KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.22061,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 1.224159,
+      "Günlük Değişim (%)": 0.29
     },
     {
       "Fon Kodu": "VRK",
       "Fon Adı": "DENİZ PORTFÖY ÇOKLU VARLIK KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.257143,
-      "Günlük Değişim (%)": 0.77
+      "Fon Fiyatı": 1.276148,
+      "Günlük Değişim (%)": 1.51
     },
     {
       "Fon Kodu": "YAC",
       "Fon Adı": "YAPI KREDİ PORTFÖY İKİNCİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 13.755254,
-      "Günlük Değişim (%)": 0.19
+      "Fon Fiyatı": 13.887444,
+      "Günlük Değişim (%)": 0.96
     },
     {
       "Fon Kodu": "YAE",
       "Fon Adı": "YAPI KREDİ PORTFÖY TLREF'E ENDEKSLİ BORÇLANMA ARAÇLARI (TL) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 1.287706,
-      "Günlük Değişim (%)": -0.01
+      "Fon Fiyatı": 1.284939,
+      "Günlük Değişim (%)": -0.21
     },
     {
       "Fon Kodu": "YAK",
       "Fon Adı": "YAPI KREDİ PORTFÖY KARMA FON",
       "Fon Türü": "Karma Şemsiye Fonu",
-      "Fon Fiyatı": 5.104848,
-      "Günlük Değişim (%)": -0.03
+      "Fon Fiyatı": 5.116507,
+      "Günlük Değişim (%)": 0.23
     },
     {
       "Fon Kodu": "YAN",
       "Fon Adı": "YAPI KREDİ PORTFÖY BİRİNCİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 15.426384,
-      "Günlük Değişim (%)": 0.05
+      "Fon Fiyatı": 15.465528,
+      "Günlük Değişim (%)": 0.25
     },
     {
       "Fon Kodu": "YAS",
       "Fon Adı": "YAPI KREDİ PORTFÖY KOÇ HOLDİNG İŞTİRAK VE HİSSE SENEDİ FONU(HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 12.89708,
-      "Günlük Değişim (%)": 1.17
+      "Fon Fiyatı": 13.079103,
+      "Günlük Değişim (%)": 1.41
     },
     {
       "Fon Kodu": "YAY",
       "Fon Adı": "YAPI KREDİ PORTFÖY YABANCI TEKNOLOJİ SEKTÖRÜ HİSSE SENEDİ FONU",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1367.471369,
-      "Günlük Değişim (%)": 0.13
+      "Fon Fiyatı": 1466.887166,
+      "Günlük Değişim (%)": 7.27
     },
     {
       "Fon Kodu": "YBE",
       "Fon Adı": "YAPI KREDİ PORTFÖY EUROBOND (DOLAR) BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 1.897746,
-      "Günlük Değişim (%)": 0.42
+      "Fon Fiyatı": 1.910544,
+      "Günlük Değişim (%)": 0.67
     },
     {
       "Fon Kodu": "YBS",
       "Fon Adı": "YAPI KREDİ PORTFÖY ÖZEL SEKTÖR BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 0.159909,
-      "Günlük Değişim (%)": 0.1
+      "Fon Fiyatı": 0.160384,
+      "Günlük Değişim (%)": 0.3
     },
     {
       "Fon Kodu": "YCY",
       "Fon Adı": "İSTANBUL PORTFÖY KATILIM FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 3.867415,
-      "Günlük Değişim (%)": 0.13
+      "Fon Fiyatı": 0.0,
+      "Günlük Değişim (%)": -100.0
     },
     {
       "Fon Kodu": "YDI",
       "Fon Adı": "YAPI KREDİ PORTFÖY MODEL PORTFÖY HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.397533,
-      "Günlük Değişim (%)": 0.54
+      "Fon Fiyatı": 0.405622,
+      "Günlük Değişim (%)": 2.03
     },
     {
       "Fon Kodu": "YDP",
       "Fon Adı": "YAPI KREDİ PORTFÖY BİRİNCİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 1.955871,
-      "Günlük Değişim (%)": 0.64
+      "Fon Fiyatı": 1.995772,
+      "Günlük Değişim (%)": 2.04
     },
     {
       "Fon Kodu": "YEF",
       "Fon Adı": "YAPI KREDİ PORTFÖY BIST 30 ENDEKSİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 0.798201,
-      "Günlük Değişim (%)": 0.71
+      "Fon Fiyatı": 0.815507,
+      "Günlük Değişim (%)": 2.17
     },
     {
       "Fon Kodu": "YFV",
       "Fon Adı": "YAPI KREDİ PORTFÖY KİRA SERTİFİKALARI KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 0.111421,
-      "Günlük Değişim (%)": 0.09
+      "Fon Fiyatı": 0.111713,
+      "Günlük Değişim (%)": 0.26
     },
     {
       "Fon Kodu": "YHB",
       "Fon Adı": "YAPI KREDİ PORTFÖY BIST 100 DIŞI ŞİRKETLER HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.740691,
-      "Günlük Değişim (%)": 0.77
+      "Fon Fiyatı": 1.768427,
+      "Günlük Değişim (%)": 1.59
     },
     {
       "Fon Kodu": "YHK",
       "Fon Adı": "YAPI KREDİ PORTFÖY KATILIM HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.641406,
-      "Günlük Değişim (%)": 1.31
+      "Fon Fiyatı": 1.678033,
+      "Günlük Değişim (%)": 2.23
     },
     {
       "Fon Kodu": "YHS",
       "Fon Adı": "YAPI KREDİ PORTFÖY BİRİNCİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 22.106637,
-      "Günlük Değişim (%)": 0.64
+      "Fon Fiyatı": 22.501668,
+      "Günlük Değişim (%)": 1.79
     },
     {
       "Fon Kodu": "YHT",
       "Fon Adı": "YAPI KREDİ PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 0.450197,
-      "Günlük Değişim (%)": -0.13
+      "Fon Fiyatı": 0.449261,
+      "Günlük Değişim (%)": -0.21
     },
     {
       "Fon Kodu": "YHZ",
       "Fon Adı": "YAPI KREDİ PORTFÖY BIST TEKNOLOJİ AĞIRLIK SINIRLAMALI ENDEKSİ HİSSE SENEDİ FONU ( HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 6.660232,
-      "Günlük Değişim (%)": 0.98
+      "Fon Fiyatı": 6.806396,
+      "Günlük Değişim (%)": 2.19
     },
     {
       "Fon Kodu": "YIT",
       "Fon Adı": "GARANTİ PORTFÖY YARI İLETKEN TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 2.101398,
-      "Günlük Değişim (%)": 4.54
+      "Fon Fiyatı": 2.154214,
+      "Günlük Değişim (%)": 2.51
     },
     {
       "Fon Kodu": "YJH",
       "Fon Adı": "YAPI KREDİ PORTFÖY TEMİZ ENERJİ DEĞİŞKEN FONU",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 3.111222,
-      "Günlük Değişim (%)": 0.14
+      "Fon Fiyatı": 3.267473,
+      "Günlük Değişim (%)": 5.02
     },
     {
       "Fon Kodu": "YJK",
       "Fon Adı": "YAPI KREDİ PORTFÖY ROBOTİK VE YARI İLETKEN TEKNOLOJİLERİ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 4.428554,
-      "Günlük Değişim (%)": 0.24
+      "Fon Fiyatı": 4.693045,
+      "Günlük Değişim (%)": 5.97
     },
     {
       "Fon Kodu": "YKT",
       "Fon Adı": "YAPI KREDİ PORTFÖY ALTIN FONU",
       "Fon Türü": "Kıymetli Madenler Şemsiye Fonu",
-      "Fon Fiyatı": 0.782392,
-      "Günlük Değişim (%)": 0.5
+      "Fon Fiyatı": 0.791573,
+      "Günlük Değişim (%)": 1.17
     },
     {
       "Fon Kodu": "YLC",
       "Fon Adı": "ATA PORTFÖY TARIM VE GIDA DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 3.391425,
-      "Günlük Değişim (%)": 0.78
+      "Fon Fiyatı": 3.447669,
+      "Günlük Değişim (%)": 1.66
     },
     {
       "Fon Kodu": "YLE",
       "Fon Adı": "YAPI KREDİ PORTFÖY BIST SÜRDÜRÜLEBİLİRLİK ENDEKSİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 7.635464,
-      "Günlük Değişim (%)": 0.69
+      "Fon Fiyatı": 7.768748,
+      "Günlük Değişim (%)": 1.75
     },
     {
       "Fon Kodu": "YLO",
       "Fon Adı": "YAPI KREDİ PORTFÖY ELEKTRİKLİ ARAÇLAR DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 4.613229,
-      "Günlük Değişim (%)": 0.44
+      "Fon Fiyatı": 4.850057,
+      "Günlük Değişim (%)": 5.13
     },
     {
       "Fon Kodu": "YLY",
       "Fon Adı": "YAPI KREDİ PORTFÖY KAR PAYI ÖDEYEN HİSSE SENEDİ (TL) FON (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.965432,
-      "Günlük Değişim (%)": 1.12
+      "Fon Fiyatı": 1.996447,
+      "Günlük Değişim (%)": 1.58
     },
     {
       "Fon Kodu": "YOT",
       "Fon Adı": "YAPI KREDİ PORTFÖY BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 42.68452,
-      "Günlük Değişim (%)": -0.4
+      "Fon Fiyatı": 42.388313,
+      "Günlük Değişim (%)": -0.69
     },
     {
       "Fon Kodu": "YPC",
       "Fon Adı": "YAPI KREDİ PORTFÖY SÜRDÜRÜLEBİLİRLİK DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 5.134489,
-      "Günlük Değişim (%)": 0.38
+      "Fon Fiyatı": 5.307217,
+      "Günlük Değişim (%)": 3.36
     },
     {
       "Fon Kodu": "YPR",
       "Fon Adı": "AZİMUT PORTFÖY YILDIZ PAZAR ŞİRKETLERİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.481584,
-      "Günlük Değişim (%)": 1.37
+      "Fon Fiyatı": 1.511727,
+      "Günlük Değişim (%)": 2.03
     },
     {
       "Fon Kodu": "YPV",
       "Fon Adı": "YAPI KREDİ PORTFÖY ÜÇÜNCÜ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 7.125775,
-      "Günlük Değişim (%)": 0.32
+      "Fon Fiyatı": 7.21309,
+      "Günlük Değişim (%)": 1.23
     },
     {
       "Fon Kodu": "YSU",
       "Fon Adı": "YAPI KREDİ PORTFÖY ÜÇÜNCÜ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.175682,
-      "Günlük Değişim (%)": -0.14
+      "Fon Fiyatı": 0.175883,
+      "Günlük Değişim (%)": 0.11
     },
     {
       "Fon Kodu": "YTD",
       "Fon Adı": "YAPI KREDİ PORTFÖY YABANCI FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 0.663595,
-      "Günlük Değişim (%)": 0.06
+      "Fon Fiyatı": 0.702895,
+      "Günlük Değişim (%)": 5.92
     },
     {
       "Fon Kodu": "YTV",
       "Fon Adı": "YAPI KREDİ PORTFÖY TARIM DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 2.868723,
-      "Günlük Değişim (%)": 0.9
+      "Fon Fiyatı": 2.942513,
+      "Günlük Değişim (%)": 2.57
     },
     {
       "Fon Kodu": "YVB",
       "Fon Adı": "YAPI KREDİ PORTFÖY UZUN VADELİ BORÇLANMA ARAÇLARI FONU",
       "Fon Türü": "Borçlanma Araçları Şemsiye Fonu",
-      "Fon Fiyatı": 1.419967,
-      "Günlük Değişim (%)": -0.66
+      "Fon Fiyatı": 1.412425,
+      "Günlük Değişim (%)": -0.53
     },
     {
       "Fon Kodu": "YZC",
       "Fon Adı": "YAPI KREDİ PORTFÖY FİNTECH VE BLOCKCHAİN TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 4.134931,
-      "Günlük Değişim (%)": 0.2
+      "Fon Fiyatı": 4.321046,
+      "Günlük Değişim (%)": 4.5
     },
     {
       "Fon Kodu": "YZG",
       "Fon Adı": "YAPI KREDİ PORTFÖY GÜMÜŞ FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 8.65275,
-      "Günlük Değişim (%)": 3.14
+      "Fon Fiyatı": 9.311118,
+      "Günlük Değişim (%)": 7.61
     },
     {
       "Fon Kodu": "YZH",
       "Fon Adı": "TEB PORTFÖY BIST BANKA ENDEKSİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 9.875785,
-      "Günlük Değişim (%)": 0.0
+      "Fon Fiyatı": 9.765965,
+      "Günlük Değişim (%)": -1.11
     },
     {
       "Fon Kodu": "YZT",
       "Fon Adı": "AK PORTFÖY YAPAY ZEKA TEKNOLOJİLERİ ŞİRKETLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 0.762761,
-      "Günlük Değişim (%)": 0.26
+      "Fon Fiyatı": 0.806972,
+      "Günlük Değişim (%)": 5.8
     },
     {
       "Fon Kodu": "ZBD",
       "Fon Adı": "ZİRAAT PORTFÖY DENGELİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 631.106474,
-      "Günlük Değişim (%)": 0.0
+      "Fon Fiyatı": 632.947915,
+      "Günlük Değişim (%)": 0.29
     },
     {
       "Fon Kodu": "ZBI",
       "Fon Adı": "ZİRAAT PORTFÖY TEMKİNLİ KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 2.383758,
-      "Günlük Değişim (%)": 0.3
+      "Fon Fiyatı": 2.396231,
+      "Günlük Değişim (%)": 0.52
     },
     {
       "Fon Kodu": "ZBJ",
       "Fon Adı": "ZİRAAT PORTFÖY BAŞAK PARA PİYASASI (TL) FONU",
       "Fon Türü": "Para Piyasası Şemsiye Fonu",
-      "Fon Fiyatı": 5.699952,
-      "Günlük Değişim (%)": 0.05
+      "Fon Fiyatı": 5.711753,
+      "Günlük Değişim (%)": 0.21
     },
     {
       "Fon Kodu": "ZCK",
       "Fon Adı": "ZİRAAT PORTFÖY AGRESİF KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 1.45092,
-      "Günlük Değişim (%)": 1.52
+      "Fon Fiyatı": 1.477769,
+      "Günlük Değişim (%)": 1.85
     },
     {
       "Fon Kodu": "ZCN",
       "Fon Adı": "ZİRAAT PORTFÖY EMTİA FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 3.566963,
-      "Günlük Değişim (%)": 1.18
+      "Fon Fiyatı": 3.636617,
+      "Günlük Değişim (%)": 1.95
     },
     {
       "Fon Kodu": "ZDD",
       "Fon Adı": "ZİRAAT PORTFÖY TEMKİNLİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 7.676275,
-      "Günlük Değişim (%)": -0.07
+      "Fon Fiyatı": 7.68324,
+      "Günlük Değişim (%)": 0.09
     },
     {
       "Fon Kodu": "ZDZ",
       "Fon Adı": "ZİRAAT PORTFÖY AGRESİF DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 8.013281,
-      "Günlük Değişim (%)": 0.79
+      "Fon Fiyatı": 8.096927,
+      "Günlük Değişim (%)": 1.04
     },
     {
       "Fon Kodu": "ZFB",
       "Fon Adı": "AK PORTFÖY FİNTEK VE BLOKZİNCİRİ TEKNOLOJİLERİ DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 5.579447,
-      "Günlük Değişim (%)": 0.47
+      "Fon Fiyatı": 5.830137,
+      "Günlük Değişim (%)": 4.49
     },
     {
       "Fon Kodu": "ZHH",
       "Fon Adı": "ZİRAAT PORTFÖY HALKBANK SÜRDÜRÜLEBİLİRLİK 30 ŞİRKETLERİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 1.300313,
-      "Günlük Değişim (%)": 0.95
+      "Fon Fiyatı": 1.317601,
+      "Günlük Değişim (%)": 1.33
     },
     {
       "Fon Kodu": "ZJL",
       "Fon Adı": "ZİRAAT PORTFÖY BIST 100 DIŞI ŞİRKETLER HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 11.018103,
-      "Günlük Değişim (%)": 0.56
+      "Fon Fiyatı": 11.175337,
+      "Günlük Değişim (%)": 1.43
     },
     {
       "Fon Kodu": "ZJV",
       "Fon Adı": "ZİRAAT PORTFÖY BIST 30 DIŞI YILDIZ PAZAR ŞİRKETLERİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 8.546613,
-      "Günlük Değişim (%)": 1.45
+      "Fon Fiyatı": 8.658215,
+      "Günlük Değişim (%)": 1.31
     },
     {
       "Fon Kodu": "ZLH",
       "Fon Adı": "ZİRAAT PORTFÖY BIST 100-30 ŞİRKETLERİ HİSSE SENEDİ FONU ( HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 9.062195,
-      "Günlük Değişim (%)": 1.34
+      "Fon Fiyatı": 9.218943,
+      "Günlük Değişim (%)": 1.73
     },
     {
       "Fon Kodu": "ZMY",
       "Fon Adı": "ZİRAAT PORTFÖY METAVERSE VE YENİ TEKNOLOJİLER DEĞİŞKEN FON",
       "Fon Türü": "Değişken Şemsiye Fonu",
-      "Fon Fiyatı": 4.970643,
-      "Günlük Değişim (%)": 0.21
+      "Fon Fiyatı": 5.229384,
+      "Günlük Değişim (%)": 5.21
     },
     {
       "Fon Kodu": "ZPC",
       "Fon Adı": "ZİRAAT PORTFÖY FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 16.925261,
-      "Günlük Değişim (%)": 0.45
+      "Fon Fiyatı": 17.054217,
+      "Günlük Değişim (%)": 0.76
     },
     {
       "Fon Kodu": "ZPE",
       "Fon Adı": "ZİRAAT PORTFÖY KATILIM HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 27.382733,
-      "Günlük Değişim (%)": 1.48
+      "Fon Fiyatı": 27.927147,
+      "Günlük Değişim (%)": 1.99
     },
     {
       "Fon Kodu": "ZPF",
       "Fon Adı": "ZİRAAT PORTFÖY KATILIM FONU (DÖVİZ)",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 24.755466,
-      "Günlük Değişim (%)": 0.08
+      "Fon Fiyatı": 24.826171,
+      "Günlük Değişim (%)": 0.29
     },
     {
       "Fon Kodu": "ZPG",
       "Fon Adı": "ZİRAAT PORTFÖY KİRA SERTİFİKALARI (SUKUK) KATILIM FONU",
       "Fon Türü": "Katılım Şemsiye Fonu",
-      "Fon Fiyatı": 11.671698,
-      "Günlük Değişim (%)": 0.09
+      "Fon Fiyatı": 11.70335,
+      "Günlük Değişim (%)": 0.27
     },
     {
       "Fon Kodu": "ZSF",
       "Fon Adı": "ZİRAAT PORTFÖY S&P/OIC COMCEC (İSEDAK) 50 SHARİAH ŞİRKETLERİ YABANCI HİSSE SENEDİ FONU",
       "Fon Türü": "Hisse Senedi Şemsiye Fonu",
-      "Fon Fiyatı": 55.854388,
-      "Günlük Değişim (%)": 1.02
+      "Fon Fiyatı": 56.023122,
+      "Günlük Değişim (%)": 0.3
     },
     {
       "Fon Kodu": "ZSG",
       "Fon Adı": "ZİRAAT PORTFÖY ESG SÜRDÜRÜLEBİLİRLİK FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 3.904029,
-      "Günlük Değişim (%)": 0.58
+      "Fon Fiyatı": 4.004294,
+      "Günlük Değişim (%)": 2.57
     },
     {
       "Fon Kodu": "ZTG",
       "Fon Adı": "ZİRAAT PORTFÖY TARIM VE GIDA FON SEPETİ FONU",
       "Fon Türü": "Fon Sepeti Şemsiye Fonu",
-      "Fon Fiyatı": 1.238792,
-      "Günlük Değişim (%)": 1.02
+      "Fon Fiyatı": 1.2441,
+      "Günlük Değişim (%)": 0.43
     },
     {
       "Fon Kodu": "NPTLR.F",
       "Fon Adı": "BIST TLREF ENDEKSİ (TL) BORSA YATIRIM FONU",
       "Fon Türü": "Bist TLref Endeksi",
       "Fon Fiyatı": 56.54,
-      "Günlük Değişim (%)": 0.21
+      "Günlük Değişim (%)": 0.0
     },
     {
       "Fon Kodu": "OPTLR.F",
       "Fon Adı": "BIST TLREF ENDEKSİ (TL) BORSA YATIRIM FONU",
       "Fon Türü": "Bist TLref Endeksi",
       "Fon Fiyatı": 69.82,
-      "Günlük Değişim (%)": 0.11
+      "Günlük Değişim (%)": 0.0
     }
   ],
   "hisseler": [
@@ -4877,16 +4877,16 @@
       "Günlük Değişim (%)": -2.72
     },
     {
-      "Hisse Kodu": "DMLKT",
-      "Hisse Adı": "Emlak Konut Gayrimenkul Yatirim Ortakligi A.S. 0 % Certificates 2025-31.12.2199",
-      "Hisse Fiyatı": 6.87,
-      "Günlük Değişim (%)": 0.15
-    },
-    {
       "Hisse Kodu": "EKGYO",
       "Hisse Adı": "EMLAK KONUT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "Hisse Fiyatı": 16.51,
       "Günlük Değişim (%)": -0.9
+    },
+    {
+      "Hisse Kodu": "DMLKT",
+      "Hisse Adı": "Emlak Konut Gayrimenkul Yatirim Ortakligi A.S. 0 % Certificates 2025-31.12.2199",
+      "Hisse Fiyatı": 6.87,
+      "Günlük Değişim (%)": 0.15
     },
     {
       "Hisse Kodu": "AGHOL",
@@ -4991,6 +4991,12 @@
       "Günlük Değişim (%)": 0.58
     },
     {
+      "Hisse Kodu": "KRDMA",
+      "Hisse Adı": "KARDEMİR KARABÜK DEMİR ÇELİK SANAYİ VE TİCARET A.Ş.",
+      "Hisse Fiyatı": 31.14,
+      "Günlük Değişim (%)": 3.25
+    },
+    {
       "Hisse Kodu": "KRDMD",
       "Hisse Adı": "KARDEMİR KARABÜK DEMİR ÇELİK SANAYİ VE TİCARET A.Ş.",
       "Hisse Fiyatı": 36.38,
@@ -5001,12 +5007,6 @@
       "Hisse Adı": "KARDEMİR KARABÜK DEMİR ÇELİK SANAYİ VE TİCARET A.Ş.",
       "Hisse Fiyatı": 43.9,
       "Günlük Değişim (%)": 2.0
-    },
-    {
-      "Hisse Kodu": "KRDMA",
-      "Hisse Adı": "KARDEMİR KARABÜK DEMİR ÇELİK SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 31.14,
-      "Günlük Değişim (%)": 3.25
     },
     {
       "Hisse Kodu": "ISMEN",
@@ -8327,30 +8327,6 @@
       "Günlük Değişim (%)": 0.72
     },
     {
-      "Hisse Kodu": "EKIM",
-      "Hisse Adı": "EKİM TURİZM TİCARET VE SANAYİ A.Ş.",
-      "Hisse Fiyatı": 14.64,
-      "Günlük Değişim (%)": -0.61
-    },
-    {
-      "Hisse Kodu": "ALTIN",
-      "Hisse Adı": "DARPHANE ALTIN SERTİFİKASI",
-      "Hisse Fiyatı": 68.29,
-      "Günlük Değişim (%)": 1.44
-    },
-    {
-      "Hisse Kodu": "BETAE",
-      "Hisse Adı": "Beta Enerji ve Teknoloji AS",
-      "Hisse Fiyatı": 43.52,
-      "Günlük Değişim (%)": 2.4
-    },
-    {
-      "Hisse Kodu": "ORZAX",
-      "Hisse Adı": "Orzaks Ilac ve Kimya Sanayi Ticaret A.S.",
-      "Hisse Fiyatı": 65.45,
-      "Günlük Değişim (%)": 1.47
-    },
-    {
       "Hisse Kodu": "AAGYO",
       "Hisse Adı": "Agaoglu Avrasya Gayrimenkul Yatirim Ortakligi AS",
       "Hisse Fiyatı": 7.09,
@@ -8361,28 +8337,52 @@
       "Hisse Adı": "Enpara Bank A.S.",
       "Hisse Fiyatı": 38.54,
       "Günlük Değişim (%)": 2.23
+    },
+    {
+      "Hisse Kodu": "EKIM",
+      "Hisse Adı": "EKİM TURİZM TİCARET VE SANAYİ A.Ş.",
+      "Hisse Fiyatı": 14.64,
+      "Günlük Değişim (%)": -0.61
+    },
+    {
+      "Hisse Kodu": "BETAE",
+      "Hisse Adı": "Beta Enerji ve Teknoloji AS",
+      "Hisse Fiyatı": 43.52,
+      "Günlük Değişim (%)": 2.4
+    },
+    {
+      "Hisse Kodu": "ALTIN",
+      "Hisse Adı": "DARPHANE ALTIN SERTİFİKASI",
+      "Hisse Fiyatı": 68.29,
+      "Günlük Değişim (%)": 1.44
+    },
+    {
+      "Hisse Kodu": "ORZAX",
+      "Hisse Adı": "Orzaks Ilac ve Kimya Sanayi Ticaret A.S.",
+      "Hisse Fiyatı": 65.45,
+      "Günlük Değişim (%)": 1.47
     }
   ],
   "doviz": [
     {
       "Sembol": "BIST 100",
       "Fiyat": "10.977,01",
-      "Günlük Değişim (%)": 2.18
+      "Günlük Değişim (%)": 0.0
     },
     {
       "Sembol": "Dolar",
-      "Fiyat": "50,7674",
-      "Günlük Değişim (%)": 0.2
+      "Fiyat": "50,8127",
+      "Günlük Değişim (%)": 0.09
     },
     {
       "Sembol": "Euro",
-      "Fiyat": "55,5670",
-      "Günlük Değişim (%)": -0.29
+      "Fiyat": "55,5125",
+      "Günlük Değişim (%)": -0.1
     },
     {
       "Sembol": "BTCUSD",
-      "Fiyat": "58,939",
-      "Günlük Değişim (%)": -0.47
+      "Fiyat": "60,058",
+      "Günlük Değişim (%)": 1.08
     },
     {
       "Sembol": "Tahvil",
@@ -8391,43 +8391,43 @@
     },
     {
       "Sembol": "Brent Petrol",
-      "Fiyat": "90,76",
-      "Günlük Değişim (%)": -0.99
+      "Fiyat": "92,22",
+      "Günlük Değişim (%)": 1.52
     },
     {
       "Sembol": "Gr Altın",
-      "Fiyat": "5.964,82",
-      "Günlük Değişim (%)": 2.58
+      "Fiyat": "5.974,87",
+      "Günlük Değişim (%)": 0.17
     },
     {
       "Sembol": "Çey.Altın",
-      "Fiyat": "10.171,00",
-      "Günlük Değişim (%)": 1.49
+      "Fiyat": "10.154,00",
+      "Günlük Değişim (%)": 1.32
     },
     {
       "Sembol": "Tam Altın",
-      "Fiyat": "40.257,00",
-      "Günlük Değişim (%)": 1.19
+      "Fiyat": "40.188,00",
+      "Günlük Değişim (%)": 1.01
     },
     {
       "Sembol": "14 Ayar Bilezik",
-      "Fiyat": "4.480,79",
-      "Günlük Değişim (%)": 1.33
+      "Fiyat": "4.474,01",
+      "Günlük Değişim (%)": 1.17
     },
     {
       "Sembol": "18 Ayar Bilezik",
-      "Fiyat": "4.925,00",
-      "Günlük Değişim (%)": 1.86
+      "Fiyat": "4.905,00",
+      "Günlük Değişim (%)": 1.45
     },
     {
       "Sembol": "22 Ayar Bilezik",
-      "Fiyat": "5.736,84",
-      "Günlük Değişim (%)": 1.5
+      "Fiyat": "5.727,03",
+      "Günlük Değişim (%)": 1.33
     },
     {
       "Sembol": "Ons Altın",
-      "Fiyat": "3.654,44",
-      "Günlük Değişim (%)": 2.43
+      "Fiyat": "3.657,34",
+      "Günlük Değişim (%)": 0.08
     }
   ]
 }
