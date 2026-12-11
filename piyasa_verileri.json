@@ -1,5 +1,5 @@
 {
-  "guncelleme_zamani": "2026-12-11T16:02:02.867671+03:00",
+  "guncelleme_zamani": "2026-12-11T16:32:03.349927+03:00",
   "fonlar": [
     {
       "Fon Kodu": "AAL",
@@ -4591,8 +4591,8 @@
     {
       "Hisse Kodu": "ASELS",
       "Hisse Adı": "ASELSAN ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 346,
-      "Günlük Değişim (%)": -1.14
+      "Hisse Fiyatı": 349.5,
+      "Günlük Değişim (%)": -0.14
     },
     {
       "Hisse Kodu": "QNBTR",
@@ -4603,38 +4603,44 @@
     {
       "Hisse Kodu": "TUPRS",
       "Hisse Adı": "TÜPRAŞ-TÜRKİYE PETROL RAFİNERİLERİ A.Ş.",
-      "Hisse Fiyatı": 318.25,
-      "Günlük Değişim (%)": -4.21
+      "Hisse Fiyatı": 318.5,
+      "Günlük Değişim (%)": -4.14
     },
     {
       "Hisse Kodu": "GARAN",
       "Hisse Adı": "TÜRKİYE GARANTİ BANKASI A.Ş.",
-      "Hisse Fiyatı": 138.7,
-      "Günlük Değişim (%)": 1.02
+      "Hisse Fiyatı": 138.9,
+      "Günlük Değişim (%)": 1.17
     },
     {
       "Hisse Kodu": "KCHOL",
       "Hisse Adı": "KOÇ HOLDİNG A.Ş.",
-      "Hisse Fiyatı": 180,
-      "Günlük Değişim (%)": -1.75
+      "Hisse Fiyatı": 180.5,
+      "Günlük Değişim (%)": -1.47
     },
     {
       "Hisse Kodu": "ENKAI",
       "Hisse Adı": "ENKA İNŞAAT VE SANAYİ A.Ş.",
-      "Hisse Fiyatı": 76.15,
-      "Günlük Değişim (%)": -2.87
+      "Hisse Fiyatı": 76.25,
+      "Günlük Değişim (%)": -2.74
     },
     {
       "Hisse Kodu": "BIMAS",
       "Hisse Adı": "BİM BİRLEŞİK MAĞAZALAR A.Ş.",
-      "Hisse Fiyatı": 373.5,
-      "Günlük Değişim (%)": -0.66
+      "Hisse Fiyatı": 374.75,
+      "Günlük Değişim (%)": -0.33
     },
     {
       "Hisse Kodu": "THYAO",
       "Hisse Adı": "TÜRK HAVA YOLLARI A.O.",
-      "Hisse Fiyatı": 331.25,
-      "Günlük Değişim (%)": 5.49
+      "Hisse Fiyatı": 331,
+      "Günlük Değişim (%)": 5.41
+    },
+    {
+      "Hisse Kodu": "ISCTR",
+      "Hisse Adı": "TÜRKİYE İŞ BANKASI A.Ş.",
+      "Hisse Fiyatı": 11.23,
+      "Günlük Değişim (%)": -0.09
     },
     {
       "Hisse Kodu": "ISBTR",
@@ -4643,40 +4649,34 @@
       "Günlük Değişim (%)": -0.0
     },
     {
-      "Hisse Kodu": "ISCTR",
-      "Hisse Adı": "TÜRKİYE İŞ BANKASI A.Ş.",
-      "Hisse Fiyatı": 11.22,
-      "Günlük Değişim (%)": -0.18
-    },
-    {
       "Hisse Kodu": "AKBNK",
       "Hisse Adı": "AKBANK T.A.Ş.",
-      "Hisse Fiyatı": 56.45,
-      "Günlük Değişim (%)": 0.36
+      "Hisse Fiyatı": 56.55,
+      "Günlük Değişim (%)": 0.53
     },
     {
       "Hisse Kodu": "VAKBN",
       "Hisse Adı": "TÜRKİYE VAKIFLAR BANKASI T.A.O.",
-      "Hisse Fiyatı": 28.8,
-      "Günlük Değişim (%)": 0.28
+      "Hisse Fiyatı": 28.84,
+      "Günlük Değişim (%)": 0.42
     },
     {
       "Hisse Kodu": "YKBNK",
       "Hisse Adı": "YAPI VE KREDİ BANKASI A.Ş.",
-      "Hisse Fiyatı": 31.28,
-      "Günlük Değişim (%)": -0.7
+      "Hisse Fiyatı": 31.38,
+      "Günlük Değişim (%)": -0.38
     },
     {
       "Hisse Kodu": "HALKB",
       "Hisse Adı": "TÜRKİYE HALK BANKASI A.Ş.",
-      "Hisse Fiyatı": 36.48,
-      "Günlük Değişim (%)": -0.27
+      "Hisse Fiyatı": 36.52,
+      "Günlük Değişim (%)": -0.16
     },
     {
       "Hisse Kodu": "CCOLA",
       "Hisse Adı": "COCA-COLA İÇECEK A.Ş.",
-      "Hisse Fiyatı": 76.65,
-      "Günlük Değişim (%)": -2.48
+      "Hisse Fiyatı": 76.85,
+      "Günlük Değişim (%)": -2.23
     },
     {
       "Hisse Kodu": "FROTO",
@@ -4687,68 +4687,68 @@
     {
       "Hisse Kodu": "EREGL",
       "Hisse Adı": "EREĞLİ DEMİR VE ÇELİK FABRİKALARI T.A.Ş.",
-      "Hisse Fiyatı": 30.56,
-      "Günlük Değişim (%)": -1.04
+      "Hisse Fiyatı": 30.54,
+      "Günlük Değişim (%)": -1.1
     },
     {
       "Hisse Kodu": "TCELL",
       "Hisse Adı": "TURKCELL İLETİŞİM HİZMETLERİ A.Ş.",
-      "Hisse Fiyatı": 76.9,
-      "Günlük Değişim (%)": -2.53
+      "Hisse Fiyatı": 77.1,
+      "Günlük Değişim (%)": -2.28
     },
     {
       "Hisse Kodu": "ASTOR",
       "Hisse Adı": "ASTOR ENERJİ A.Ş.",
-      "Hisse Fiyatı": 155.7,
-      "Günlük Değişim (%)": -1.27
+      "Hisse Fiyatı": 156.1,
+      "Günlük Değişim (%)": -1.01
     },
     {
       "Hisse Kodu": "SAHOL",
       "Hisse Adı": "HACI ÖMER SABANCI HOLDİNG A.Ş.",
-      "Hisse Fiyatı": 73.5,
-      "Günlük Değişim (%)": -0.74
+      "Hisse Fiyatı": 73.65,
+      "Günlük Değişim (%)": -0.54
     },
     {
       "Hisse Kodu": "DOCO",
       "Hisse Adı": "DO & CO AKTIENGESELLSCHAFT",
-      "Hisse Fiyatı": 13405,
-      "Günlük Değişim (%)": -0.33
+      "Hisse Fiyatı": 13427.5,
+      "Günlük Değişim (%)": -0.17
     },
     {
       "Hisse Kodu": "ISDMR",
       "Hisse Adı": "İSKENDERUN DEMİR VE ÇELİK A.Ş.",
-      "Hisse Fiyatı": 51.25,
-      "Günlük Değişim (%)": 0.29
+      "Hisse Fiyatı": 51.65,
+      "Günlük Değişim (%)": 1.08
     },
     {
       "Hisse Kodu": "TTKOM",
       "Hisse Adı": "TÜRK TELEKOMÜNİKASYON A.Ş.",
-      "Hisse Fiyatı": 40.78,
-      "Günlük Değişim (%)": -2.44
+      "Hisse Fiyatı": 40.88,
+      "Günlük Değişim (%)": -2.2
     },
     {
       "Hisse Kodu": "TOASO",
       "Hisse Adı": "TOFAŞ TÜRK OTOMOBİL FABRİKASI A.Ş.",
-      "Hisse Fiyatı": 273.5,
-      "Günlük Değişim (%)": -0.91
+      "Hisse Fiyatı": 274.5,
+      "Günlük Değişim (%)": -0.54
     },
     {
       "Hisse Kodu": "ENERY",
       "Hisse Adı": "Enerya Enerji A.S.",
-      "Hisse Fiyatı": 15.73,
-      "Günlük Değişim (%)": 0.25
+      "Hisse Fiyatı": 15.74,
+      "Günlük Değişim (%)": 0.32
     },
     {
       "Hisse Kodu": "AHGAZ",
       "Hisse Adı": "AHLATCI DOĞAL GAZ DAĞITIM ENERJİ VE YATIRIM A.Ş.",
-      "Hisse Fiyatı": 47.06,
-      "Günlük Değişim (%)": -0.72
+      "Hisse Fiyatı": 46.96,
+      "Günlük Değişim (%)": -0.93
     },
     {
       "Hisse Kodu": "ENJSA",
       "Hisse Adı": "ENERJİSA ENERJİ A.Ş.",
-      "Hisse Fiyatı": 100.9,
-      "Günlük Değişim (%)": -1.27
+      "Hisse Fiyatı": 101.2,
+      "Günlük Değişim (%)": -0.98
     },
     {
       "Hisse Kodu": "INVES",
@@ -4759,50 +4759,50 @@
     {
       "Hisse Kodu": "TRALT",
       "Hisse Adı": "Turk Altin Isletmeleri A.S.",
-      "Hisse Fiyatı": 35.76,
-      "Günlük Değişim (%)": -0.94
+      "Hisse Fiyatı": 35.84,
+      "Günlük Değişim (%)": -0.72
     },
     {
       "Hisse Kodu": "TAVHL",
       "Hisse Adı": "TAV HAVALİMANLARI HOLDİNG A.Ş.",
-      "Hisse Fiyatı": 289,
-      "Günlük Değişim (%)": 2.3
+      "Hisse Fiyatı": 288.5,
+      "Günlük Değişim (%)": 2.12
     },
     {
       "Hisse Kodu": "GUBRF",
       "Hisse Adı": "GÜBRE FABRİKALARI T.A.Ş.",
-      "Hisse Fiyatı": 277.75,
-      "Günlük Değişim (%)": -1.33
+      "Hisse Fiyatı": 278.25,
+      "Günlük Değişim (%)": -1.15
     },
     {
       "Hisse Kodu": "BRSAN",
       "Hisse Adı": "BORUSAN MANNESMANN BORU SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 650.5,
-      "Günlük Değişim (%)": -1.14
+      "Hisse Fiyatı": 653,
+      "Günlük Değişim (%)": -0.76
     },
     {
       "Hisse Kodu": "AEFES",
       "Hisse Adı": "ANADOLU EFES BİRACILIK VE MALT SANAYİİ A.Ş.",
-      "Hisse Fiyatı": 15.19,
-      "Günlük Değişim (%)": -2.19
+      "Hisse Fiyatı": 15.22,
+      "Günlük Değişim (%)": -2.0
     },
     {
       "Hisse Kodu": "SISE",
       "Hisse Adı": "TÜRKİYE ŞİŞE VE CAM FABRİKALARI A.Ş.",
-      "Hisse Fiyatı": 29.6,
-      "Günlük Değişim (%)": -2.05
+      "Hisse Fiyatı": 29.68,
+      "Günlük Değişim (%)": -1.79
     },
     {
       "Hisse Kodu": "KTLEV",
       "Hisse Adı": "KATILIMEVIM TASARRUF FINANSMAN A.S.",
-      "Hisse Fiyatı": 12,
-      "Günlük Değişim (%)": -0.33
+      "Hisse Fiyatı": 12.38,
+      "Günlük Değişim (%)": 2.82
     },
     {
       "Hisse Kodu": "MPARK",
       "Hisse Adı": "MLP SAĞLIK HİZMETLERİ A.Ş.",
-      "Hisse Fiyatı": 439,
-      "Günlük Değişim (%)": -0.11
+      "Hisse Fiyatı": 438.75,
+      "Günlük Değişim (%)": -0.17
     },
     {
       "Hisse Kodu": "ZRGYO",
@@ -4813,8 +4813,8 @@
     {
       "Hisse Kodu": "OYAKC",
       "Hisse Adı": "OYAK ÇİMENTO FABRİKALARI A.Ş.",
-      "Hisse Fiyatı": 16.73,
-      "Günlük Değişim (%)": -1.24
+      "Hisse Fiyatı": 16.76,
+      "Günlük Değişim (%)": -1.06
     },
     {
       "Hisse Kodu": "QNBFK",
@@ -4825,26 +4825,26 @@
     {
       "Hisse Kodu": "TRGYO",
       "Hisse Adı": "TORUNLAR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 79.5,
-      "Günlük Değişim (%)": 0.13
+      "Hisse Fiyatı": 79.6,
+      "Günlük Değişim (%)": 0.25
     },
     {
       "Hisse Kodu": "AKSEN",
       "Hisse Adı": "AKSA ENERJİ ÜRETİM A.Ş.",
-      "Hisse Fiyatı": 62.8,
-      "Günlük Değişim (%)": -0.63
+      "Hisse Fiyatı": 63.8,
+      "Günlük Değişim (%)": 0.95
     },
     {
       "Hisse Kodu": "RYGYO",
       "Hisse Adı": "REYSAŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 37.76,
-      "Günlük Değişim (%)": -1.1
+      "Hisse Fiyatı": 38.48,
+      "Günlük Değişim (%)": 0.79
     },
     {
       "Hisse Kodu": "PGSUS",
       "Hisse Adı": "PEGASUS HAVA TAŞIMACILIĞI A.Ş.",
-      "Hisse Fiyatı": 159.5,
-      "Günlük Değişim (%)": 6.76
+      "Hisse Fiyatı": 159.2,
+      "Günlük Değişim (%)": 6.56
     },
     {
       "Hisse Kodu": "KENT",
@@ -4855,20 +4855,20 @@
     {
       "Hisse Kodu": "MGROS",
       "Hisse Adı": "MİGROS TİCARET A.Ş.",
-      "Hisse Fiyatı": 403.25,
-      "Günlük Değişim (%)": 0.25
+      "Hisse Fiyatı": 404.75,
+      "Günlük Değişim (%)": 0.62
     },
     {
       "Hisse Kodu": "SASA",
       "Hisse Adı": "SASA POLYESTER SANAYİ A.Ş.",
-      "Hisse Fiyatı": 1.3,
-      "Günlük Değişim (%)": -1.52
+      "Hisse Fiyatı": 1.29,
+      "Günlük Değişim (%)": -2.27
     },
     {
       "Hisse Kodu": "TKFEN",
       "Hisse Adı": "TEKFEN HOLDİNG A.Ş.",
-      "Hisse Fiyatı": 181.1,
-      "Günlük Değişim (%)": -1.09
+      "Hisse Fiyatı": 180.8,
+      "Günlük Değişim (%)": -1.26
     },
     {
       "Hisse Kodu": "KLNMA",
@@ -4879,56 +4879,56 @@
     {
       "Hisse Kodu": "AGHOL",
       "Hisse Adı": "AG ANADOLU GRUBU HOLDİNG A.Ş.",
-      "Hisse Fiyatı": 23.54,
-      "Günlük Değişim (%)": -2.24
+      "Hisse Fiyatı": 23.62,
+      "Günlük Değişim (%)": -1.91
     },
     {
       "Hisse Kodu": "SELEC",
       "Hisse Adı": "SELÇUK ECZA DEPOSU TİCARET VE SANAYİ A.Ş.",
-      "Hisse Fiyatı": 88.55,
-      "Günlük Değişim (%)": -4.58
+      "Hisse Fiyatı": 88.05,
+      "Günlük Değişim (%)": -5.12
     },
     {
       "Hisse Kodu": "AKFIS",
       "Hisse Adı": "Akfen insaat Turizm ve Ticaret AS",
-      "Hisse Fiyatı": 14.7,
-      "Günlük Değişim (%)": -0.68
+      "Hisse Fiyatı": 14.62,
+      "Günlük Değişim (%)": -1.22
     },
     {
       "Hisse Kodu": "TURSG",
       "Hisse Adı": "TÜRKİYE SİGORTA A.Ş.",
-      "Hisse Fiyatı": 2.73,
-      "Günlük Değişim (%)": -1.8
+      "Hisse Fiyatı": 2.72,
+      "Günlük Değişim (%)": -2.16
     },
     {
       "Hisse Kodu": "EKGYO",
       "Hisse Adı": "EMLAK KONUT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 15.21,
-      "Günlük Değişim (%)": 1.67
+      "Hisse Fiyatı": 15.23,
+      "Günlük Değişim (%)": 1.8
     },
     {
       "Hisse Kodu": "DMLKT",
       "Hisse Adı": "Emlak Konut Gayrimenkul Yatirim Ortakligi A.S. 0 % Certificates 2025-31.12.2199",
-      "Hisse Fiyatı": 6.86,
-      "Günlük Değişim (%)": 0.0
+      "Hisse Fiyatı": 6.87,
+      "Günlük Değişim (%)": 0.15
     },
     {
       "Hisse Kodu": "AYGAZ",
       "Hisse Adı": "AYGAZ A.Ş.",
-      "Hisse Fiyatı": 223.5,
-      "Günlük Değişim (%)": -4.49
+      "Hisse Fiyatı": 223.4,
+      "Günlük Değişim (%)": -4.53
     },
     {
       "Hisse Kodu": "RGYAS",
       "Hisse Adı": "RÖNESANS GAYRİMENKUL YATIRIM A.Ş.",
-      "Hisse Fiyatı": 149.3,
-      "Günlük Değişim (%)": -0.47
+      "Hisse Fiyatı": 148.9,
+      "Günlük Değişim (%)": -0.73
     },
     {
       "Hisse Kodu": "TABGD",
       "Hisse Adı": "TAB Gida Sanayi ve Ticaret A.S.",
-      "Hisse Fiyatı": 166.8,
-      "Günlük Değişim (%)": -2.57
+      "Hisse Fiyatı": 167.8,
+      "Günlük Değişim (%)": -1.99
     },
     {
       "Hisse Kodu": "RYSAS",
@@ -4939,98 +4939,98 @@
     {
       "Hisse Kodu": "CVKMD",
       "Hisse Adı": "CVK MADEN İŞLETMELERİ SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 12.01,
-      "Günlük Değişim (%)": 3.09
+      "Hisse Fiyatı": 11.8,
+      "Günlük Değişim (%)": 1.29
     },
     {
       "Hisse Kodu": "ALARK",
       "Hisse Adı": "ALARKO HOLDİNG A.Ş.",
-      "Hisse Fiyatı": 101.6,
-      "Günlük Değişim (%)": -2.03
+      "Hisse Fiyatı": 102.2,
+      "Günlük Değişim (%)": -1.45
     },
     {
       "Hisse Kodu": "YGGYO",
       "Hisse Adı": "YENİ GİMAT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 177,
-      "Günlük Değişim (%)": -1.01
+      "Hisse Fiyatı": 176.8,
+      "Günlük Değişim (%)": -1.12
     },
     {
       "Hisse Kodu": "ANSGR",
       "Hisse Adı": "ANADOLU ANONİM TÜRK SİGORTA ŞİRKETİ",
-      "Hisse Fiyatı": 20.26,
-      "Günlük Değişim (%)": -2.88
+      "Hisse Fiyatı": 20.3,
+      "Günlük Değişim (%)": -2.68
     },
     {
       "Hisse Kodu": "TRMET",
       "Hisse Adı": "TR Anadolu Metal Madencilik Isletmeleri Anonim Sirketi",
-      "Hisse Fiyatı": 104.7,
-      "Günlük Değişim (%)": -1.97
+      "Hisse Fiyatı": 105.1,
+      "Günlük Değişim (%)": -1.59
     },
     {
       "Hisse Kodu": "VEYAS",
       "Hisse Adı": "Turker Vangolu Enerji Yatirim A.S.",
-      "Hisse Fiyatı": 71.2,
-      "Günlük Değişim (%)": 0.14
+      "Hisse Fiyatı": 71.3,
+      "Günlük Değişim (%)": 0.28
     },
     {
       "Hisse Kodu": "ARCLK",
       "Hisse Adı": "ARÇELİK A.Ş.",
-      "Hisse Fiyatı": 59.1,
-      "Günlük Değişim (%)": 0.17
+      "Hisse Fiyatı": 59.15,
+      "Günlük Değişim (%)": 0.25
     },
     {
       "Hisse Kodu": "AKSA",
       "Hisse Adı": "AKSA AKRİLİK KİMYA SANAYİİ A.Ş.",
-      "Hisse Fiyatı": 10.06,
-      "Günlük Değişim (%)": -1.08
+      "Hisse Fiyatı": 10.08,
+      "Günlük Değişim (%)": -0.88
     },
     {
       "Hisse Kodu": "DSTKF",
       "Hisse Adı": "DESTEK FAKTORİNG A.Ş.",
-      "Hisse Fiyatı": 119.7,
-      "Günlük Değişim (%)": 4.91
+      "Hisse Fiyatı": 121.9,
+      "Günlük Değişim (%)": 6.84
     },
     {
       "Hisse Kodu": "CIMSA",
       "Hisse Adı": "ÇİMSA ÇİMENTO SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 39.56,
-      "Günlük Değişim (%)": -1.35
+      "Hisse Fiyatı": 39.6,
+      "Günlük Değişim (%)": -1.25
     },
     {
       "Hisse Kodu": "ISMEN",
       "Hisse Adı": "İŞ YATIRIM MENKUL DEĞERLER A.Ş.",
-      "Hisse Fiyatı": 25.04,
-      "Günlük Değişim (%)": 0.64
+      "Hisse Fiyatı": 25.08,
+      "Günlük Değişim (%)": 0.8
     },
     {
       "Hisse Kodu": "PETKM",
       "Hisse Adı": "PETKİM PETROKİMYA HOLDİNG A.Ş.",
-      "Hisse Fiyatı": 14.25,
-      "Günlük Değişim (%)": -2.8
+      "Hisse Fiyatı": 14.28,
+      "Günlük Değişim (%)": -2.59
     },
     {
       "Hisse Kodu": "KRDMA",
       "Hisse Adı": "KARDEMİR KARABÜK DEMİR ÇELİK SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 29.3,
-      "Günlük Değişim (%)": 0.83
+      "Hisse Fiyatı": 29.52,
+      "Günlük Değişim (%)": 1.58
     },
     {
       "Hisse Kodu": "KRDMD",
       "Hisse Adı": "KARDEMİR KARABÜK DEMİR ÇELİK SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 35.22,
-      "Günlük Değişim (%)": 0.06
+      "Hisse Fiyatı": 35.36,
+      "Günlük Değişim (%)": 0.45
     },
     {
       "Hisse Kodu": "KRDMB",
       "Hisse Adı": "KARDEMİR KARABÜK DEMİR ÇELİK SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 40.04,
-      "Günlük Değişim (%)": -0.5
+      "Hisse Fiyatı": 40.12,
+      "Günlük Değişim (%)": -0.3
     },
     {
       "Hisse Kodu": "GLRMK",
       "Hisse Adı": "Gulermak Agir Sanayi Insaat Ve Taahhut A.S.",
-      "Hisse Fiyatı": 109.4,
-      "Günlük Değişim (%)": -1.97
+      "Hisse Fiyatı": 109.5,
+      "Günlük Değişim (%)": -1.88
     },
     {
       "Hisse Kodu": "AGESA",
@@ -5041,26 +5041,26 @@
     {
       "Hisse Kodu": "OTKAR",
       "Hisse Adı": "OTOKAR OTOMOTİV VE SAVUNMA SANAYİ A.Ş.",
-      "Hisse Fiyatı": 289.5,
-      "Günlük Değişim (%)": -1.61
+      "Hisse Fiyatı": 289.25,
+      "Günlük Değişim (%)": -1.7
     },
     {
       "Hisse Kodu": "TBORG",
       "Hisse Adı": "TÜRK TUBORG BİRA VE MALT SANAYİİ A.Ş.",
-      "Hisse Fiyatı": 104.9,
-      "Günlük Değişim (%)": -4.11
+      "Hisse Fiyatı": 105.3,
+      "Günlük Değişim (%)": -3.75
     },
     {
       "Hisse Kodu": "KARCL",
       "Hisse Adı": "Kardemir Celik Sanayi AS",
-      "Hisse Fiyatı": 39.9,
-      "Günlük Değişim (%)": -5.0
+      "Hisse Fiyatı": 40,
+      "Günlük Değişim (%)": -4.76
     },
     {
       "Hisse Kodu": "DOHOL",
       "Hisse Adı": "DOĞAN ŞİRKETLER GRUBU HOLDİNG A.Ş.",
-      "Hisse Fiyatı": 14.67,
-      "Günlük Değişim (%)": 1.52
+      "Hisse Fiyatı": 14.66,
+      "Günlük Değişim (%)": 1.45
     },
     {
       "Hisse Kodu": "ANHYT",
@@ -5077,20 +5077,20 @@
     {
       "Hisse Kodu": "ECILC",
       "Hisse Adı": "EİS ECZACIBAŞI İLAÇ SINAİ VE FİNANSAL YATIRIMLAR SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 46.12,
-      "Günlük Değişim (%)": -0.82
+      "Hisse Fiyatı": 46.06,
+      "Günlük Değişim (%)": -0.95
     },
     {
       "Hisse Kodu": "AKCNS",
       "Hisse Adı": "AKÇANSA ÇİMENTO SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 156.9,
-      "Günlük Değişim (%)": -2.67
+      "Hisse Fiyatı": 157,
+      "Günlük Değişim (%)": -2.61
     },
     {
       "Hisse Kodu": "TTRAK",
       "Hisse Adı": "TÜRK TRAKTÖR VE ZİRAAT MAKİNELERİ A.Ş.",
-      "Hisse Fiyatı": 301,
-      "Günlük Değişim (%)": -1.15
+      "Hisse Fiyatı": 301.5,
+      "Günlük Değişim (%)": -0.99
     },
     {
       "Hisse Kodu": "VERUS",
@@ -5101,32 +5101,32 @@
     {
       "Hisse Kodu": "CLEBI",
       "Hisse Adı": "ÇELEBİ HAVA SERVİSİ A.Ş.",
-      "Hisse Fiyatı": 1177,
-      "Günlük Değişim (%)": 3.52
+      "Hisse Fiyatı": 1176,
+      "Günlük Değişim (%)": 3.43
     },
     {
       "Hisse Kodu": "KLRHO",
       "Hisse Adı": "KİLER HOLDİNG A.Ş.",
-      "Hisse Fiyatı": 9.11,
-      "Günlük Değişim (%)": -2.88
+      "Hisse Fiyatı": 9.15,
+      "Günlük Değişim (%)": -2.45
     },
     {
       "Hisse Kodu": "EFOR",
       "Hisse Adı": "Efor Yatirim Sanayi Ticaret A.S.",
-      "Hisse Fiyatı": 12.44,
-      "Günlük Değişim (%)": -0.48
+      "Hisse Fiyatı": 12.61,
+      "Günlük Değişim (%)": 0.88
     },
     {
       "Hisse Kodu": "GLYHO",
       "Hisse Adı": "GLOBAL YATIRIM HOLDİNG A.Ş.",
-      "Hisse Fiyatı": 13.56,
-      "Günlük Değişim (%)": -1.88
+      "Hisse Fiyatı": 13.57,
+      "Günlük Değişim (%)": -1.81
     },
     {
       "Hisse Kodu": "NUHCM",
       "Hisse Adı": "NUH ÇİMENTO SANAYİ A.Ş.",
-      "Hisse Fiyatı": 167.1,
-      "Günlük Değişim (%)": -3.13
+      "Hisse Fiyatı": 167.3,
+      "Günlük Değişim (%)": -3.01
     },
     {
       "Hisse Kodu": "ADGYO",
@@ -5137,14 +5137,14 @@
     {
       "Hisse Kodu": "TSKB",
       "Hisse Adı": "TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.",
-      "Hisse Fiyatı": 8.52,
-      "Günlük Değişim (%)": 0.59
+      "Hisse Fiyatı": 8.56,
+      "Günlük Değişim (%)": 1.06
     },
     {
       "Hisse Kodu": "QUICK",
       "Hisse Adı": "Quick Sigorta AS",
-      "Hisse Fiyatı": 47.92,
-      "Günlük Değişim (%)": -0.13
+      "Hisse Fiyatı": 47.68,
+      "Günlük Değişim (%)": -0.63
     },
     {
       "Hisse Kodu": "ULKER",
@@ -5155,68 +5155,68 @@
     {
       "Hisse Kodu": "MIATK",
       "Hisse Adı": "MİA TEKNOLOJİ A.Ş.",
-      "Hisse Fiyatı": 21.96,
-      "Günlük Değişim (%)": -0.63
+      "Hisse Fiyatı": 22.06,
+      "Günlük Değişim (%)": -0.18
     },
     {
       "Hisse Kodu": "MAVI",
       "Hisse Adı": "MAVİ GİYİM SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 26.7,
-      "Günlük Değişim (%)": -3.75
+      "Hisse Fiyatı": 26.8,
+      "Günlük Değişim (%)": -3.39
     },
     {
       "Hisse Kodu": "GRSEL",
       "Hisse Adı": "GÜR-SEL TURİZM TAŞIMACILIK VE SERVİS TİCARET A.Ş.",
-      "Hisse Fiyatı": 211.4,
-      "Günlük Değişim (%)": -0.28
+      "Hisse Fiyatı": 212.1,
+      "Günlük Değişim (%)": 0.05
     },
     {
       "Hisse Kodu": "DOAS",
       "Hisse Adı": "DOĞUŞ OTOMOTİV SERVİS VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 105.5,
-      "Günlük Değişim (%)": -2.04
+      "Hisse Fiyatı": 105.7,
+      "Günlük Değişim (%)": -1.86
     },
     {
       "Hisse Kodu": "KLYPV",
       "Hisse Adı": "Kalyon Gunes Teknolojileri Uretim Anonim Sirketi",
-      "Hisse Fiyatı": 45.22,
-      "Günlük Değişim (%)": -1.31
+      "Hisse Fiyatı": 45.28,
+      "Günlük Değişim (%)": -1.18
     },
     {
       "Hisse Kodu": "BASGZ",
       "Hisse Adı": "BAŞKENT DOĞALGAZ DAĞITIM GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 28.7,
-      "Günlük Değişim (%)": -4.33
+      "Hisse Fiyatı": 28.86,
+      "Günlük Değişim (%)": -3.8
     },
     {
       "Hisse Kodu": "BRISA",
       "Hisse Adı": "BRİSA BRIDGESTONE SABANCI LASTİK SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 67.55,
-      "Günlük Değişim (%)": -1.39
+      "Hisse Fiyatı": 67.8,
+      "Günlük Değişim (%)": -1.02
     },
     {
       "Hisse Kodu": "SOKM",
       "Hisse Adı": "ŞOK MARKETLER TİCARET A.Ş.",
-      "Hisse Fiyatı": 34.9,
-      "Günlük Değişim (%)": -0.46
+      "Hisse Fiyatı": 35.16,
+      "Günlük Değişim (%)": 0.29
     },
     {
       "Hisse Kodu": "EUPWR",
       "Hisse Adı": "EUROPOWER ENERJİ VE OTOMASYON TEKNOLOJİLERİ SANAYİ TİCARET A.Ş.",
-      "Hisse Fiyatı": 29.92,
-      "Günlük Değişim (%)": -3.23
+      "Hisse Fiyatı": 30.06,
+      "Günlük Değişim (%)": -2.78
     },
     {
       "Hisse Kodu": "YEOTK",
       "Hisse Adı": "YEO TEKNOLOJİ ENERJİ VE ENDÜSTRİ A.Ş.",
-      "Hisse Fiyatı": 23.58,
-      "Günlük Değişim (%)": -1.09
+      "Hisse Fiyatı": 23.62,
+      "Günlük Değişim (%)": -0.92
     },
     {
       "Hisse Kodu": "SARAE",
       "Hisse Adı": "SA-RA Enerji Insaat Ticaret ve Sanayi A.S.",
-      "Hisse Fiyatı": 44.28,
-      "Günlük Değişim (%)": 1.61
+      "Hisse Fiyatı": 43.6,
+      "Günlük Değişim (%)": 0.05
     },
     {
       "Hisse Kodu": "CITAS",
@@ -5233,56 +5233,56 @@
     {
       "Hisse Kodu": "AVPGY",
       "Hisse Adı": "Avrupakent Gayrimenkul Yatirim Ortakligi SA",
-      "Hisse Fiyatı": 47.96,
-      "Günlük Değişim (%)": -0.62
+      "Hisse Fiyatı": 47.82,
+      "Günlük Değişim (%)": -0.91
     },
     {
       "Hisse Kodu": "AKFYE",
       "Hisse Adı": "AKFEN YENİLENEBİLİR ENERJİ A.Ş.",
-      "Hisse Fiyatı": 2.64,
-      "Günlük Değişim (%)": -0.38
+      "Hisse Fiyatı": 2.63,
+      "Günlük Değişim (%)": -0.75
     },
     {
       "Hisse Kodu": "AKSGY",
       "Hisse Adı": "AKİŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 7.84,
-      "Günlük Değişim (%)": -0.38
+      "Hisse Fiyatı": 7.83,
+      "Günlük Değişim (%)": -0.51
     },
     {
       "Hisse Kodu": "TCKRC",
       "Hisse Adı": "Kirac Galvaniz Telekominikasyon Metal Makine Insaat Elektrik Sanayi Ve Ticaret AS",
-      "Hisse Fiyatı": 110.6,
-      "Günlük Değişim (%)": -1.25
+      "Hisse Fiyatı": 111.5,
+      "Günlük Değişim (%)": -0.45
     },
     {
       "Hisse Kodu": "TRENJ",
       "Hisse Adı": "TR Dogal Enerji Kaynaklari Arastirma ve Uretim Anonim Sirketi",
-      "Hisse Fiyatı": 71.65,
-      "Günlük Değişim (%)": -1.17
+      "Hisse Fiyatı": 72.05,
+      "Günlük Değişim (%)": -0.62
     },
     {
       "Hisse Kodu": "KCAER",
       "Hisse Adı": "KOCAER ÇELİK SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 9.41,
-      "Günlük Değişim (%)": -3.68
+      "Hisse Fiyatı": 9.44,
+      "Günlük Değişim (%)": -3.38
     },
     {
       "Hisse Kodu": "MOGAN",
       "Hisse Adı": "Mogan Enerji Yatirim Holding",
-      "Hisse Fiyatı": 7.58,
-      "Günlük Değişim (%)": -0.92
+      "Hisse Fiyatı": 7.61,
+      "Günlük Değişim (%)": -0.52
     },
     {
       "Hisse Kodu": "GENIL",
       "Hisse Adı": "GEN İLAÇ VE SAĞLIK ÜRÜNLERİ SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 4.26,
-      "Günlük Değişim (%)": 3.4
+      "Hisse Fiyatı": 4.29,
+      "Günlük Değişim (%)": 4.13
     },
     {
       "Hisse Kodu": "CWENE",
       "Hisse Adı": "CW ENERJİ MÜHENDİSLİK TİCARET VE SANAYİ A.Ş.",
-      "Hisse Fiyatı": 16.9,
-      "Günlük Değişim (%)": -1.17
+      "Hisse Fiyatı": 16.89,
+      "Günlük Değişim (%)": -1.23
     },
     {
       "Hisse Kodu": "ENTRA",
@@ -5299,38 +5299,38 @@
     {
       "Hisse Kodu": "CEMZY",
       "Hisse Adı": "CEM ZEYTIN ANONIM SIRKETI",
-      "Hisse Fiyatı": 7.06,
-      "Günlük Değişim (%)": -5.23
+      "Hisse Fiyatı": 7.05,
+      "Günlük Değişim (%)": -5.37
     },
     {
       "Hisse Kodu": "BMSTL",
       "Hisse Adı": "BMS BİRLEŞİK METAL SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 34.28,
-      "Günlük Değişim (%)": 0.53
+      "Hisse Fiyatı": 33.82,
+      "Günlük Değişim (%)": -0.82
     },
     {
       "Hisse Kodu": "EGPRO",
       "Hisse Adı": "EGE PROFİL TİCARET VE SANAYİ A.Ş.",
-      "Hisse Fiyatı": 29.76,
-      "Günlük Değişim (%)": -3.38
+      "Hisse Fiyatı": 29.8,
+      "Günlük Değişim (%)": -3.25
     },
     {
       "Hisse Kodu": "MASFN",
       "Hisse Adı": "Masfen Enerji AS",
-      "Hisse Fiyatı": 29.42,
-      "Günlük Değişim (%)": -2.39
+      "Hisse Fiyatı": 29.48,
+      "Günlük Değişim (%)": -2.19
     },
     {
       "Hisse Kodu": "PASEU",
       "Hisse Adı": "Pasifik Eurasia Lojistik dis Ticaret AS",
-      "Hisse Fiyatı": 23.74,
-      "Günlük Değişim (%)": -3.57
+      "Hisse Fiyatı": 24.02,
+      "Günlük Değişim (%)": -2.44
     },
     {
       "Hisse Kodu": "CRFSA",
       "Hisse Adı": "CARREFOURSA CARREFOUR SABANCI TİCARET MERKEZİ A.Ş.",
-      "Hisse Fiyatı": 129.3,
-      "Günlük Değişim (%)": 0.47
+      "Hisse Fiyatı": 128.8,
+      "Günlük Değişim (%)": 0.08
     },
     {
       "Hisse Kodu": "BIGEN",
@@ -5341,8 +5341,8 @@
     {
       "Hisse Kodu": "HEDEF",
       "Hisse Adı": "HEDEF HOLDİNG A.Ş.",
-      "Hisse Fiyatı": 5.5,
-      "Günlük Değişim (%)": 5.77
+      "Hisse Fiyatı": 5.63,
+      "Günlük Değişim (%)": 8.27
     },
     {
       "Hisse Kodu": "OZKGY",
@@ -5353,14 +5353,14 @@
     {
       "Hisse Kodu": "ECZYT",
       "Hisse Adı": "ECZACIBAŞI YATIRIM HOLDİNG ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 142.4,
-      "Günlük Değişim (%)": -0.77
+      "Hisse Fiyatı": 141.8,
+      "Günlük Değişim (%)": -1.18
     },
     {
       "Hisse Kodu": "ISGYO",
       "Hisse Adı": "İŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 15.63,
-      "Günlük Değişim (%)": 0.71
+      "Hisse Fiyatı": 15.57,
+      "Günlük Değişim (%)": 0.32
     },
     {
       "Hisse Kodu": "NTHOL",
@@ -5371,14 +5371,14 @@
     {
       "Hisse Kodu": "RAYSG",
       "Hisse Adı": "RAY SİGORTA A.Ş.",
-      "Hisse Fiyatı": 83.7,
-      "Günlük Değişim (%)": -4.4
+      "Hisse Fiyatı": 83.6,
+      "Günlük Değişim (%)": -4.51
     },
     {
       "Hisse Kodu": "SSAAT",
       "Hisse Adı": "Saat ve Saat Sanayi ve Ticaret A.S.",
-      "Hisse Fiyatı": 20.44,
-      "Günlük Değişim (%)": -3.58
+      "Hisse Fiyatı": 20.46,
+      "Günlük Değişim (%)": -3.49
     },
     {
       "Hisse Kodu": "PAHOL",
@@ -5389,26 +5389,26 @@
     {
       "Hisse Kodu": "GMTAS",
       "Hisse Adı": "GİMAT MAĞAZACILIK SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 47.42,
-      "Günlük Değişim (%)": 2.46
+      "Hisse Fiyatı": 47.64,
+      "Günlük Değişim (%)": 2.94
     },
     {
       "Hisse Kodu": "SARKY",
       "Hisse Adı": "SARKUYSAN ELEKTROLİTİK BAKIR SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 13.43,
-      "Günlük Değişim (%)": -1.32
+      "Hisse Fiyatı": 13.46,
+      "Günlük Değişim (%)": -1.1
     },
     {
       "Hisse Kodu": "ARDYZ",
       "Hisse Adı": "ARD GRUP BİLİŞİM TEKNOLOJİLERİ A.Ş.",
-      "Hisse Fiyatı": 42.34,
-      "Günlük Değişim (%)": 1.0
+      "Hisse Fiyatı": 42.48,
+      "Günlük Değişim (%)": 1.34
     },
     {
       "Hisse Kodu": "POLHO",
       "Hisse Adı": "POLİSAN HOLDİNG A.Ş.",
-      "Hisse Fiyatı": 19.12,
-      "Günlük Değişim (%)": 7.48
+      "Hisse Fiyatı": 18.24,
+      "Günlük Değişim (%)": 2.53
     },
     {
       "Hisse Kodu": "HEKTS",
@@ -5425,8 +5425,8 @@
     {
       "Hisse Kodu": "GESAN",
       "Hisse Adı": "GİRİŞİM ELEKTRİK SANAYİ TAAHHÜT VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 26.86,
-      "Günlük Değişim (%)": -2.82
+      "Hisse Fiyatı": 26.9,
+      "Günlük Değişim (%)": -2.68
     },
     {
       "Hisse Kodu": "EGEEN",
@@ -5443,62 +5443,62 @@
     {
       "Hisse Kodu": "METEN",
       "Hisse Adı": "METGUN Enerji Yatirimlari A.S.",
-      "Hisse Fiyatı": 19.69,
-      "Günlük Değişim (%)": -0.66
+      "Hisse Fiyatı": 19.66,
+      "Günlük Değişim (%)": -0.81
     },
     {
       "Hisse Kodu": "CELHA",
       "Hisse Adı": "ÇELİK HALAT VE TEL SANAYİİ A.Ş.",
-      "Hisse Fiyatı": 32.16,
-      "Günlük Değişim (%)": 0.31
+      "Hisse Fiyatı": 32.34,
+      "Günlük Değişim (%)": 0.87
     },
     {
       "Hisse Kodu": "HRKET",
       "Hisse Adı": "Hareket Proje Tasimaciligi ve Yuk Muhendisligi AS",
-      "Hisse Fiyatı": 7.18,
-      "Günlük Değişim (%)": -4.27
+      "Hisse Fiyatı": 7.25,
+      "Günlük Değişim (%)": -3.33
     },
     {
       "Hisse Kodu": "ARASE",
       "Hisse Adı": "DOĞU ARAS ENERJİ YATIRIMLARI A.Ş.",
-      "Hisse Fiyatı": 48,
-      "Günlük Değişim (%)": -0.46
+      "Hisse Fiyatı": 48.14,
+      "Günlük Değişim (%)": -0.17
     },
     {
       "Hisse Kodu": "ARMGD",
       "Hisse Adı": "Armada Gida Ticaret ve Sanayi Anonim Sirketi",
-      "Hisse Fiyatı": 45.5,
-      "Günlük Değişim (%)": 4.02
+      "Hisse Fiyatı": 45.86,
+      "Günlük Değişim (%)": 4.85
     },
     {
       "Hisse Kodu": "LOGO",
       "Hisse Adı": "LOGO YAZILIM SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 118,
-      "Günlük Değişim (%)": -3.44
+      "Hisse Fiyatı": 118.2,
+      "Günlük Değişim (%)": -3.27
     },
     {
       "Hisse Kodu": "BFREN",
       "Hisse Adı": "BOSCH FREN SİSTEMLERİ SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 90.1,
-      "Günlük Değişim (%)": -1.04
+      "Hisse Fiyatı": 90.2,
+      "Günlük Değişim (%)": -0.93
     },
     {
       "Hisse Kodu": "AYDEM",
       "Hisse Adı": "AYDEM YENİLENEBİLİR ENERJİ A.Ş.",
-      "Hisse Fiyatı": 15.5,
-      "Günlük Değişim (%)": -1.77
+      "Hisse Fiyatı": 15.57,
+      "Günlük Değişim (%)": -1.33
     },
     {
       "Hisse Kodu": "MRSHL",
       "Hisse Adı": "MARSHALL BOYA VE VERNİK SANAYİİ A.Ş.",
-      "Hisse Fiyatı": 989,
-      "Günlük Değişim (%)": -1.1
+      "Hisse Fiyatı": 987.5,
+      "Günlük Değişim (%)": -1.25
     },
     {
       "Hisse Kodu": "IZMDC",
       "Hisse Adı": "İZMİR DEMİR ÇELİK SANAYİ A.Ş.",
-      "Hisse Fiyatı": 6.51,
-      "Günlük Değişim (%)": -7.53
+      "Hisse Fiyatı": 6.55,
+      "Günlük Değişim (%)": -6.96
     },
     {
       "Hisse Kodu": "BANVT",
@@ -5509,80 +5509,80 @@
     {
       "Hisse Kodu": "DMRGD",
       "Hisse Adı": "DMR Unlu Mamuller Uretim Gida Toptan Perakende Ihracat A.S.",
-      "Hisse Fiyatı": 7.39,
-      "Günlük Değişim (%)": 4.08
+      "Hisse Fiyatı": 7.37,
+      "Günlük Değişim (%)": 3.8
     },
     {
       "Hisse Kodu": "FENER",
       "Hisse Adı": "FENERBAHÇE FUTBOL A.Ş.",
-      "Hisse Fiyatı": 1.69,
-      "Günlük Değişim (%)": 0.6
+      "Hisse Fiyatı": 1.7,
+      "Günlük Değişim (%)": 1.19
     },
     {
       "Hisse Kodu": "FZLGY",
       "Hisse Adı": "FUZUL GAYRIMENKUL YATIRIM ORTAKLIGI A.S.",
-      "Hisse Fiyatı": 7.72,
-      "Günlük Değişim (%)": -7.66
+      "Hisse Fiyatı": 8.23,
+      "Günlük Değişim (%)": -1.56
     },
     {
       "Hisse Kodu": "ALTNY",
       "Hisse Adı": "Altinay Savunma Teknolojileri A.S.",
-      "Hisse Fiyatı": 10.16,
-      "Günlük Değişim (%)": -1.84
+      "Hisse Fiyatı": 10.19,
+      "Günlük Değişim (%)": -1.55
     },
     {
       "Hisse Kodu": "EBEBK",
       "Hisse Adı": "EBEBEK MAGAZACILIK ANONIM SIRKETI",
-      "Hisse Fiyatı": 64.35,
-      "Günlük Değişim (%)": -0.46
+      "Hisse Fiyatı": 64.5,
+      "Günlük Değişim (%)": -0.23
     },
     {
       "Hisse Kodu": "LMKDC",
       "Hisse Adı": "Limak Dogu Anadolu Cimento Sanayi Ve Ticaret AS",
-      "Hisse Fiyatı": 19.46,
-      "Günlük Değişim (%)": -2.21
+      "Hisse Fiyatı": 19.48,
+      "Günlük Değişim (%)": -2.11
     },
     {
       "Hisse Kodu": "SKBNK",
       "Hisse Adı": "ŞEKERBANK T.A.Ş.",
-      "Hisse Fiyatı": 2.97,
-      "Günlük Değişim (%)": 1.37
+      "Hisse Fiyatı": 2.96,
+      "Günlük Değişim (%)": 1.02
     },
     {
       "Hisse Kodu": "LILAK",
       "Hisse Adı": "Lila Kagit Sanayi Ve Ticaret Anonim Sirketi",
-      "Hisse Fiyatı": 17.76,
-      "Günlük Değişim (%)": 2.66
+      "Hisse Fiyatı": 17.77,
+      "Günlük Değişim (%)": 2.72
     },
     {
       "Hisse Kodu": "BAHKM",
       "Hisse Adı": "Bahadir Kimya Sanayi Ve Ticaret Anonim Sirketi",
-      "Hisse Fiyatı": 182.7,
-      "Günlük Değişim (%)": 2.01
+      "Hisse Fiyatı": 181.3,
+      "Günlük Değişim (%)": 1.23
     },
     {
       "Hisse Kodu": "MOBTL",
       "Hisse Adı": "MOBİLTEL İLETİŞİM HİZMETLERİ SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 9.27,
-      "Günlük Değişim (%)": -3.44
+      "Hisse Fiyatı": 9.29,
+      "Günlük Değişim (%)": -3.23
     },
     {
       "Hisse Kodu": "NETCD",
       "Hisse Adı": "Netcad Yazilim A.S.",
-      "Hisse Fiyatı": 70.1,
-      "Günlük Değişim (%)": -2.16
+      "Hisse Fiyatı": 70.35,
+      "Günlük Değişim (%)": -1.81
     },
     {
       "Hisse Kodu": "GWIND",
       "Hisse Adı": "GALATA WIND ENERJİ A.Ş.",
-      "Hisse Fiyatı": 17.01,
-      "Günlük Değişim (%)": -1.33
+      "Hisse Fiyatı": 17.04,
+      "Günlük Değişim (%)": -1.16
     },
     {
       "Hisse Kodu": "ASUZU",
       "Hisse Adı": "ANADOLU ISUZU OTOMOTİV SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 38.52,
-      "Günlük Değişim (%)": 4.33
+      "Hisse Fiyatı": 38.38,
+      "Günlük Değişim (%)": 3.95
     },
     {
       "Hisse Kodu": "ULUSE",
@@ -5599,32 +5599,32 @@
     {
       "Hisse Kodu": "BTCIM",
       "Hisse Adı": "BATIÇİM BATI ANADOLU ÇİMENTO SANAYİİ A.Ş.",
-      "Hisse Fiyatı": 1.61,
-      "Günlük Değişim (%)": -1.83
+      "Hisse Fiyatı": 1.63,
+      "Günlük Değişim (%)": -0.61
     },
     {
       "Hisse Kodu": "MCARD",
       "Hisse Adı": "Metropal Kurumsal Hizmetler A.S.",
-      "Hisse Fiyatı": 95.3,
-      "Günlük Değişim (%)": -1.24
+      "Hisse Fiyatı": 94.95,
+      "Günlük Değişim (%)": -1.61
     },
     {
       "Hisse Kodu": "ICBCT",
       "Hisse Adı": "ICBC TURKEY BANK A.Ş.",
-      "Hisse Fiyatı": 10.16,
-      "Günlük Değişim (%)": -1.26
+      "Hisse Fiyatı": 10.14,
+      "Günlük Değişim (%)": -1.46
     },
     {
       "Hisse Kodu": "MAGEN",
       "Hisse Adı": "MARGÜN ENERJİ ÜRETİM SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 2.95,
-      "Günlük Değişim (%)": -1.01
+      "Hisse Fiyatı": 2.94,
+      "Günlük Değişim (%)": -1.34
     },
     {
       "Hisse Kodu": "GSRAY",
       "Hisse Adı": "GALATASARAY SPORTİF SINAİ VE TİCARİ YATIRIMLAR A.Ş.",
-      "Hisse Fiyatı": 0.66,
-      "Günlük Değişim (%)": 1.54
+      "Hisse Fiyatı": 0.65,
+      "Günlük Değişim (%)": 0.0
     },
     {
       "Hisse Kodu": "PAGYO",
@@ -5635,20 +5635,20 @@
     {
       "Hisse Kodu": "TRCAS",
       "Hisse Adı": "TURCAS PETROL A.Ş.",
-      "Hisse Fiyatı": 33.24,
-      "Günlük Değişim (%)": -1.31
+      "Hisse Fiyatı": 33.16,
+      "Günlük Değişim (%)": -1.54
     },
     {
       "Hisse Kodu": "ODINE",
       "Hisse Adı": "Odine Solutions Teknoloji Ticaret ve Sanayi AS",
-      "Hisse Fiyatı": 68.95,
-      "Günlük Değişim (%)": -9.99
+      "Hisse Fiyatı": 69.75,
+      "Günlük Değişim (%)": -8.94
     },
     {
       "Hisse Kodu": "SNGYO",
       "Hisse Adı": "SİNPAŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 2.15,
-      "Günlük Değişim (%)": -0.46
+      "Hisse Fiyatı": 2.16,
+      "Günlük Değişim (%)": 0.0
     },
     {
       "Hisse Kodu": "PSGYO",
@@ -5659,26 +5659,26 @@
     {
       "Hisse Kodu": "OBAMS",
       "Hisse Adı": "Oba Makarnacilik Sanayi Ve Ticaret A. S.",
-      "Hisse Fiyatı": 2.93,
-      "Günlük Değişim (%)": 1.38
+      "Hisse Fiyatı": 2.95,
+      "Günlük Değişim (%)": 2.08
     },
     {
       "Hisse Kodu": "ECOGR",
       "Hisse Adı": "Ecogreen Enerji Holding A.S.",
-      "Hisse Fiyatı": 15.14,
-      "Günlük Değişim (%)": -1.24
+      "Hisse Fiyatı": 15.21,
+      "Günlük Değişim (%)": -0.78
     },
     {
       "Hisse Kodu": "POLTK",
       "Hisse Adı": "POLİTEKNİK METAL SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 2154,
-      "Günlük Değişim (%)": -2.09
+      "Hisse Fiyatı": 2144,
+      "Günlük Değişim (%)": -2.55
     },
     {
       "Hisse Kodu": "TUKAS",
       "Hisse Adı": "TUKAŞ GIDA SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 1.81,
-      "Günlük Değişim (%)": -1.09
+      "Hisse Fiyatı": 1.8,
+      "Günlük Değişim (%)": -1.64
     },
     {
       "Hisse Kodu": "CANTE",
@@ -5689,8 +5689,8 @@
     {
       "Hisse Kodu": "KLKIM",
       "Hisse Adı": "KALEKİM KİMYEVİ MADDELER SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 17.46,
-      "Günlük Değişim (%)": -0.96
+      "Hisse Fiyatı": 17.42,
+      "Günlük Değişim (%)": -1.19
     },
     {
       "Hisse Kodu": "KORDS",
@@ -5701,20 +5701,20 @@
     {
       "Hisse Kodu": "GARFA",
       "Hisse Adı": "GARANTİ FAKTORİNG A.Ş.",
-      "Hisse Fiyatı": 19.85,
-      "Günlük Değişim (%)": -1.54
+      "Hisse Fiyatı": 19.96,
+      "Günlük Değişim (%)": -0.99
     },
     {
       "Hisse Kodu": "BSOKE",
       "Hisse Adı": "BATISÖKE SÖKE ÇİMENTO SANAYİİ T.A.Ş.",
-      "Hisse Fiyatı": 4.86,
-      "Günlük Değişim (%)": -2.41
+      "Hisse Fiyatı": 4.85,
+      "Günlük Değişim (%)": -2.61
     },
     {
       "Hisse Kodu": "IZENR",
       "Hisse Adı": "Izdemir Enerji Elektrik Uretim A.S.",
-      "Hisse Fiyatı": 3.21,
-      "Günlük Değişim (%)": -1.53
+      "Hisse Fiyatı": 3.22,
+      "Günlük Değişim (%)": -1.23
     },
     {
       "Hisse Kodu": "MEGMT",
@@ -5725,14 +5725,14 @@
     {
       "Hisse Kodu": "TNZTP",
       "Hisse Adı": "TAPDİ OKSİJEN ÖZEL SAĞLIK VE EĞİTİM HİZMETLERİ SANAYİ TİCARET A.Ş.",
-      "Hisse Fiyatı": 18.4,
-      "Günlük Değişim (%)": -3.97
+      "Hisse Fiyatı": 18.41,
+      "Günlük Değişim (%)": -3.91
     },
     {
       "Hisse Kodu": "EGGUB",
       "Hisse Adı": "EGE GÜBRE SANAYİİ A.Ş.",
-      "Hisse Fiyatı": 75.8,
-      "Günlük Değişim (%)": -1.04
+      "Hisse Fiyatı": 75.7,
+      "Günlük Değişim (%)": -1.17
     },
     {
       "Hisse Kodu": "HLGYO",
@@ -5743,44 +5743,44 @@
     {
       "Hisse Kodu": "GRTHO",
       "Hisse Adı": "Grainturk Holding A.S.",
-      "Hisse Fiyatı": 57.6,
-      "Günlük Değişim (%)": -4.64
+      "Hisse Fiyatı": 57.75,
+      "Günlük Değişim (%)": -4.39
     },
     {
       "Hisse Kodu": "ALFAS",
       "Hisse Adı": "ALFA SOLAR ENERJİ SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 20.24,
-      "Günlük Değişim (%)": -0.1
+      "Hisse Fiyatı": 20.26,
+      "Günlük Değişim (%)": 0.0
     },
     {
       "Hisse Kodu": "DOFRB",
       "Hisse Adı": "DOF Robotik Sanayi Anonim Sirketi",
-      "Hisse Fiyatı": 47.42,
-      "Günlük Değişim (%)": -1.0
+      "Hisse Fiyatı": 47.32,
+      "Günlük Değişim (%)": -1.21
     },
     {
       "Hisse Kodu": "AKHAN",
       "Hisse Adı": "Akhan Un Fabrikasi Ve Tarim Urunleri Gida Sanayi Ticaret Anonim Sirketi",
-      "Hisse Fiyatı": 27.14,
-      "Günlük Değişim (%)": 0.52
+      "Hisse Fiyatı": 27.4,
+      "Günlük Değişim (%)": 1.48
     },
     {
       "Hisse Kodu": "KGYO",
       "Hisse Adı": "KORAY GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 7.19,
-      "Günlük Değişim (%)": -1.64
+      "Hisse Fiyatı": 7.22,
+      "Günlük Değişim (%)": -1.23
     },
     {
       "Hisse Kodu": "AKFGY",
       "Hisse Adı": "AKFEN GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 1.85,
-      "Günlük Değişim (%)": -1.07
+      "Hisse Fiyatı": 1.86,
+      "Günlük Değişim (%)": -0.53
     },
     {
       "Hisse Kodu": "GEDIK",
       "Hisse Adı": "GEDİK YATIRIM MENKUL DEĞERLER A.Ş.",
-      "Hisse Fiyatı": 4.52,
-      "Günlük Değişim (%)": -0.22
+      "Hisse Fiyatı": 4.51,
+      "Günlük Değişim (%)": -0.44
     },
     {
       "Hisse Kodu": "BUCIM",
@@ -5791,14 +5791,14 @@
     {
       "Hisse Kodu": "VAKFA",
       "Hisse Adı": "VAKIF FAKTORİNG A.Ş.",
-      "Hisse Fiyatı": 7.86,
-      "Günlük Değişim (%)": -1.01
+      "Hisse Fiyatı": 7.89,
+      "Günlük Değişim (%)": -0.63
     },
     {
       "Hisse Kodu": "HTTBT",
       "Hisse Adı": "HİTİT BİLGİSAYAR HİZMETLERİ A.Ş.",
-      "Hisse Fiyatı": 23.76,
-      "Günlük Değişim (%)": -0.25
+      "Hisse Fiyatı": 23.82,
+      "Günlük Değişim (%)": 0.0
     },
     {
       "Hisse Kodu": "AKGRT",
@@ -5809,50 +5809,50 @@
     {
       "Hisse Kodu": "GEREL",
       "Hisse Adı": "GERSAN ELEKTRİK TİCARET VE SANAYİ A.Ş.",
-      "Hisse Fiyatı": 18.4,
-      "Günlük Değişim (%)": -1.76
+      "Hisse Fiyatı": 18.27,
+      "Günlük Değişim (%)": -2.46
     },
     {
       "Hisse Kodu": "KLSER",
       "Hisse Adı": "Kaleseramik Canakkale Kalebodur Seramik A.S.",
-      "Hisse Fiyatı": 13.42,
-      "Günlük Değişim (%)": -0.96
+      "Hisse Fiyatı": 13.59,
+      "Günlük Değişim (%)": 0.3
     },
     {
       "Hisse Kodu": "KARTN",
       "Hisse Adı": "KARTONSAN KARTON SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 94.45,
-      "Günlük Değişim (%)": 1.56
+      "Hisse Fiyatı": 94.15,
+      "Günlük Değişim (%)": 1.24
     },
     {
       "Hisse Kodu": "JANTS",
       "Hisse Adı": "JANTSA JANT SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 9.83,
-      "Günlük Değişim (%)": -0.91
+      "Hisse Fiyatı": 9.81,
+      "Günlük Değişim (%)": -1.11
     },
     {
       "Hisse Kodu": "OZATD",
       "Hisse Adı": "OZATA DENIZCILIK SANAYI VE TICARET AS",
-      "Hisse Fiyatı": 92.05,
-      "Günlük Değişim (%)": -4.86
+      "Hisse Fiyatı": 90.85,
+      "Günlük Değişim (%)": -6.1
     },
     {
       "Hisse Kodu": "AYCES",
       "Hisse Adı": "ALTIN YUNUS ÇEŞME TURİSTİK TESİSLER A.Ş.",
-      "Hisse Fiyatı": 270.75,
-      "Günlük Değişim (%)": -1.55
+      "Hisse Fiyatı": 271.75,
+      "Günlük Değişim (%)": -1.18
     },
     {
       "Hisse Kodu": "ORGE",
       "Hisse Adı": "ORGE ENERJİ ELEKTRİK TAAHHÜT A.Ş.",
-      "Hisse Fiyatı": 17.15,
-      "Günlük Değişim (%)": 0.35
+      "Hisse Fiyatı": 17.1,
+      "Günlük Değişim (%)": 0.06
     },
     {
       "Hisse Kodu": "ALCAR",
       "Hisse Adı": "ALARKO CARRIER SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 640.5,
-      "Günlük Değişim (%)": 3.14
+      "Hisse Fiyatı": 643,
+      "Günlük Değişim (%)": 3.54
     },
     {
       "Hisse Kodu": "DGGYO",
@@ -5863,14 +5863,14 @@
     {
       "Hisse Kodu": "VAKKO",
       "Hisse Adı": "VAKKO TEKSTİL VE HAZIR GİYİM SANAYİ İŞLETMELERİ A.Ş.",
-      "Hisse Fiyatı": 41.6,
-      "Günlük Değişim (%)": 3.43
+      "Hisse Fiyatı": 41.68,
+      "Günlük Değişim (%)": 3.63
     },
     {
       "Hisse Kodu": "AKMGY",
       "Hisse Adı": "AKMERKEZ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 172.6,
-      "Günlük Değişim (%)": 0.35
+      "Hisse Fiyatı": 172.7,
+      "Günlük Değişim (%)": 0.41
     },
     {
       "Hisse Kodu": "SONME",
@@ -5887,20 +5887,20 @@
     {
       "Hisse Kodu": "EKDMR",
       "Hisse Adı": "Ekinciler Demir ve Celik Sanayi AS",
-      "Hisse Fiyatı": 18.84,
-      "Günlük Değişim (%)": -3.83
+      "Hisse Fiyatı": 18.82,
+      "Günlük Değişim (%)": -3.93
     },
     {
       "Hisse Kodu": "OZYSR",
       "Hisse Adı": "Ozyasar Tel ve Galvanizleme Sanayi Anonim Sirketi",
-      "Hisse Fiyatı": 14.55,
-      "Günlük Değişim (%)": -1.29
+      "Hisse Fiyatı": 14.56,
+      "Günlük Değişim (%)": -1.22
     },
     {
       "Hisse Kodu": "OYYAT",
       "Hisse Adı": "OYAK YATIRIM MENKUL DEĞERLER A.Ş.",
-      "Hisse Fiyatı": 20.5,
-      "Günlük Değişim (%)": -1.16
+      "Hisse Fiyatı": 20.44,
+      "Günlük Değişim (%)": -1.45
     },
     {
       "Hisse Kodu": "VKGYO",
@@ -5911,14 +5911,14 @@
     {
       "Hisse Kodu": "BALSU",
       "Hisse Adı": "Balsu Gida Sanayi ve Ticaret Anonim Sirketi",
-      "Hisse Fiyatı": 5.45,
-      "Günlük Değişim (%)": -1.09
+      "Hisse Fiyatı": 5.44,
+      "Günlük Değişim (%)": -1.27
     },
     {
       "Hisse Kodu": "YYLGD",
       "Hisse Adı": "YAYLA AGRO GIDA SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 5.65,
-      "Günlük Değişim (%)": 0.18
+      "Hisse Fiyatı": 5.67,
+      "Günlük Değişim (%)": 0.53
     },
     {
       "Hisse Kodu": "SMRTG",
@@ -5929,8 +5929,8 @@
     {
       "Hisse Kodu": "INDES",
       "Hisse Adı": "İNDEKS BİLGİSAYAR SİSTEMLERİ MÜHENDİSLİK SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 7.96,
-      "Günlük Değişim (%)": -1.85
+      "Hisse Fiyatı": 7.97,
+      "Günlük Değişim (%)": -1.73
     },
     {
       "Hisse Kodu": "BERA",
@@ -5947,14 +5947,14 @@
     {
       "Hisse Kodu": "DAPGM",
       "Hisse Adı": "DAP GAYRİMENKUL GELİŞTİRME A.Ş.",
-      "Hisse Fiyatı": 2.22,
-      "Günlük Değişim (%)": -1.33
+      "Hisse Fiyatı": 2.23,
+      "Günlük Değişim (%)": -0.89
     },
     {
       "Hisse Kodu": "MAALT",
       "Hisse Adı": "MARMARİS ALTINYUNUS TURİSTİK TESİSLER A.Ş.",
-      "Hisse Fiyatı": 689,
-      "Günlük Değişim (%)": -2.89
+      "Hisse Fiyatı": 691,
+      "Günlük Değişim (%)": -2.61
     },
     {
       "Hisse Kodu": "AYEN",
@@ -5965,38 +5965,38 @@
     {
       "Hisse Kodu": "MEYSU",
       "Hisse Adı": "Meysu Gida Sanayi Ve Ticaret A.S.",
-      "Hisse Fiyatı": 6.69,
-      "Günlük Değişim (%)": -1.76
+      "Hisse Fiyatı": 6.7,
+      "Günlük Değişim (%)": -1.62
     },
     {
       "Hisse Kodu": "TARKM",
       "Hisse Adı": "Tarkim Bitki Koruma Sanayi ve Ticaret A.S.",
-      "Hisse Fiyatı": 277.25,
-      "Günlük Değişim (%)": -1.16
+      "Hisse Fiyatı": 277,
+      "Günlük Değişim (%)": -1.25
     },
     {
       "Hisse Kodu": "KPEKS",
       "Hisse Adı": "Kapeks Kimya Sanayi AS",
-      "Hisse Fiyatı": 44.6,
-      "Günlük Değişim (%)": -4.7
+      "Hisse Fiyatı": 44.54,
+      "Günlük Değişim (%)": -4.83
     },
     {
       "Hisse Kodu": "BESLR",
       "Hisse Adı": "Besler Gida Ve Kimya Sanayi Ve Ticaret AS",
-      "Hisse Fiyatı": 8.7,
-      "Günlük Değişim (%)": -1.58
+      "Hisse Fiyatı": 8.73,
+      "Günlük Değişim (%)": -1.24
     },
     {
       "Hisse Kodu": "KAYSE",
       "Hisse Adı": "KAYSERİ ŞEKER FABRİKASI A.Ş.",
-      "Hisse Fiyatı": 1.94,
-      "Günlük Değişim (%)": -1.02
+      "Hisse Fiyatı": 1.93,
+      "Günlük Değişim (%)": -1.53
     },
     {
       "Hisse Kodu": "KARSN",
       "Hisse Adı": "KARSAN OTOMOTİV SANAYİİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 6.4,
-      "Günlük Değişim (%)": -0.93
+      "Hisse Fiyatı": 6.43,
+      "Günlük Değişim (%)": -0.46
     },
     {
       "Hisse Kodu": "BASCM",
@@ -6007,50 +6007,50 @@
     {
       "Hisse Kodu": "KBORU",
       "Hisse Adı": "Kuzey Boru A.S.",
-      "Hisse Fiyatı": 9.49,
-      "Günlük Değişim (%)": -1.04
+      "Hisse Fiyatı": 9.51,
+      "Günlük Değişim (%)": -0.83
     },
     {
       "Hisse Kodu": "SDTTR",
       "Hisse Adı": "SDT UZAY VE SAVUNMA TEKNOLOJİLERİ A.Ş.",
-      "Hisse Fiyatı": 8.82,
-      "Günlük Değişim (%)": -1.78
+      "Hisse Fiyatı": 8.84,
+      "Günlük Değişim (%)": -1.56
     },
     {
       "Hisse Kodu": "ZOREN",
       "Hisse Adı": "ZORLU ENERJİ ELEKTRİK ÜRETİM A.Ş.",
-      "Hisse Fiyatı": 1.15,
-      "Günlük Değişim (%)": 0.88
+      "Hisse Fiyatı": 1.14,
+      "Günlük Değişim (%)": 0.0
     },
     {
       "Hisse Kodu": "ISVEA",
       "Hisse Adı": "Isvea Seramik ve Banyo Urunleri Sanayi A.S.",
-      "Hisse Fiyatı": 19.63,
-      "Günlük Değişim (%)": -3.01
+      "Hisse Fiyatı": 19.66,
+      "Günlük Değişim (%)": -2.87
     },
     {
       "Hisse Kodu": "BIOEN",
       "Hisse Adı": "BİOTREND ÇEVRE VE ENERJİ YATIRIMLARI A.Ş.",
-      "Hisse Fiyatı": 11.33,
-      "Günlük Değişim (%)": 0.09
+      "Hisse Fiyatı": 11.36,
+      "Günlük Değişim (%)": 0.35
     },
     {
       "Hisse Kodu": "KLSYN",
       "Hisse Adı": "KOLEKSİYON MOBİLYA SANAYİ A.Ş.",
-      "Hisse Fiyatı": 13.24,
-      "Günlük Değişim (%)": 1.38
+      "Hisse Fiyatı": 13.23,
+      "Günlük Değişim (%)": 1.3
     },
     {
       "Hisse Kodu": "TSPOR",
       "Hisse Adı": "TRABZONSPOR SPORTİF YATIRIM VE FUTBOL İŞLETMECİLİĞİ TİCARET A.Ş.",
-      "Hisse Fiyatı": 0.75,
-      "Günlük Değişim (%)": 0.0
+      "Hisse Fiyatı": 0.74,
+      "Günlük Değişim (%)": -1.33
     },
     {
       "Hisse Kodu": "ASGYO",
       "Hisse Adı": "ASCE GAYRIMENKUL YATIRIM ORTAKLIGI A.S.",
-      "Hisse Fiyatı": 8.39,
-      "Günlük Değişim (%)": -1.06
+      "Hisse Fiyatı": 8.4,
+      "Günlük Değişim (%)": -0.94
     },
     {
       "Hisse Kodu": "KSTUR",
@@ -6067,8 +6067,8 @@
     {
       "Hisse Kodu": "BLUME",
       "Hisse Adı": "Blume Metal Kimya Anonim Sirketi",
-      "Hisse Fiyatı": 30.68,
-      "Günlük Değişim (%)": -3.34
+      "Hisse Fiyatı": 30.76,
+      "Günlük Değişim (%)": -3.09
     },
     {
       "Hisse Kodu": "SNPAM",
@@ -6079,20 +6079,20 @@
     {
       "Hisse Kodu": "EMPAE",
       "Hisse Adı": "Empa Elektronik Sanayi ve Ticaret A.S.",
-      "Hisse Fiyatı": 31.08,
-      "Günlük Değişim (%)": -2.39
+      "Hisse Fiyatı": 31.12,
+      "Günlük Değişim (%)": -2.26
     },
     {
       "Hisse Kodu": "BOBET",
       "Hisse Adı": "BOĞAZİÇİ BETON SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 14.16,
-      "Günlük Değişim (%)": 0.07
+      "Hisse Fiyatı": 14.15,
+      "Günlük Değişim (%)": 0.0
     },
     {
       "Hisse Kodu": "ISGSY",
       "Hisse Adı": "İŞ GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 10.41,
-      "Günlük Değişim (%)": -2.16
+      "Hisse Fiyatı": 10.45,
+      "Günlük Değişim (%)": -1.79
     },
     {
       "Hisse Kodu": "ARSAN",
@@ -6103,44 +6103,44 @@
     {
       "Hisse Kodu": "SUNTK",
       "Hisse Adı": "SUN TEKSTİL SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 10.67,
-      "Günlük Değişim (%)": -4.13
+      "Hisse Fiyatı": 10.73,
+      "Günlük Değişim (%)": -3.59
     },
     {
       "Hisse Kodu": "OFSYM",
       "Hisse Adı": "Ofis Yem Gida Sanayi ve Ticaret A.S.",
-      "Hisse Fiyatı": 35.7,
-      "Günlük Değişim (%)": -0.89
+      "Hisse Fiyatı": 35.84,
+      "Günlük Değişim (%)": -0.5
     },
     {
       "Hisse Kodu": "INTET",
       "Hisse Adı": "Intetra Teknoloji ve Bilisim Hizmetleri AS",
-      "Hisse Fiyatı": 31.82,
-      "Günlük Değişim (%)": -3.11
+      "Hisse Fiyatı": 31.96,
+      "Günlük Değişim (%)": -2.68
     },
     {
       "Hisse Kodu": "GOZDE",
       "Hisse Adı": "GÖZDE GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 14.11,
-      "Günlük Değişim (%)": 3.83
+      "Hisse Fiyatı": 14.34,
+      "Günlük Değişim (%)": 5.52
     },
     {
       "Hisse Kodu": "KMPUR",
       "Hisse Adı": "KİMTEKS POLİÜRETAN SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 10.58,
-      "Günlük Değişim (%)": -1.12
+      "Hisse Fiyatı": 10.6,
+      "Günlük Değişim (%)": -0.93
     },
     {
       "Hisse Kodu": "FORTE",
       "Hisse Adı": "FORTE BILGI ILETISIM TEKNOLOJILERI VE SAVUNMA SANAYI A.S.",
-      "Hisse Fiyatı": 75.9,
-      "Günlük Değişim (%)": -2.13
+      "Hisse Fiyatı": 75.8,
+      "Günlük Değişim (%)": -2.26
     },
     {
       "Hisse Kodu": "AKENR",
       "Hisse Adı": "AKENERJİ ELEKTRİK ÜRETİM A.Ş.",
-      "Hisse Fiyatı": 7.27,
-      "Günlük Değişim (%)": 3.12
+      "Hisse Fiyatı": 7.2,
+      "Günlük Değişim (%)": 2.13
     },
     {
       "Hisse Kodu": "PATEK",
@@ -6151,14 +6151,14 @@
     {
       "Hisse Kodu": "AHSGY",
       "Hisse Adı": "Ahes Gayrimenkul Yatirim Ortakligi AS",
-      "Hisse Fiyatı": 7.08,
-      "Günlük Değişim (%)": 0.28
+      "Hisse Fiyatı": 7.1,
+      "Günlük Değişim (%)": 0.57
     },
     {
       "Hisse Kodu": "ODAS",
       "Hisse Adı": "ODAŞ ELEKTRİK ÜRETİM SANAYİ TİCARET A.Ş.",
-      "Hisse Fiyatı": 3.55,
-      "Günlük Değişim (%)": -1.39
+      "Hisse Fiyatı": 3.56,
+      "Günlük Değişim (%)": -1.11
     },
     {
       "Hisse Kodu": "VESBE",
@@ -6175,38 +6175,38 @@
     {
       "Hisse Kodu": "ALBTN",
       "Hisse Adı": "Albayrak Hazir Beton Sanayi ve Ticaret AS",
-      "Hisse Fiyatı": 19,
-      "Günlük Değişim (%)": -4.14
+      "Hisse Fiyatı": 19.03,
+      "Günlük Değişim (%)": -3.99
     },
     {
       "Hisse Kodu": "KOCMT",
       "Hisse Adı": "Koc Metalurji AS",
-      "Hisse Fiyatı": 2.05,
-      "Günlük Değişim (%)": -1.91
+      "Hisse Fiyatı": 2.04,
+      "Günlük Değişim (%)": -2.39
     },
     {
       "Hisse Kodu": "ESCAR",
       "Hisse Adı": "ESCAR FİLO KİRALAMA HİZMETLERİ A.Ş.",
-      "Hisse Fiyatı": 9.72,
-      "Günlük Değişim (%)": -1.02
+      "Hisse Fiyatı": 9.7,
+      "Günlük Değişim (%)": -1.22
     },
     {
       "Hisse Kodu": "TMSN",
       "Hisse Adı": "TÜMOSAN MOTOR VE TRAKTÖR SANAYİ A.Ş.",
-      "Hisse Fiyatı": 40.94,
-      "Günlük Değişim (%)": -2.71
+      "Hisse Fiyatı": 41.08,
+      "Günlük Değişim (%)": -2.38
     },
     {
       "Hisse Kodu": "UFUK",
       "Hisse Adı": "UFUK YATIRIM YÖNETİM VE GAYRİMENKUL A.Ş.",
-      "Hisse Fiyatı": 97.55,
-      "Günlük Değişim (%)": -5.38
+      "Hisse Fiyatı": 97.9,
+      "Günlük Değişim (%)": -5.04
     },
     {
       "Hisse Kodu": "ALGYO",
       "Hisse Adı": "ALARKO GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 2.37,
-      "Günlük Değişim (%)": 0.85
+      "Hisse Fiyatı": 2.39,
+      "Günlük Değişim (%)": 1.7
     },
     {
       "Hisse Kodu": "VAKFN",
@@ -6217,62 +6217,62 @@
     {
       "Hisse Kodu": "BIENY",
       "Hisse Adı": "BİEN YAPI ÜRÜNLERİ SANAYİ TURİZM VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 12.93,
-      "Günlük Değişim (%)": -1.22
+      "Hisse Fiyatı": 12.92,
+      "Günlük Değişim (%)": -1.3
     },
     {
       "Hisse Kodu": "IEYHO",
       "Hisse Adı": "IŞIKLAR ENERJİ VE YAPI HOLDİNG A.Ş.",
-      "Hisse Fiyatı": 9.22,
-      "Günlük Değişim (%)": -1.71
+      "Hisse Fiyatı": 9.15,
+      "Günlük Değişim (%)": -2.45
     },
     {
       "Hisse Kodu": "LYDYE",
       "Hisse Adı": "Lydia Yesil Enerji kaynaklari A.S.",
-      "Hisse Fiyatı": 2300,
-      "Günlük Değişim (%)": -5.15
+      "Hisse Fiyatı": 2308,
+      "Günlük Değişim (%)": -4.82
     },
     {
       "Hisse Kodu": "KLGYO",
       "Hisse Adı": "KİLER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 3.24,
-      "Günlük Değişim (%)": -1.22
+      "Hisse Fiyatı": 3.26,
+      "Günlük Değişim (%)": -0.61
     },
     {
       "Hisse Kodu": "ATAKP",
       "Hisse Adı": "Atakey Patates Gida Sanayi ve Ticaret AS",
-      "Hisse Fiyatı": 32.32,
-      "Günlük Değişim (%)": -2.06
+      "Hisse Fiyatı": 31.98,
+      "Günlük Değişim (%)": -3.09
     },
     {
       "Hisse Kodu": "ATATP",
       "Hisse Adı": "ATP YAZILIM VE TEKNOLOJİ A.Ş.",
-      "Hisse Fiyatı": 176,
-      "Günlük Değişim (%)": -1.23
+      "Hisse Fiyatı": 175.5,
+      "Günlük Değişim (%)": -1.52
     },
     {
       "Hisse Kodu": "ADEL",
       "Hisse Adı": "ADEL KALEMCİLİK TİCARET VE SANAYİ A.Ş.",
-      "Hisse Fiyatı": 16.94,
-      "Günlük Değişim (%)": -1.85
+      "Hisse Fiyatı": 16.96,
+      "Günlük Değişim (%)": -1.74
     },
     {
       "Hisse Kodu": "HATSN",
       "Hisse Adı": "Hat-San Gemi Insaa Bakim Onarim Deniz Nakliyat Sanayi ve Ticaret A.S.",
-      "Hisse Fiyatı": 19.9,
-      "Günlük Değişim (%)": -1.49
+      "Hisse Fiyatı": 19.94,
+      "Günlük Değişim (%)": -1.29
     },
     {
       "Hisse Kodu": "LIDER",
       "Hisse Adı": "LDR TURİZM A.Ş.",
-      "Hisse Fiyatı": 5.86,
-      "Günlük Değişim (%)": 8.52
+      "Hisse Fiyatı": 5.7,
+      "Günlük Değişim (%)": 5.56
     },
     {
       "Hisse Kodu": "GLCVY",
       "Hisse Adı": "GELECEK VARLIK YÖNETİMİ A.Ş.",
-      "Hisse Fiyatı": 31.32,
-      "Günlük Değişim (%)": -1.2
+      "Hisse Fiyatı": 31.2,
+      "Günlük Değişim (%)": -1.58
     },
     {
       "Hisse Kodu": "BJKAS",
@@ -6283,20 +6283,20 @@
     {
       "Hisse Kodu": "EUREN",
       "Hisse Adı": "EUROPEN ENDÜSTRİ İNŞAAT SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 2.07,
-      "Günlük Değişim (%)": -0.96
+      "Hisse Fiyatı": 2.08,
+      "Günlük Değişim (%)": -0.48
     },
     {
       "Hisse Kodu": "DOKTA",
       "Hisse Adı": "DÖKTAŞ DÖKÜMCÜLÜK TİCARET VE SANAYİ A.Ş.",
-      "Hisse Fiyatı": 13.65,
-      "Günlük Değişim (%)": 1.11
+      "Hisse Fiyatı": 13.49,
+      "Günlük Değişim (%)": -0.07
     },
     {
       "Hisse Kodu": "INGRM",
       "Hisse Adı": "INGRAM MİCRO BİLİŞİM SİSTEMLERİ A.Ş.",
-      "Hisse Fiyatı": 177.5,
-      "Günlük Değişim (%)": -2.37
+      "Hisse Fiyatı": 176.5,
+      "Günlük Değişim (%)": -2.92
     },
     {
       "Hisse Kodu": "TUREX",
@@ -6313,14 +6313,14 @@
     {
       "Hisse Kodu": "LYDHO",
       "Hisse Adı": "Lydia Holding A.S.",
-      "Hisse Fiyatı": 11.7,
-      "Günlük Değişim (%)": -2.99
+      "Hisse Fiyatı": 11.66,
+      "Günlük Değişim (%)": -3.32
     },
     {
       "Hisse Kodu": "NETGL",
       "Hisse Adı": "Net Global Endustriyel Yatirimlar A.S.",
-      "Hisse Fiyatı": 14.25,
-      "Günlük Değişim (%)": 6.66
+      "Hisse Fiyatı": 14.22,
+      "Günlük Değişim (%)": 6.44
     },
     {
       "Hisse Kodu": "ANELE",
@@ -6337,20 +6337,20 @@
     {
       "Hisse Kodu": "TKNKA",
       "Hisse Adı": "Teknika Plast Teknik Kalip Plastik Sanayi Ve Ticaret Anonim Sirketi",
-      "Hisse Fiyatı": 31.76,
-      "Günlük Değişim (%)": -3.23
+      "Hisse Fiyatı": 31.56,
+      "Günlük Değişim (%)": -3.84
     },
     {
       "Hisse Kodu": "PRKAB",
       "Hisse Adı": "TÜRK PRYSMİAN KABLO VE SİSTEMLERİ A.Ş.",
-      "Hisse Fiyatı": 18.85,
-      "Günlük Değişim (%)": -0.79
+      "Hisse Fiyatı": 18.78,
+      "Günlük Değişim (%)": -1.16
     },
     {
       "Hisse Kodu": "QUAGR",
       "Hisse Adı": "QUA GRANITE HAYAL YAPI VE ÜRÜNLERİ SANAYİ TİCARET A.Ş.",
-      "Hisse Fiyatı": 1.52,
-      "Günlük Değişim (%)": -1.94
+      "Hisse Fiyatı": 1.53,
+      "Günlük Değişim (%)": -1.29
     },
     {
       "Hisse Kodu": "AFYON",
@@ -6361,20 +6361,20 @@
     {
       "Hisse Kodu": "CATES",
       "Hisse Adı": "Cates Elektrik Uretim Anonim Sirketi",
-      "Hisse Fiyatı": 23.54,
-      "Günlük Değişim (%)": -2.65
+      "Hisse Fiyatı": 23.5,
+      "Günlük Değişim (%)": -2.81
     },
     {
       "Hisse Kodu": "VESTL",
       "Hisse Adı": "VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 11.88,
-      "Günlük Değişim (%)": 0.0
+      "Hisse Fiyatı": 11.85,
+      "Günlük Değişim (%)": -0.25
     },
     {
       "Hisse Kodu": "METRO",
       "Hisse Adı": "METRO TİCARİ VE MALİ YATIRIMLAR HOLDİNG A.Ş.",
-      "Hisse Fiyatı": 7.49,
-      "Günlük Değişim (%)": 0.94
+      "Hisse Fiyatı": 7.41,
+      "Günlük Değişim (%)": -0.13
     },
     {
       "Hisse Kodu": "PEKGY",
@@ -6391,8 +6391,8 @@
     {
       "Hisse Kodu": "EGEGY",
       "Hisse Adı": "Egeyapi Avrupa Gayrimenkul Yatirim Ortakligi A.S.",
-      "Hisse Fiyatı": 19.92,
-      "Günlük Değişim (%)": 1.32
+      "Hisse Fiyatı": 19.88,
+      "Günlük Değişim (%)": 1.12
     },
     {
       "Hisse Kodu": "TEHOL",
@@ -6403,110 +6403,110 @@
     {
       "Hisse Kodu": "MHRGY",
       "Hisse Adı": "MHR Gayrimenkul Yatirim Ortakligi Anonim Sirketi",
-      "Hisse Fiyatı": 2.19,
-      "Günlük Değişim (%)": 3.3
+      "Hisse Fiyatı": 2.21,
+      "Günlük Değişim (%)": 4.25
     },
     {
       "Hisse Kodu": "ULUUN",
       "Hisse Adı": "ULUSOY UN SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 5.03,
-      "Günlük Değişim (%)": -1.76
+      "Hisse Fiyatı": 5.01,
+      "Günlük Değişim (%)": -2.15
     },
     {
       "Hisse Kodu": "PARSN",
       "Hisse Adı": "PARSAN MAKİNA PARÇALARI SANAYİİ A.Ş.",
-      "Hisse Fiyatı": 43.88,
-      "Günlük Değişim (%)": -0.27
+      "Hisse Fiyatı": 43.98,
+      "Günlük Değişim (%)": -0.05
     },
     {
       "Hisse Kodu": "BINHO",
       "Hisse Adı": "1000 Yatirimlar Holding AS",
-      "Hisse Fiyatı": 2.93,
-      "Günlük Değişim (%)": 1.03
+      "Hisse Fiyatı": 2.91,
+      "Günlük Değişim (%)": 0.34
     },
     {
       "Hisse Kodu": "GOLTS",
       "Hisse Adı": "GÖLTAŞ GÖLLER BÖLGESİ ÇİMENTO SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 201.8,
-      "Günlük Değişim (%)": -2.32
+      "Hisse Fiyatı": 201.9,
+      "Günlük Değişim (%)": -2.27
     },
     {
       "Hisse Kodu": "HUNER",
       "Hisse Adı": "HUN YENİLENEBİLİR ENERJİ ÜRETİM A.Ş.",
-      "Hisse Fiyatı": 3.92,
-      "Günlük Değişim (%)": 6.81
+      "Hisse Fiyatı": 3.83,
+      "Günlük Değişim (%)": 4.36
     },
     {
       "Hisse Kodu": "KUYAS",
       "Hisse Adı": "KUYAŞ YATIRIM A.Ş.",
-      "Hisse Fiyatı": 9.65,
-      "Günlük Değişim (%)": -1.53
+      "Hisse Fiyatı": 9.57,
+      "Günlük Değişim (%)": -2.35
     },
     {
       "Hisse Kodu": "GOKNR",
       "Hisse Adı": "GÖKNUR GIDA MADDELERİ ENERJİ İMALAT İTHALAT İHRACAT TİCARET VE SANAYİ A.Ş.",
-      "Hisse Fiyatı": 10.12,
-      "Günlük Değişim (%)": -2.79
+      "Hisse Fiyatı": 10.15,
+      "Günlük Değişim (%)": -2.5
     },
     {
       "Hisse Kodu": "YIGIT",
       "Hisse Adı": "Yigit Aku Malzemeleri Nakliyat Turizm Insaat Sanayi Ve Ticaret",
-      "Hisse Fiyatı": 11.89,
-      "Günlük Değişim (%)": -1.25
+      "Hisse Fiyatı": 11.94,
+      "Günlük Değişim (%)": -0.83
     },
     {
       "Hisse Kodu": "TATGD",
       "Hisse Adı": "TAT GIDA SANAYİ A.Ş.",
-      "Hisse Fiyatı": 14.5,
-      "Günlük Değişim (%)": -1.83
+      "Hisse Fiyatı": 14.67,
+      "Günlük Değişim (%)": -0.68
     },
     {
       "Hisse Kodu": "TATEN",
       "Hisse Adı": "Tatlipinar Enerji Uretim A.S.",
-      "Hisse Fiyatı": 3.14,
-      "Günlük Değişim (%)": -1.57
+      "Hisse Fiyatı": 3.15,
+      "Günlük Değişim (%)": -1.25
     },
     {
       "Hisse Kodu": "MOPAS",
       "Hisse Adı": "Mopas Marketcilik Gida Sanayi Ve Ticaret A.S.",
-      "Hisse Fiyatı": 12.97,
-      "Günlük Değişim (%)": -0.84
+      "Hisse Fiyatı": 13.02,
+      "Günlük Değişim (%)": -0.46
     },
     {
       "Hisse Kodu": "GSDHO",
       "Hisse Adı": "GSD HOLDİNG A.Ş.",
-      "Hisse Fiyatı": 3.84,
-      "Günlük Değişim (%)": 3.23
+      "Hisse Fiyatı": 3.83,
+      "Günlük Değişim (%)": 2.96
     },
     {
       "Hisse Kodu": "BINBN",
       "Hisse Adı": "Bin Ulasim Ve Akilli Sehir Teknolojileri AS",
-      "Hisse Fiyatı": 30.48,
-      "Günlük Değişim (%)": -2.62
+      "Hisse Fiyatı": 30.68,
+      "Günlük Değişim (%)": -1.98
     },
     {
       "Hisse Kodu": "FONET",
       "Hisse Adı": "FONET BİLGİ TEKNOLOJİLERİ A.Ş.",
-      "Hisse Fiyatı": 3.69,
-      "Günlük Değişim (%)": -1.07
+      "Hisse Fiyatı": 3.71,
+      "Günlük Değişim (%)": -0.54
     },
     {
       "Hisse Kodu": "KRGYO",
       "Hisse Adı": "KÖRFEZ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 3.33,
-      "Günlük Değişim (%)": -0.6
+      "Hisse Fiyatı": 3.34,
+      "Günlük Değişim (%)": -0.3
     },
     {
       "Hisse Kodu": "KOPOL",
       "Hisse Adı": "KOZA POLYESTER SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 2.5,
-      "Günlük Değişim (%)": -1.96
+      "Hisse Fiyatı": 2.49,
+      "Günlük Değişim (%)": -2.35
     },
     {
       "Hisse Kodu": "PENTA",
       "Hisse Adı": "PENTA TEKNOLOJİ ÜRÜNLERİ DAĞITIM TİCARET A.Ş.",
-      "Hisse Fiyatı": 8.35,
-      "Günlük Değişim (%)": -0.36
+      "Hisse Fiyatı": 8.36,
+      "Günlük Değişim (%)": -0.24
     },
     {
       "Hisse Kodu": "KERVN",
@@ -6517,32 +6517,32 @@
     {
       "Hisse Kodu": "GENKM",
       "Hisse Adı": "Gentas Kimya Sanayi ve Ticaret Pazarlama",
-      "Hisse Fiyatı": 5.29,
-      "Günlük Değişim (%)": -2.04
+      "Hisse Fiyatı": 5.28,
+      "Günlük Değişim (%)": -2.22
     },
     {
       "Hisse Kodu": "OZSUB",
       "Hisse Adı": "ÖZSU BALIK ÜRETİM A.Ş.",
-      "Hisse Fiyatı": 26.7,
-      "Günlük Değişim (%)": -2.13
+      "Hisse Fiyatı": 26.76,
+      "Günlük Değişim (%)": -1.91
     },
     {
       "Hisse Kodu": "ATATR",
       "Hisse Adı": "Ata Turizm Isletmecilik Tasimacilik Madencilik Kuyumculu",
-      "Hisse Fiyatı": 3.99,
-      "Günlük Değişim (%)": -1.72
+      "Hisse Fiyatı": 3.96,
+      "Günlük Değişim (%)": -2.46
     },
     {
       "Hisse Kodu": "INVEO",
       "Hisse Adı": "INVEO YATIRIM HOLDİNG A.Ş.",
-      "Hisse Fiyatı": 3.19,
-      "Günlük Değişim (%)": -1.85
+      "Hisse Fiyatı": 3.18,
+      "Günlük Değişim (%)": -2.15
     },
     {
       "Hisse Kodu": "VSNMD",
       "Hisse Adı": "Visne Madencilik Uretim Sanayi ve Ticaret AS",
-      "Hisse Fiyatı": 17.37,
-      "Günlük Değişim (%)": -2.42
+      "Hisse Fiyatı": 17.49,
+      "Günlük Değişim (%)": -1.74
     },
     {
       "Hisse Kodu": "AYES",
@@ -6553,20 +6553,20 @@
     {
       "Hisse Kodu": "KZGYO",
       "Hisse Adı": "Kuzugrup Gayrimenkul Yatirim Ortakligi AS",
-      "Hisse Fiyatı": 16.18,
-      "Günlük Değişim (%)": 1.57
+      "Hisse Fiyatı": 16.21,
+      "Günlük Değişim (%)": 1.76
     },
     {
       "Hisse Kodu": "MERIT",
       "Hisse Adı": "MERİT TURİZM YATIRIM VE İŞLETME A.Ş.",
-      "Hisse Fiyatı": 9.29,
-      "Günlük Değişim (%)": -1.59
+      "Hisse Fiyatı": 9.25,
+      "Günlük Değişim (%)": -2.01
     },
     {
       "Hisse Kodu": "ALKLC",
       "Hisse Adı": "Altinkilic Gida ve Sut Sanayi Ticaret AS",
-      "Hisse Fiyatı": 28.3,
-      "Günlük Değişim (%)": -3.94
+      "Hisse Fiyatı": 28.32,
+      "Günlük Değişim (%)": -3.87
     },
     {
       "Hisse Kodu": "DESA",
@@ -6577,8 +6577,8 @@
     {
       "Hisse Kodu": "CGCAM",
       "Hisse Adı": "Cagdas Cam Sanayi ve Ticaret AS",
-      "Hisse Fiyatı": 18.92,
-      "Günlük Değişim (%)": 1.5
+      "Hisse Fiyatı": 18.82,
+      "Günlük Değişim (%)": 0.97
     },
     {
       "Hisse Kodu": "KRVGD",
@@ -6595,26 +6595,26 @@
     {
       "Hisse Kodu": "SVGYO",
       "Hisse Adı": "Savur Gayrimenkul Yatirim Ortakligi A.S",
-      "Hisse Fiyatı": 2.76,
-      "Günlük Değişim (%)": -4.17
+      "Hisse Fiyatı": 2.75,
+      "Günlük Değişim (%)": -4.51
     },
     {
       "Hisse Kodu": "PLTUR",
       "Hisse Adı": "PLATFORM TURİZM TAŞIMACILIK GIDA İNŞAAT TEMİZLİK HİZMETLERİ SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 12.58,
-      "Günlük Değişim (%)": -1.18
+      "Hisse Fiyatı": 12.59,
+      "Günlük Değişim (%)": -1.1
     },
     {
       "Hisse Kodu": "ALKIM",
       "Hisse Adı": "ALKİM ALKALİ KİMYA A.Ş.",
-      "Hisse Fiyatı": 10.1,
-      "Günlük Değişim (%)": -1.66
+      "Hisse Fiyatı": 10.13,
+      "Günlük Değişim (%)": -1.36
     },
     {
       "Hisse Kodu": "ALKA",
       "Hisse Adı": "ALKİM KAĞIT SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 4.17,
-      "Günlük Değişim (%)": -0.48
+      "Hisse Fiyatı": 4.18,
+      "Günlük Değişim (%)": -0.24
     },
     {
       "Hisse Kodu": "MARMR",
@@ -6631,50 +6631,50 @@
     {
       "Hisse Kodu": "ENDAE",
       "Hisse Adı": "Enda Enerji Holding Anonim Sirketi",
-      "Hisse Fiyatı": 6.84,
-      "Günlük Değişim (%)": -2.7
+      "Hisse Fiyatı": 6.82,
+      "Günlük Değişim (%)": -2.99
     },
     {
       "Hisse Kodu": "KRONT",
       "Hisse Adı": "KRON TELEKOMÜNİKASYON HİZMETLERİ A.Ş.",
-      "Hisse Fiyatı": 18.51,
-      "Günlük Değişim (%)": 3.12
+      "Hisse Fiyatı": 18.56,
+      "Günlük Değişim (%)": 3.4
     },
     {
       "Hisse Kodu": "KAREL",
       "Hisse Adı": "KAREL ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 3.71,
-      "Günlük Değişim (%)": 1.64
+      "Hisse Fiyatı": 3.72,
+      "Günlük Değişim (%)": 1.92
     },
     {
       "Hisse Kodu": "DZGYO",
       "Hisse Adı": "DENİZ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 7.32,
-      "Günlük Değişim (%)": -0.27
+      "Hisse Fiyatı": 7.31,
+      "Günlük Değişim (%)": -0.41
     },
     {
       "Hisse Kodu": "YUNSA",
       "Hisse Adı": "YÜNSA YÜNLÜ SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 6.1,
-      "Günlük Değişim (%)": 0.99
+      "Hisse Fiyatı": 6.13,
+      "Günlük Değişim (%)": 1.49
     },
     {
       "Hisse Kodu": "SAYAS",
       "Hisse Adı": "SAY YENİLENEBİLİR ENERJİ EKİPMANLARI SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 37.92,
-      "Günlük Değişim (%)": 1.99
+      "Hisse Fiyatı": 38.02,
+      "Günlük Değişim (%)": 2.26
     },
     {
       "Hisse Kodu": "MNDTR",
       "Hisse Adı": "MONDİ TURKEY OLUKLU MUKAVVA KAĞIT VE AMBALAJ SANAYİ A.Ş.",
-      "Hisse Fiyatı": 2.68,
-      "Günlük Değişim (%)": -1.47
+      "Hisse Fiyatı": 2.67,
+      "Günlük Değişim (%)": -1.84
     },
     {
       "Hisse Kodu": "SANKO",
       "Hisse Adı": "SANKO PAZARLAMA İTHALAT İHRACAT A.Ş.",
-      "Hisse Fiyatı": 19.12,
-      "Günlük Değişim (%)": 1.27
+      "Hisse Fiyatı": 19.2,
+      "Günlük Değişim (%)": 1.69
     },
     {
       "Hisse Kodu": "CEMTS",
@@ -6685,20 +6685,20 @@
     {
       "Hisse Kodu": "TURGG",
       "Hisse Adı": "TÜRKER PROJE GAYRİMENKUL VE YATIRIM GELİŞTİRME A.Ş.",
-      "Hisse Fiyatı": 23.76,
-      "Günlük Değişim (%)": 8.59
+      "Hisse Fiyatı": 23.62,
+      "Günlük Değişim (%)": 7.95
     },
     {
       "Hisse Kodu": "PCILT",
       "Hisse Adı": "PC İLETİŞİM VE MEDYA HİZMETLERİ SANAYİ TİCARET A.Ş.",
-      "Hisse Fiyatı": 24.78,
-      "Günlük Değişim (%)": 0.73
+      "Hisse Fiyatı": 24.96,
+      "Günlük Değişim (%)": 1.46
     },
     {
       "Hisse Kodu": "GIPTA",
       "Hisse Adı": "Gipta Ofis Kirtasiye ve Promosyon Urunleri Imalat Sanayi A.S.",
-      "Hisse Fiyatı": 21.88,
-      "Günlük Değişim (%)": 3.4
+      "Hisse Fiyatı": 21.8,
+      "Günlük Değişim (%)": 3.02
     },
     {
       "Hisse Kodu": "ORMA",
@@ -6709,20 +6709,20 @@
     {
       "Hisse Kodu": "FMIZP",
       "Hisse Adı": "FEDERAL-MOGUL İZMİT PİSTON VE PİM ÜRETİM TESİSLERİ A.Ş.",
-      "Hisse Fiyatı": 188.8,
-      "Günlük Değişim (%)": -2.18
+      "Hisse Fiyatı": 188.7,
+      "Günlük Değişim (%)": -2.23
     },
     {
       "Hisse Kodu": "NETAS",
       "Hisse Adı": "NETAŞ TELEKOMÜNİKASYON A.Ş.",
-      "Hisse Fiyatı": 41.3,
-      "Günlük Değişim (%)": -2.18
+      "Hisse Fiyatı": 41.22,
+      "Günlük Değişim (%)": -2.37
     },
     {
       "Hisse Kodu": "INTEM",
       "Hisse Adı": "İNTEMA İNŞAAT VE TESİSAT MALZEMELERİ YATIRIM VE PAZARLAMA A.Ş.",
-      "Hisse Fiyatı": 140.2,
-      "Günlük Değişim (%)": -1.82
+      "Hisse Fiyatı": 141.2,
+      "Günlük Değişim (%)": -1.12
     },
     {
       "Hisse Kodu": "GUNDG",
@@ -6733,8 +6733,8 @@
     {
       "Hisse Kodu": "PKENT",
       "Hisse Adı": "PETROKENT TURİZM A.Ş.",
-      "Hisse Fiyatı": 108.7,
-      "Günlük Değişim (%)": -0.64
+      "Hisse Fiyatı": 109,
+      "Günlük Değişim (%)": -0.37
     },
     {
       "Hisse Kodu": "KNFRT",
@@ -6751,8 +6751,8 @@
     {
       "Hisse Kodu": "SEGMN",
       "Hisse Adı": "Segmen Kardesler Gida Uretim ve Ambalaj Sanayi AS",
-      "Hisse Fiyatı": 14.74,
-      "Günlük Değişim (%)": -1.47
+      "Hisse Fiyatı": 14.73,
+      "Günlük Değişim (%)": -1.54
     },
     {
       "Hisse Kodu": "YBTAS",
@@ -6769,32 +6769,32 @@
     {
       "Hisse Kodu": "HOROZ",
       "Hisse Adı": "Horoz Lojistik Kargo Hizmetleri Ve Ticaret AS",
-      "Hisse Fiyatı": 28.3,
-      "Günlük Değişim (%)": -2.01
+      "Hisse Fiyatı": 28.24,
+      "Günlük Değişim (%)": -2.22
     },
     {
       "Hisse Kodu": "FRMPL",
       "Hisse Adı": "Formul Plastik Ve Metal Sanayi AS",
-      "Hisse Fiyatı": 15.58,
-      "Günlük Değişim (%)": -2.44
+      "Hisse Fiyatı": 15.55,
+      "Günlük Değişim (%)": -2.63
     },
     {
       "Hisse Kodu": "TSGYO",
       "Hisse Adı": "TSKB GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 3.89,
-      "Günlük Değişim (%)": -0.77
+      "Hisse Fiyatı": 3.87,
+      "Günlük Değişim (%)": -1.28
     },
     {
       "Hisse Kodu": "PNSUT",
       "Hisse Adı": "PINAR SÜT MAMULLERİ SANAYİİ A.Ş.",
-      "Hisse Fiyatı": 7.97,
-      "Günlük Değişim (%)": -1.12
+      "Hisse Fiyatı": 7.95,
+      "Günlük Değişim (%)": -1.36
     },
     {
       "Hisse Kodu": "YATAS",
       "Hisse Adı": "YATAŞ YATAK VE YORGAN SANAYİ TİCARET A.Ş.",
-      "Hisse Fiyatı": 17.26,
-      "Günlük Değişim (%)": -1.76
+      "Hisse Fiyatı": 17.28,
+      "Günlük Değişim (%)": -1.65
     },
     {
       "Hisse Kodu": "DURDO",
@@ -6805,8 +6805,8 @@
     {
       "Hisse Kodu": "LIDFA",
       "Hisse Adı": "LİDER FAKTORİNG A.Ş.",
-      "Hisse Fiyatı": 1.49,
-      "Günlük Değişim (%)": -1.32
+      "Hisse Fiyatı": 1.5,
+      "Günlük Değişim (%)": -0.66
     },
     {
       "Hisse Kodu": "PETUN",
@@ -6829,44 +6829,44 @@
     {
       "Hisse Kodu": "BKRGY",
       "Hisse Adı": "Bakirci Gayrimenkul Yatirim Ortakligi AS",
-      "Hisse Fiyatı": 3.58,
-      "Günlük Değişim (%)": -1.92
+      "Hisse Fiyatı": 3.56,
+      "Günlük Değişim (%)": -2.47
     },
     {
       "Hisse Kodu": "SAFKR",
       "Hisse Adı": "SAFKAR EGE SOĞUTMACILIK KLİMA SOĞUK HAVA TESİSLERİ İHRACAT İTHALAT SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 12.14,
-      "Günlük Değişim (%)": 0.08
+      "Hisse Fiyatı": 12.18,
+      "Günlük Değişim (%)": 0.41
     },
     {
       "Hisse Kodu": "AGROT",
       "Hisse Adı": "Agrotech Yuksek Teknoloji ve Yatirim AS",
-      "Hisse Fiyatı": 1,
-      "Günlük Değişim (%)": -0.99
+      "Hisse Fiyatı": 1.01,
+      "Günlük Değişim (%)": 0.0
     },
     {
       "Hisse Kodu": "KATMR",
       "Hisse Adı": "KATMERCİLER ARAÇ ÜSTÜ EKİPMAN SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 1.12,
-      "Günlük Değişim (%)": 0.0
+      "Hisse Fiyatı": 1.11,
+      "Günlük Değişim (%)": -0.89
     },
     {
       "Hisse Kodu": "KONKA",
       "Hisse Adı": "KONYA KAĞIT SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 6.33,
-      "Günlük Değişim (%)": 2.26
+      "Hisse Fiyatı": 6.27,
+      "Günlük Değişim (%)": 1.29
     },
     {
       "Hisse Kodu": "SOKE",
       "Hisse Adı": "SÖKE DEĞİRMENCİLİK SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 6.02,
-      "Günlük Değişim (%)": -2.43
+      "Hisse Fiyatı": 6.04,
+      "Günlük Değişim (%)": -2.11
     },
     {
       "Hisse Kodu": "SURGY",
       "Hisse Adı": "Sur Tatil Evleri Gayrimenkul Yatirim Ortakligi A.S.",
-      "Hisse Fiyatı": 13.94,
-      "Günlük Değişim (%)": -1.97
+      "Hisse Fiyatı": 13.95,
+      "Günlük Değişim (%)": -1.9
     },
     {
       "Hisse Kodu": "KIMMR",
@@ -6883,38 +6883,38 @@
     {
       "Hisse Kodu": "ALCTL",
       "Hisse Adı": "ALCATEL LUCENT TELETAŞ TELEKOMÜNİKASYON A.Ş.",
-      "Hisse Fiyatı": 58.2,
-      "Günlük Değişim (%)": -3.64
+      "Hisse Fiyatı": 58.25,
+      "Günlük Değişim (%)": -3.56
     },
     {
       "Hisse Kodu": "MACKO",
       "Hisse Adı": "MACKOLİK İNTERNET HİZMETLERİ TİCARET A.Ş.",
-      "Hisse Fiyatı": 22.12,
-      "Günlük Değişim (%)": -5.06
+      "Hisse Fiyatı": 22,
+      "Günlük Değişim (%)": -5.58
     },
     {
       "Hisse Kodu": "ONCSM",
       "Hisse Adı": "ONCOSEM ONKOLOJİK SİSTEMLER SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 7.46,
-      "Günlük Değişim (%)": 0.81
+      "Hisse Fiyatı": 7.29,
+      "Günlük Değişim (%)": -1.49
     },
     {
       "Hisse Kodu": "SMRVA",
       "Hisse Adı": "Sumer Varlik Yonetim A.S.",
-      "Hisse Fiyatı": 3.69,
-      "Günlük Değişim (%)": -2.64
+      "Hisse Fiyatı": 3.67,
+      "Günlük Değişim (%)": -3.17
     },
     {
       "Hisse Kodu": "EKSUN",
       "Hisse Adı": "EKSUN GIDA TARIM SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 3.75,
-      "Günlük Değişim (%)": -0.79
+      "Hisse Fiyatı": 3.74,
+      "Günlük Değişim (%)": -1.06
     },
     {
       "Hisse Kodu": "UCAYM",
       "Hisse Adı": "Ucay Muhendislik Enerji ve Iklimlendirme Teknolojileri",
-      "Hisse Fiyatı": 10.12,
-      "Günlük Değişim (%)": 1.1
+      "Hisse Fiyatı": 10.16,
+      "Günlük Değişim (%)": 1.5
     },
     {
       "Hisse Kodu": "ADESE",
@@ -6925,14 +6925,14 @@
     {
       "Hisse Kodu": "MNDRS",
       "Hisse Adı": "MENDERES TEKSTİL SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 7.78,
-      "Günlük Değişim (%)": -2.38
+      "Hisse Fiyatı": 7.81,
+      "Günlük Değişim (%)": -2.01
     },
     {
       "Hisse Kodu": "ARFYE",
       "Hisse Adı": "ARF Bio Yenilenebilir Enerji Uretim AS",
-      "Hisse Fiyatı": 12.03,
-      "Günlük Değişim (%)": -0.41
+      "Hisse Fiyatı": 12.02,
+      "Günlük Değişim (%)": -0.5
     },
     {
       "Hisse Kodu": "KONTR",
@@ -6943,14 +6943,14 @@
     {
       "Hisse Kodu": "DYOBY",
       "Hisse Adı": "DYO BOYA FABRİKALARI SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 7.98,
-      "Günlük Değişim (%)": 9.92
+      "Hisse Fiyatı": 7.8,
+      "Günlük Değişim (%)": 7.44
     },
     {
       "Hisse Kodu": "TKNSA",
       "Hisse Adı": "TEKNOSA İÇ VE DIŞ TİCARET A.Ş.",
-      "Hisse Fiyatı": 11.16,
-      "Günlük Değişim (%)": 4.1
+      "Hisse Fiyatı": 11.01,
+      "Günlük Değişim (%)": 2.71
     },
     {
       "Hisse Kodu": "NATEN",
@@ -6961,32 +6961,32 @@
     {
       "Hisse Kodu": "AZTEK",
       "Hisse Adı": "AZTEK TEKNOLOJİ ÜRÜNLERİ TİCARET A.Ş.",
-      "Hisse Fiyatı": 2.05,
-      "Günlük Değişim (%)": -2.84
+      "Hisse Fiyatı": 2.06,
+      "Günlük Değişim (%)": -2.37
     },
     {
       "Hisse Kodu": "ESCOM",
       "Hisse Adı": "ESCORT TEKNOLOJİ YATIRIM A.Ş.",
-      "Hisse Fiyatı": 2.93,
-      "Günlük Değişim (%)": -1.68
+      "Hisse Fiyatı": 2.94,
+      "Günlük Değişim (%)": -1.34
     },
     {
       "Hisse Kodu": "IHLAS",
       "Hisse Adı": "İHLAS HOLDİNG A.Ş.",
-      "Hisse Fiyatı": 0.72,
-      "Günlük Değişim (%)": 2.86
+      "Hisse Fiyatı": 0.71,
+      "Günlük Değişim (%)": 1.43
     },
     {
       "Hisse Kodu": "PNLSN",
       "Hisse Adı": "PANELSAN ÇATI CEPHE SİSTEMLERİ SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 27.5,
-      "Günlük Değişim (%)": -1.65
+      "Hisse Fiyatı": 27.52,
+      "Günlük Değişim (%)": -1.57
     },
     {
       "Hisse Kodu": "ELITE",
       "Hisse Adı": "ELİTE NATUREL ORGANİK GIDA SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 16.04,
-      "Günlük Değişim (%)": 0.19
+      "Hisse Fiyatı": 16.09,
+      "Günlük Değişim (%)": 0.5
     },
     {
       "Hisse Kodu": "LINK",
@@ -6997,8 +6997,8 @@
     {
       "Hisse Kodu": "KUTPO",
       "Hisse Adı": "KÜTAHYA PORSELEN SANAYİ A.Ş.",
-      "Hisse Fiyatı": 51.35,
-      "Günlük Değişim (%)": -0.68
+      "Hisse Fiyatı": 51.45,
+      "Günlük Değişim (%)": -0.48
     },
     {
       "Hisse Kodu": "MRGYO",
@@ -7009,26 +7009,26 @@
     {
       "Hisse Kodu": "SERNT",
       "Hisse Adı": "Seranit Granit Seramik Sanayi ve Ticaret A.S.",
-      "Hisse Fiyatı": 4.84,
-      "Günlük Değişim (%)": -1.22
+      "Hisse Fiyatı": 4.85,
+      "Günlük Değişim (%)": -1.02
     },
     {
       "Hisse Kodu": "ERCB",
       "Hisse Adı": "ERCİYAS ÇELİK BORU SANAYİ A.Ş.",
-      "Hisse Fiyatı": 25.1,
-      "Günlük Değişim (%)": -3.09
+      "Hisse Fiyatı": 25.14,
+      "Günlük Değişim (%)": -2.93
     },
     {
       "Hisse Kodu": "MEDTR",
       "Hisse Adı": "MEDİTERA TIBBİ MALZEME SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 16.79,
-      "Günlük Değişim (%)": -0.42
+      "Hisse Fiyatı": 16.75,
+      "Günlük Değişim (%)": -0.65
     },
     {
       "Hisse Kodu": "KTSKR",
       "Hisse Adı": "KÜTAHYA ŞEKER FABRİKASI A.Ş.",
-      "Hisse Fiyatı": 42.42,
-      "Günlük Değişim (%)": -1.99
+      "Hisse Fiyatı": 42.08,
+      "Günlük Değişim (%)": -2.77
     },
     {
       "Hisse Kodu": "MSGYO",
@@ -7039,8 +7039,8 @@
     {
       "Hisse Kodu": "REEDR",
       "Hisse Adı": "Reeder Teknoloji Sanayi ve Ticaret A.S.",
-      "Hisse Fiyatı": 2.1,
-      "Günlük Değişim (%)": 0.96
+      "Hisse Fiyatı": 2.06,
+      "Günlük Değişim (%)": -0.96
     },
     {
       "Hisse Kodu": "BEGYO",
@@ -7063,14 +7063,14 @@
     {
       "Hisse Kodu": "BVSAN",
       "Hisse Adı": "BÜLBÜLOĞLU VİNÇ SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 52.7,
-      "Günlük Değişim (%)": 0.67
+      "Hisse Fiyatı": 52.9,
+      "Günlük Değişim (%)": 1.05
     },
     {
       "Hisse Kodu": "KAPLM",
       "Hisse Adı": "KAPLAMİN AMBALAJ SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 95.25,
-      "Günlük Değişim (%)": -2.81
+      "Hisse Fiyatı": 95.3,
+      "Günlük Değişim (%)": -2.76
     },
     {
       "Hisse Kodu": "VBTYZ",
@@ -7087,14 +7087,14 @@
     {
       "Hisse Kodu": "ZERGY",
       "Hisse Adı": "Zeray Gayrimenkul Yatirim Ortakligi AS",
-      "Hisse Fiyatı": 2.99,
-      "Günlük Değişim (%)": -1.97
+      "Hisse Fiyatı": 3,
+      "Günlük Değişim (%)": -1.64
     },
     {
       "Hisse Kodu": "KRPLS",
       "Hisse Adı": "KOROPLAST TEMİZLİK AMBALAJ ÜRÜNLERİ SANAYİ VE DIŞ TİCARET A.Ş.",
-      "Hisse Fiyatı": 10.75,
-      "Günlük Değişim (%)": -1.38
+      "Hisse Fiyatı": 10.79,
+      "Günlük Değişim (%)": -1.01
     },
     {
       "Hisse Kodu": "SEGYO",
@@ -7105,14 +7105,14 @@
     {
       "Hisse Kodu": "DARDL",
       "Hisse Adı": "DARDANEL ÖNENTAŞ GIDA SANAYİ A.Ş.",
-      "Hisse Fiyatı": 0.79,
-      "Günlük Değişim (%)": -1.25
+      "Hisse Fiyatı": 0.8,
+      "Günlük Değişim (%)": 0.0
     },
     {
       "Hisse Kodu": "YAPRK",
       "Hisse Adı": "YAPRAK SÜT VE BESİ ÇİFTLİKLERİ SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 6.14,
-      "Günlük Değişim (%)": -1.29
+      "Hisse Fiyatı": 6.08,
+      "Günlük Değişim (%)": -2.25
     },
     {
       "Hisse Kodu": "NUGYO",
@@ -7123,56 +7123,56 @@
     {
       "Hisse Kodu": "DAGI",
       "Hisse Adı": "DAGİ GİYİM SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 4.55,
-      "Günlük Değişim (%)": -0.66
+      "Hisse Fiyatı": 4.57,
+      "Günlük Değişim (%)": -0.22
     },
     {
       "Hisse Kodu": "HURGZ",
       "Hisse Adı": "HÜRRİYET GAZETECİLİK VE MATBAACILIK A.Ş.",
-      "Hisse Fiyatı": 3.08,
-      "Günlük Değişim (%)": -0.32
+      "Hisse Fiyatı": 3.1,
+      "Günlük Değişim (%)": 0.32
     },
     {
       "Hisse Kodu": "BAGFS",
       "Hisse Adı": "BAGFAŞ BANDIRMA GÜBRE FABRİKALARI A.Ş.",
-      "Hisse Fiyatı": 13.29,
-      "Günlük Değişim (%)": -1.92
+      "Hisse Fiyatı": 13.31,
+      "Günlük Değişim (%)": -1.77
     },
     {
       "Hisse Kodu": "ARTMS",
       "Hisse Adı": "Artemis Hali A. S.",
-      "Hisse Fiyatı": 25.8,
-      "Günlük Değişim (%)": 1.18
+      "Hisse Fiyatı": 25.68,
+      "Günlük Değişim (%)": 0.71
     },
     {
       "Hisse Kodu": "ONRYT",
       "Hisse Adı": "Onur Yuksek Teknoloji AS",
-      "Hisse Fiyatı": 7.01,
-      "Günlük Değişim (%)": -1.27
+      "Hisse Fiyatı": 7.06,
+      "Günlük Değişim (%)": -0.56
     },
     {
       "Hisse Kodu": "CRDFA",
       "Hisse Adı": "CREDITWEST FAKTORİNG A.Ş.",
-      "Hisse Fiyatı": 5.45,
-      "Günlük Değişim (%)": -8.25
+      "Hisse Fiyatı": 5.36,
+      "Günlük Değişim (%)": -9.76
     },
     {
       "Hisse Kodu": "FRIGO",
       "Hisse Adı": "FRİGO-PAK GIDA MADDELERİ SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 2.14,
-      "Günlük Değişim (%)": 2.39
+      "Hisse Fiyatı": 2.13,
+      "Günlük Değişim (%)": 1.91
     },
     {
       "Hisse Kodu": "LKMNH",
       "Hisse Adı": "LOKMAN HEKİM ENGÜRÜSAĞ SAĞLIK TURİZM EĞİTİM HİZMETLERİ VE İNŞAAT TAAHHÜT A.Ş.",
-      "Hisse Fiyatı": 8.2,
-      "Günlük Değişim (%)": 0.24
+      "Hisse Fiyatı": 8.18,
+      "Günlük Değişim (%)": 0.0
     },
     {
       "Hisse Kodu": "KUVVA",
       "Hisse Adı": "KUVVA GIDA TİCARET VE SANAYİ YATIRIMLARI A.Ş.",
-      "Hisse Fiyatı": 55.2,
-      "Günlük Değişim (%)": -1.52
+      "Hisse Fiyatı": 54.9,
+      "Günlük Değişim (%)": -2.05
     },
     {
       "Hisse Kodu": "BRLSM",
@@ -7183,26 +7183,26 @@
     {
       "Hisse Kodu": "EGEPO",
       "Hisse Adı": "NASMED ÖZEL SAĞLIK HİZMETLERİ TİCARET A.Ş.",
-      "Hisse Fiyatı": 3.32,
-      "Günlük Değişim (%)": -2.92
+      "Hisse Fiyatı": 3.31,
+      "Günlük Değişim (%)": -3.22
     },
     {
       "Hisse Kodu": "MARBL",
       "Hisse Adı": "Tureks Turunc Madencilik Ic ve Dis Ticaret A.S.",
-      "Hisse Fiyatı": 7.35,
-      "Günlük Değişim (%)": -1.74
+      "Hisse Fiyatı": 7.33,
+      "Günlük Değişim (%)": -2.01
     },
     {
       "Hisse Kodu": "INFO",
       "Hisse Adı": "İNFO YATIRIM MENKUL DEĞERLER A.Ş.",
-      "Hisse Fiyatı": 0.88,
-      "Günlük Değişim (%)": -1.12
+      "Hisse Fiyatı": 0.9,
+      "Günlük Değişim (%)": 1.12
     },
     {
       "Hisse Kodu": "BAKAB",
       "Hisse Adı": "BAK AMBALAJ SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 23.56,
-      "Günlük Değişim (%)": -1.01
+      "Hisse Fiyatı": 23.52,
+      "Günlük Değişim (%)": -1.18
     },
     {
       "Hisse Kodu": "PINSU",
@@ -7213,86 +7213,86 @@
     {
       "Hisse Kodu": "ISSEN",
       "Hisse Adı": "İŞBİR SENTETİK DOKUMA SANAYİ A.Ş.",
-      "Hisse Fiyatı": 3.89,
-      "Günlük Değişim (%)": -2.26
+      "Hisse Fiyatı": 3.91,
+      "Günlük Değişim (%)": -1.76
     },
     {
       "Hisse Kodu": "DGNMO",
       "Hisse Adı": "DOĞANLAR MOBİLYA GRUBU İMALAT SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 4.76,
-      "Günlük Değişim (%)": -1.24
+      "Hisse Fiyatı": 4.73,
+      "Günlük Değişim (%)": -1.87
     },
     {
       "Hisse Kodu": "DNISI",
       "Hisse Adı": "DİNAMİK ISI MAKİNA YALITIM MALZEMELERİ SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 3.19,
-      "Günlük Değişim (%)": -0.93
+      "Hisse Fiyatı": 3.16,
+      "Günlük Değişim (%)": -1.86
     },
     {
       "Hisse Kodu": "MERCN",
       "Hisse Adı": "MERCAN KİMYA SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 2.82,
-      "Günlük Değişim (%)": -2.42
+      "Hisse Fiyatı": 2.84,
+      "Günlük Değişim (%)": -1.73
     },
     {
       "Hisse Kodu": "OSMEN",
       "Hisse Adı": "OSMANLI YATIRIM MENKUL DEĞERLER A.Ş.",
-      "Hisse Fiyatı": 4.12,
-      "Günlük Değişim (%)": 0.24
+      "Hisse Fiyatı": 4.14,
+      "Günlük Değişim (%)": 0.73
     },
     {
       "Hisse Kodu": "ETILR",
       "Hisse Adı": "ETİLER GIDA VE TİCARİ YATIRIMLAR SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 6.7,
-      "Günlük Değişim (%)": 2.45
+      "Hisse Fiyatı": 6.58,
+      "Günlük Değişim (%)": 0.61
     },
     {
       "Hisse Kodu": "ERBOS",
       "Hisse Adı": "ERBOSAN ERCİYAS BORU SANAYİİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 78.4,
-      "Günlük Değişim (%)": -2.49
+      "Hisse Fiyatı": 78.5,
+      "Günlük Değişim (%)": -2.36
     },
     {
       "Hisse Kodu": "A1CAP",
       "Hisse Adı": "A1 Capital Yatitim Menkul Degerler A.S.",
-      "Hisse Fiyatı": 2.29,
-      "Günlük Değişim (%)": -2.97
+      "Hisse Fiyatı": 2.3,
+      "Günlük Değişim (%)": -2.54
     },
     {
       "Hisse Kodu": "PKART",
       "Hisse Adı": "PLASTİKKART AKILLI KART İLETİŞİM SİSTEMLERİ SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 5.18,
-      "Günlük Değişim (%)": -2.26
+      "Hisse Fiyatı": 5.17,
+      "Günlük Değişim (%)": -2.45
     },
     {
       "Hisse Kodu": "LXGYO",
       "Hisse Adı": "Luxera Gayrimenkul Yatirim Ortakligi A.S.",
-      "Hisse Fiyatı": 4.74,
-      "Günlük Değişim (%)": -1.46
+      "Hisse Fiyatı": 4.82,
+      "Günlük Değişim (%)": 0.21
     },
     {
       "Hisse Kodu": "CMBTN",
       "Hisse Adı": "ÇİMBETON HAZIRBETON VE PREFABRİK YAPI ELEMANLARI SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 866,
-      "Günlük Değişim (%)": -0.4
+      "Hisse Fiyatı": 865,
+      "Günlük Değişim (%)": -0.52
     },
     {
       "Hisse Kodu": "IHAAS",
       "Hisse Adı": "İHLAS HABER AJANSI A.Ş.",
-      "Hisse Fiyatı": 9.51,
-      "Günlük Değişim (%)": 1.28
+      "Hisse Fiyatı": 9.45,
+      "Günlük Değişim (%)": 0.64
     },
     {
       "Hisse Kodu": "IZFAS",
       "Hisse Adı": "İZMİR FIRÇA SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 8.2,
-      "Günlük Değişim (%)": -4.21
+      "Hisse Fiyatı": 8.19,
+      "Günlük Değişim (%)": -4.32
     },
     {
       "Hisse Kodu": "BRKVY",
       "Hisse Adı": "BİRİKİM VARLIK YÖNETİM A.Ş.",
-      "Hisse Fiyatı": 27.54,
-      "Günlük Değişim (%)": 1.7
+      "Hisse Fiyatı": 27.5,
+      "Günlük Değişim (%)": 1.55
     },
     {
       "Hisse Kodu": "VERTU",
@@ -7309,8 +7309,8 @@
     {
       "Hisse Kodu": "HDFGS",
       "Hisse Adı": "HEDEF GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 1.27,
-      "Günlük Değişim (%)": -3.79
+      "Hisse Fiyatı": 1.32,
+      "Günlük Değişim (%)": 0.0
     },
     {
       "Hisse Kodu": "PRKME",
@@ -7321,38 +7321,38 @@
     {
       "Hisse Kodu": "AGYO",
       "Hisse Adı": "ATAKULE GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 5.59,
-      "Günlük Değişim (%)": 1.27
+      "Hisse Fiyatı": 5.57,
+      "Günlük Değişim (%)": 0.91
     },
     {
       "Hisse Kodu": "TGSAS",
       "Hisse Adı": "TGS DIŞ TİCARET A.Ş.",
-      "Hisse Fiyatı": 97.8,
-      "Günlük Değişim (%)": -1.61
+      "Hisse Fiyatı": 98.6,
+      "Günlük Değişim (%)": -0.8
     },
     {
       "Hisse Kodu": "AVGYO",
       "Hisse Adı": "AVRASYA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 13.32,
-      "Günlük Değişim (%)": 2.46
+      "Hisse Fiyatı": 13.13,
+      "Günlük Değişim (%)": 1.0
     },
     {
       "Hisse Kodu": "MANAS",
       "Hisse Adı": "MANAS ENERJİ YÖNETİMİ SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 4.73,
-      "Günlük Değişim (%)": 10.0
+      "Hisse Fiyatı": 4.71,
+      "Günlük Değişim (%)": 9.53
     },
     {
       "Hisse Kodu": "RNPOL",
       "Hisse Adı": "RAİNBOW POLİKARBONAT SANAYİ TİCARET A.Ş.",
-      "Hisse Fiyatı": 2.31,
-      "Günlük Değişim (%)": -2.53
+      "Hisse Fiyatı": 2.32,
+      "Günlük Değişim (%)": -2.11
     },
     {
       "Hisse Kodu": "CEMAS",
       "Hisse Adı": "ÇEMAŞ DÖKÜM SANAYİ A.Ş.",
-      "Hisse Fiyatı": 1.74,
-      "Günlük Değişim (%)": -1.69
+      "Hisse Fiyatı": 1.75,
+      "Günlük Değişim (%)": -1.13
     },
     {
       "Hisse Kodu": "RALYH",
@@ -7369,8 +7369,8 @@
     {
       "Hisse Kodu": "BURVA",
       "Hisse Adı": "BURÇELİK VANA SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 189.8,
-      "Günlük Değişim (%)": 1.77
+      "Hisse Fiyatı": 186.6,
+      "Günlük Değişim (%)": 0.05
     },
     {
       "Hisse Kodu": "MARTI",
@@ -7393,14 +7393,14 @@
     {
       "Hisse Kodu": "HKTM",
       "Hisse Adı": "HİDROPAR HAREKET KONTROL TEKNOLOJİLERİ MERKEZİ SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 12.69,
-      "Günlük Değişim (%)": -1.63
+      "Hisse Fiyatı": 12.65,
+      "Günlük Değişim (%)": -1.94
     },
     {
       "Hisse Kodu": "EDATA",
       "Hisse Adı": "E-DATA TEKNOLOJİ PAZARLAMA A.Ş.",
-      "Hisse Fiyatı": 3.25,
-      "Günlük Değişim (%)": -3.56
+      "Hisse Fiyatı": 3.27,
+      "Günlük Değişim (%)": -2.97
     },
     {
       "Hisse Kodu": "BLCYT",
@@ -7411,14 +7411,14 @@
     {
       "Hisse Kodu": "UNLU",
       "Hisse Adı": "ÜNLÜ YATIRIM HOLDİNG A.Ş.",
-      "Hisse Fiyatı": 7.47,
-      "Günlük Değişim (%)": -2.61
+      "Hisse Fiyatı": 7.46,
+      "Günlük Değişim (%)": -2.74
     },
     {
       "Hisse Kodu": "GSDDE",
       "Hisse Adı": "GSD DENİZCİLİK GAYRİMENKUL İNŞAAT SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 8.84,
-      "Günlük Değişim (%)": -1.12
+      "Hisse Fiyatı": 8.85,
+      "Günlük Değişim (%)": -1.01
     },
     {
       "Hisse Kodu": "EDIP",
@@ -7429,8 +7429,8 @@
     {
       "Hisse Kodu": "GOLDA",
       "Hisse Adı": "Golda Gida Sanayi ve Ticaret A.S.",
-      "Hisse Fiyatı": 5.33,
-      "Günlük Değişim (%)": 0.57
+      "Hisse Fiyatı": 5.34,
+      "Günlük Değişim (%)": 0.75
     },
     {
       "Hisse Kodu": "OZGYO",
@@ -7447,26 +7447,26 @@
     {
       "Hisse Kodu": "GZNMI",
       "Hisse Adı": "GEZİNOMİ SEYAHAT TURİZM TİCARET A.Ş.",
-      "Hisse Fiyatı": 19.09,
-      "Günlük Değişim (%)": -3.88
+      "Hisse Fiyatı": 19.17,
+      "Günlük Değişim (%)": -3.47
     },
     {
       "Hisse Kodu": "ANGEN",
       "Hisse Adı": "ANATOLİA TANI VE BİYOTEKNOLOJİ ÜRÜNLERİ ARAŞTIRMA GELİŞTİRME SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 5.89,
-      "Günlük Değişim (%)": 0.51
+      "Hisse Fiyatı": 5.9,
+      "Günlük Değişim (%)": 0.68
     },
     {
       "Hisse Kodu": "BURCE",
       "Hisse Adı": "BURÇELİK BURSA ÇELİK DÖKÜM SANAYİİ A.Ş.",
-      "Hisse Fiyatı": 15.34,
-      "Günlük Değişim (%)": 0.33
+      "Hisse Fiyatı": 15.35,
+      "Günlük Değişim (%)": 0.39
     },
     {
       "Hisse Kodu": "IMASM",
       "Hisse Adı": "İMAŞ MAKİNA SANAYİ A.Ş.",
-      "Hisse Fiyatı": 1.39,
-      "Günlük Değişim (%)": 3.73
+      "Hisse Fiyatı": 1.37,
+      "Günlük Değişim (%)": 2.24
     },
     {
       "Hisse Kodu": "INTEK",
@@ -7477,8 +7477,8 @@
     {
       "Hisse Kodu": "LUKSK",
       "Hisse Adı": "LÜKS KADİFE TİCARET VE SANAYİİ A.Ş.",
-      "Hisse Fiyatı": 42.94,
-      "Günlük Değişim (%)": -2.41
+      "Hisse Fiyatı": 43.08,
+      "Günlük Değişim (%)": -2.09
     },
     {
       "Hisse Kodu": "EYGYO",
@@ -7489,44 +7489,44 @@
     {
       "Hisse Kodu": "MAKIM",
       "Hisse Adı": "MAKİM MAKİNA TEKNOLOJİLERİ SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 10.63,
-      "Günlük Değişim (%)": -1.76
+      "Hisse Fiyatı": 10.66,
+      "Günlük Değişim (%)": -1.48
     },
     {
       "Hisse Kodu": "BEYAZ",
       "Hisse Adı": "BEYAZ FİLO OTO KİRALAMA A.Ş.",
-      "Hisse Fiyatı": 11.92,
-      "Günlük Değişim (%)": -1.32
+      "Hisse Fiyatı": 11.91,
+      "Günlük Değişim (%)": -1.41
     },
     {
       "Hisse Kodu": "EGSER",
       "Hisse Adı": "EGE SERAMİK SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 1.71,
-      "Günlük Değişim (%)": 2.4
+      "Hisse Fiyatı": 1.72,
+      "Günlük Değişim (%)": 2.99
     },
     {
       "Hisse Kodu": "DCTTR",
       "Hisse Adı": "DCT Trading Dis Ticaret Anonim Sirketi",
-      "Hisse Fiyatı": 3.05,
-      "Günlük Değişim (%)": -0.33
+      "Hisse Fiyatı": 3.15,
+      "Günlük Değişim (%)": 2.94
     },
     {
       "Hisse Kodu": "DOGUB",
       "Hisse Adı": "DOĞUSAN BORU SANAYİİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 29.32,
-      "Günlük Değişim (%)": -3.68
+      "Hisse Fiyatı": 29.4,
+      "Günlük Değişim (%)": -3.42
     },
     {
       "Hisse Kodu": "KLMSN",
       "Hisse Adı": "KLİMASAN KLİMA SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 14.53,
-      "Günlük Değişim (%)": -2.48
+      "Hisse Fiyatı": 14.55,
+      "Günlük Değişim (%)": -2.35
     },
     {
       "Hisse Kodu": "BNTAS",
       "Hisse Adı": "BANTAŞ BANDIRMA AMBALAJ SANAYİ TİCARET A.Ş.",
-      "Hisse Fiyatı": 4.84,
-      "Günlük Değişim (%)": -0.41
+      "Hisse Fiyatı": 4.82,
+      "Günlük Değişim (%)": -0.82
     },
     {
       "Hisse Kodu": "RUZYE",
@@ -7537,8 +7537,8 @@
     {
       "Hisse Kodu": "SNICA",
       "Hisse Adı": "SANİCA ISI SANAYİ A.Ş.",
-      "Hisse Fiyatı": 1.88,
-      "Günlük Değişim (%)": -3.09
+      "Hisse Fiyatı": 1.89,
+      "Günlük Değişim (%)": -2.58
     },
     {
       "Hisse Kodu": "PAMEL",
@@ -7549,14 +7549,14 @@
     {
       "Hisse Kodu": "MTRKS",
       "Hisse Adı": "MATRİKS FİNANSAL TEKNOLOJİLER A.Ş.",
-      "Hisse Fiyatı": 11.26,
-      "Günlük Değişim (%)": -1.83
+      "Hisse Fiyatı": 11.34,
+      "Günlük Değişim (%)": -1.13
     },
     {
       "Hisse Kodu": "BYDNR",
       "Hisse Adı": "Baydoner Restoranlari A.S.",
-      "Hisse Fiyatı": 13.68,
-      "Günlük Değişim (%)": 0.66
+      "Hisse Fiyatı": 13.58,
+      "Günlük Değişim (%)": -0.07
     },
     {
       "Hisse Kodu": "IHLGM",
@@ -7567,8 +7567,8 @@
     {
       "Hisse Kodu": "SOHOE",
       "Hisse Adı": "Soho Giyim ve Enerji A.S.",
-      "Hisse Fiyatı": 3.62,
-      "Günlük Değişim (%)": -1.63
+      "Hisse Fiyatı": 3.65,
+      "Günlük Değişim (%)": -0.82
     },
     {
       "Hisse Kodu": "SKYMD",
@@ -7579,8 +7579,8 @@
     {
       "Hisse Kodu": "ENSRI",
       "Hisse Adı": "ENSARİ DERİ GIDA SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 2.04,
-      "Günlük Değişim (%)": 0.0
+      "Hisse Fiyatı": 2.05,
+      "Günlük Değişim (%)": 0.49
     },
     {
       "Hisse Kodu": "BARMA",
@@ -7591,20 +7591,20 @@
     {
       "Hisse Kodu": "PAPIL",
       "Hisse Adı": "PAPİLON SAVUNMA TEKNOLOJİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 5.06,
-      "Günlük Değişim (%)": -2.5
+      "Hisse Fiyatı": 5.07,
+      "Günlük Değişim (%)": -2.31
     },
     {
       "Hisse Kodu": "MAKTK",
       "Hisse Adı": "MAKİNA TAKIM ENDÜSTRİSİ A.Ş.",
-      "Hisse Fiyatı": 5.24,
-      "Günlük Değişim (%)": -0.95
+      "Hisse Fiyatı": 5.23,
+      "Günlük Değişim (%)": -1.13
     },
     {
       "Hisse Kodu": "VANGD",
       "Hisse Adı": "VANET GIDA SANAYİ İÇ VE DIŞ TİCARET A.Ş.",
-      "Hisse Fiyatı": 41.04,
-      "Günlük Değişim (%)": -2.38
+      "Hisse Fiyatı": 41.36,
+      "Günlük Değişim (%)": -1.62
     },
     {
       "Hisse Kodu": "ISBIR",
@@ -7627,32 +7627,32 @@
     {
       "Hisse Kodu": "BIZIM",
       "Hisse Adı": "BİZİM TOPTAN SATIŞ MAĞAZALARI A.Ş.",
-      "Hisse Fiyatı": 12.78,
-      "Günlük Değişim (%)": -0.62
+      "Hisse Fiyatı": 12.74,
+      "Günlük Değişim (%)": -0.93
     },
     {
       "Hisse Kodu": "KRSTL",
       "Hisse Adı": "KRİSTAL KOLA VE MEŞRUBAT SANAYİ TİCARET A.Ş.",
-      "Hisse Fiyatı": 5.26,
-      "Günlük Değişim (%)": -1.5
+      "Hisse Fiyatı": 5.28,
+      "Günlük Değişim (%)": -1.12
     },
     {
       "Hisse Kodu": "DITAS",
       "Hisse Adı": "DİTAŞ DOĞAN YEDEK PARÇA İMALAT VE TEKNİK A.Ş.",
-      "Hisse Fiyatı": 5.88,
-      "Günlük Değişim (%)": -1.18
+      "Hisse Fiyatı": 5.8,
+      "Günlük Değişim (%)": -2.52
     },
     {
       "Hisse Kodu": "TMPOL",
       "Hisse Adı": "TEMAPOL POLİMER PLASTİK VE İNŞAAT SANAYİ TİCARET A.Ş.",
-      "Hisse Fiyatı": 67.25,
-      "Günlük Değişim (%)": -5.28
+      "Hisse Fiyatı": 67.1,
+      "Günlük Değişim (%)": -5.49
     },
     {
       "Hisse Kodu": "MEKAG",
       "Hisse Adı": "Meka Global Makine Imalat Sanayi Ve Ticaret A.S.",
-      "Hisse Fiyatı": 1.23,
-      "Günlük Değişim (%)": -1.6
+      "Hisse Fiyatı": 1.24,
+      "Günlük Değişim (%)": -0.8
     },
     {
       "Hisse Kodu": "ARENA",
@@ -7669,14 +7669,14 @@
     {
       "Hisse Kodu": "LRSHO",
       "Hisse Adı": "Loras Holding Anonim Sirketi",
-      "Hisse Fiyatı": 1.3,
-      "Günlük Değişim (%)": 0.0
+      "Hisse Fiyatı": 1.31,
+      "Günlük Değişim (%)": 0.77
     },
     {
       "Hisse Kodu": "DERIM",
       "Hisse Adı": "DERİMOD KONFEKSİYON AYAKKABI DERİ SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 17.86,
-      "Günlük Değişim (%)": -1.05
+      "Hisse Fiyatı": 17.8,
+      "Günlük Değişim (%)": -1.39
     },
     {
       "Hisse Kodu": "FLAP",
@@ -7687,8 +7687,8 @@
     {
       "Hisse Kodu": "TEKTU",
       "Hisse Adı": "TEK-ART İNŞAAT TİCARET TURİZM SANAYİ VE YATIRIMLAR A.Ş.",
-      "Hisse Fiyatı": 3.09,
-      "Günlük Değişim (%)": -3.74
+      "Hisse Fiyatı": 3.08,
+      "Günlük Değişim (%)": -4.05
     },
     {
       "Hisse Kodu": "DGATE",
@@ -7711,38 +7711,38 @@
     {
       "Hisse Kodu": "DOFER",
       "Hisse Adı": "Dofer Yapi Maizemeleri Sanayi ve Ticaret A.S.",
-      "Hisse Fiyatı": 17.05,
-      "Günlük Değişim (%)": 0.29
+      "Hisse Fiyatı": 17.01,
+      "Günlük Değişim (%)": 0.06
     },
     {
       "Hisse Kodu": "USHOL",
       "Hisse Adı": "US Yatirim Holding A.S.",
-      "Hisse Fiyatı": 46.22,
-      "Günlük Değişim (%)": 2.71
+      "Hisse Fiyatı": 46.14,
+      "Günlük Değişim (%)": 2.53
     },
     {
       "Hisse Kodu": "CUSAN",
       "Hisse Adı": "ÇUHADAROĞLU METAL SANAYİ VE PAZARLAMA A.Ş.",
-      "Hisse Fiyatı": 12.81,
-      "Günlük Değişim (%)": -2.21
+      "Hisse Fiyatı": 12.86,
+      "Günlük Değişim (%)": -1.83
     },
     {
       "Hisse Kodu": "CONSE",
       "Hisse Adı": "CONSUS ENERJİ İŞLETMECİLİĞİ VE HİZMETLERİ A.Ş.",
-      "Hisse Fiyatı": 1.26,
-      "Günlük Değişim (%)": 4.13
+      "Hisse Fiyatı": 1.24,
+      "Günlük Değişim (%)": 2.48
     },
     {
       "Hisse Kodu": "KFEIN",
       "Hisse Adı": "KAFEİN YAZILIM HİZMETLERİ TİCARET A.Ş.",
-      "Hisse Fiyatı": 4.53,
-      "Günlük Değişim (%)": -3.0
+      "Hisse Fiyatı": 4.5,
+      "Günlük Değişim (%)": -3.64
     },
     {
       "Hisse Kodu": "PENGD",
       "Hisse Adı": "PENGUEN GIDA SANAYİ A.Ş.",
-      "Hisse Fiyatı": 5.22,
-      "Günlük Değişim (%)": 0.58
+      "Hisse Fiyatı": 5.28,
+      "Günlük Değişim (%)": 1.73
     },
     {
       "Hisse Kodu": "USAK",
@@ -7759,8 +7759,8 @@
     {
       "Hisse Kodu": "BORLS",
       "Hisse Adı": "Borlease Otomotiv AS",
-      "Hisse Fiyatı": 1.23,
-      "Günlük Değişim (%)": -3.91
+      "Hisse Fiyatı": 1.25,
+      "Günlük Değişim (%)": -2.34
     },
     {
       "Hisse Kodu": "DERHL",
@@ -7771,14 +7771,14 @@
     {
       "Hisse Kodu": "TLMAN",
       "Hisse Adı": "TRABZON LİMAN İŞLETMECİLİĞİ A.Ş.",
-      "Hisse Fiyatı": 41.68,
-      "Günlük Değişim (%)": -0.86
+      "Hisse Fiyatı": 41.88,
+      "Günlük Değişim (%)": -0.38
     },
     {
       "Hisse Kodu": "RUBNS",
       "Hisse Adı": "RUBENİS TEKSTİL SANAYİ TİCARET A.Ş.",
-      "Hisse Fiyatı": 10.59,
-      "Günlük Değişim (%)": -1.49
+      "Hisse Fiyatı": 10.61,
+      "Günlük Değişim (%)": -1.3
     },
     {
       "Hisse Kodu": "SUMAS",
@@ -7789,8 +7789,8 @@
     {
       "Hisse Kodu": "SELVA",
       "Hisse Adı": "SELVA GIDA SANAYİ A.Ş.",
-      "Hisse Fiyatı": 0.81,
-      "Günlük Değişim (%)": 0.0
+      "Hisse Fiyatı": 0.8,
+      "Günlük Değişim (%)": -1.23
     },
     {
       "Hisse Kodu": "ISYAT",
@@ -7801,8 +7801,8 @@
     {
       "Hisse Kodu": "ACSEL",
       "Hisse Adı": "ACISELSAN ACIPAYAM SELÜLOZ SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 84.7,
-      "Günlük Değişim (%)": 6.94
+      "Hisse Fiyatı": 83.6,
+      "Günlük Değişim (%)": 5.56
     },
     {
       "Hisse Kodu": "BRKO",
@@ -7813,20 +7813,20 @@
     {
       "Hisse Kodu": "DURKN",
       "Hisse Adı": "Durukan Sekerleme Sanayi ve Ticaret AS",
-      "Hisse Fiyatı": 6.02,
-      "Günlük Değişim (%)": -1.79
+      "Hisse Fiyatı": 6,
+      "Günlük Değişim (%)": -2.12
     },
     {
       "Hisse Kodu": "GEDZA",
       "Hisse Adı": "GEDİZ AMBALAJ SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 16.58,
-      "Günlük Değişim (%)": -2.36
+      "Hisse Fiyatı": 16.55,
+      "Günlük Değişim (%)": -2.53
     },
     {
       "Hisse Kodu": "OZRDN",
       "Hisse Adı": "ÖZERDEN PLASTİK SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 10.35,
-      "Günlük Değişim (%)": -3.27
+      "Hisse Fiyatı": 10.25,
+      "Günlük Değişim (%)": -4.21
     },
     {
       "Hisse Kodu": "YKSLN",
@@ -7843,8 +7843,8 @@
     {
       "Hisse Kodu": "AKSUE",
       "Hisse Adı": "AKSU ENERJİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 11.39,
-      "Günlük Değişim (%)": -2.15
+      "Hisse Fiyatı": 11.41,
+      "Günlük Değişim (%)": -1.98
     },
     {
       "Hisse Kodu": "OSTIM",
@@ -7855,20 +7855,20 @@
     {
       "Hisse Kodu": "DENGE",
       "Hisse Adı": "DENGE YATIRIM HOLDİNG A.Ş.",
-      "Hisse Fiyatı": 1.28,
-      "Günlük Değişim (%)": 2.4
+      "Hisse Fiyatı": 1.3,
+      "Günlük Değişim (%)": 4.0
     },
     {
       "Hisse Kodu": "OBASE",
       "Hisse Adı": "OBASE BİLGİSAYAR VE DANIŞMANLIK HİZMETLERİ TİCARET A.Ş.",
-      "Hisse Fiyatı": 16.03,
-      "Günlük Değişim (%)": 0.06
+      "Hisse Fiyatı": 16,
+      "Günlük Değişim (%)": -0.12
     },
     {
       "Hisse Kodu": "EMKEL",
       "Hisse Adı": "EMEK ELEKTRİK ENDÜSTRİSİ A.Ş.",
-      "Hisse Fiyatı": 4.72,
-      "Günlük Değişim (%)": -2.07
+      "Hisse Fiyatı": 4.73,
+      "Günlük Değişim (%)": -1.87
     },
     {
       "Hisse Kodu": "EUHOL",
@@ -7897,32 +7897,32 @@
     {
       "Hisse Kodu": "AVHOL",
       "Hisse Adı": "AVRUPA YATIRIM HOLDİNG A.Ş.",
-      "Hisse Fiyatı": 18.71,
-      "Günlük Değişim (%)": -1.11
+      "Hisse Fiyatı": 18.78,
+      "Günlük Değişim (%)": -0.74
     },
     {
       "Hisse Kodu": "ZEDUR",
       "Hisse Adı": "ZEDUR ENERJİ ELEKTRİK ÜRETİM A.Ş.",
-      "Hisse Fiyatı": 3.86,
-      "Günlük Değişim (%)": -1.53
+      "Hisse Fiyatı": 3.87,
+      "Günlük Değişim (%)": -1.28
     },
     {
       "Hisse Kodu": "MERKO",
       "Hisse Adı": "MERKO GIDA SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 0.79,
-      "Günlük Değişim (%)": -1.25
+      "Hisse Fiyatı": 0.8,
+      "Günlük Değişim (%)": 0.0
     },
     {
       "Hisse Kodu": "NIBAS",
       "Hisse Adı": "NİĞBAŞ NİĞDE BETON SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 2.05,
-      "Günlük Değişim (%)": -1.44
+      "Hisse Fiyatı": 2.07,
+      "Günlük Değişim (%)": -0.48
     },
     {
       "Hisse Kodu": "SMART",
       "Hisse Adı": "SMARTİKS YAZILIM A.Ş.",
-      "Hisse Fiyatı": 21.72,
-      "Günlük Değişim (%)": 3.72
+      "Hisse Fiyatı": 20.02,
+      "Günlük Değişim (%)": -4.39
     },
     {
       "Hisse Kodu": "GLBMD",
@@ -7939,14 +7939,14 @@
     {
       "Hisse Kodu": "FADE",
       "Hisse Adı": "FADE GIDA YATIRIM SANAYİ TİCARET A.Ş.",
-      "Hisse Fiyatı": 7.67,
-      "Günlük Değişim (%)": -2.42
+      "Hisse Fiyatı": 7.7,
+      "Günlük Değişim (%)": -2.04
     },
     {
       "Hisse Kodu": "PRDGS",
       "Hisse Adı": "PARDUS GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 3.25,
-      "Günlük Değişim (%)": -3.27
+      "Hisse Fiyatı": 3.24,
+      "Günlük Değişim (%)": -3.57
     },
     {
       "Hisse Kodu": "CEOEM",
@@ -7987,20 +7987,20 @@
     {
       "Hisse Kodu": "VRGYO",
       "Hisse Adı": "Vera Konsept Gayrimenkul Yatirim Ortakligi A.S.",
-      "Hisse Fiyatı": 0.74,
-      "Günlük Değişim (%)": -1.33
+      "Hisse Fiyatı": 0.75,
+      "Günlük Değişim (%)": 0.0
     },
     {
       "Hisse Kodu": "IHEVA",
       "Hisse Adı": "İHLAS EV ALETLERİ İMALAT SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 1.78,
-      "Günlük Değişim (%)": 7.88
+      "Hisse Fiyatı": 1.79,
+      "Günlük Değişim (%)": 8.48
     },
     {
       "Hisse Kodu": "HUBVC",
       "Hisse Adı": "HUB GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 2,
-      "Günlük Değişim (%)": -2.91
+      "Hisse Fiyatı": 2.01,
+      "Günlük Değişim (%)": -2.43
     },
     {
       "Hisse Kodu": "BALAT",
@@ -8011,38 +8011,38 @@
     {
       "Hisse Kodu": "KRTEK",
       "Hisse Adı": "KARSU TEKSTİL SANAYİİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 3.96,
-      "Günlük Değişim (%)": -2.94
+      "Hisse Fiyatı": 3.93,
+      "Günlük Değişim (%)": -3.68
     },
     {
       "Hisse Kodu": "OTTO",
       "Hisse Adı": "OTTO HOLDİNG A.Ş.",
-      "Hisse Fiyatı": 73.95,
-      "Günlük Değişim (%)": 1.02
+      "Hisse Fiyatı": 74.05,
+      "Günlük Değişim (%)": 1.16
     },
     {
       "Hisse Kodu": "SKTAS",
       "Hisse Adı": "SÖKTAŞ TEKSTİL SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 1.1,
-      "Günlük Değişim (%)": -0.9
+      "Hisse Fiyatı": 1.09,
+      "Günlük Değişim (%)": -1.8
     },
     {
       "Hisse Kodu": "EUKYO",
       "Hisse Adı": "EURO KAPİTAL YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 8.93,
-      "Günlük Değişim (%)": -0.11
+      "Hisse Fiyatı": 8.95,
+      "Günlük Değişim (%)": 0.11
     },
     {
       "Hisse Kodu": "ERSU",
       "Hisse Adı": "ERSU MEYVE VE GIDA SANAYİ A.Ş.",
-      "Hisse Fiyatı": 14.5,
-      "Günlük Değişim (%)": -1.69
+      "Hisse Fiyatı": 14.66,
+      "Günlük Değişim (%)": -0.61
     },
     {
       "Hisse Kodu": "OYLUM",
       "Hisse Adı": "OYLUM SINAİ YATIRIMLAR A.Ş.",
-      "Hisse Fiyatı": 6.04,
-      "Günlük Değişim (%)": -1.79
+      "Hisse Fiyatı": 5.9,
+      "Günlük Değişim (%)": -4.07
     },
     {
       "Hisse Kodu": "ATSYH",
@@ -8053,8 +8053,8 @@
     {
       "Hisse Kodu": "OYAYO",
       "Hisse Adı": "OYAK YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 25.62,
-      "Günlük Değişim (%)": 0.71
+      "Hisse Fiyatı": 25.76,
+      "Günlük Değişim (%)": 1.26
     },
     {
       "Hisse Kodu": "ARZUM",
@@ -8065,26 +8065,26 @@
     {
       "Hisse Kodu": "SEKFK",
       "Hisse Adı": "ŞEKER FİNANSAL KİRALAMA A.Ş.",
-      "Hisse Fiyatı": 2.52,
-      "Günlük Değişim (%)": -1.95
+      "Hisse Fiyatı": 2.53,
+      "Günlük Değişim (%)": -1.56
     },
     {
       "Hisse Kodu": "DUNYH",
       "Hisse Adı": "Dunya Holding Anonim Sirketi",
-      "Hisse Fiyatı": 12.74,
-      "Günlük Değişim (%)": -4.21
+      "Hisse Fiyatı": 12.7,
+      "Günlük Değişim (%)": -4.51
     },
     {
       "Hisse Kodu": "PSDTC",
       "Hisse Adı": "PERGAMON STATUS DIŞ TİCARET A.Ş.",
-      "Hisse Fiyatı": 29.66,
-      "Günlük Değişim (%)": -5.96
+      "Hisse Fiyatı": 29.76,
+      "Günlük Değişim (%)": -5.64
     },
     {
       "Hisse Kodu": "SEYKM",
       "Hisse Adı": "SEYİTLER KİMYA SANAYİ A.Ş.",
-      "Hisse Fiyatı": 2.3,
-      "Günlük Değişim (%)": -0.86
+      "Hisse Fiyatı": 2.29,
+      "Günlük Değişim (%)": -1.29
     },
     {
       "Hisse Kodu": "BRKSN",
@@ -8095,26 +8095,26 @@
     {
       "Hisse Kodu": "SANEL",
       "Hisse Adı": "SAN-EL MÜHENDİSLİK ELEKTRİK TAAHHÜT SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 25,
-      "Günlük Değişim (%)": 0.81
+      "Hisse Fiyatı": 25.24,
+      "Günlük Değişim (%)": 1.77
     },
     {
       "Hisse Kodu": "DESPC",
       "Hisse Adı": "DESPEC BİLGİSAYAR PAZARLAMA VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 19,
-      "Günlük Değişim (%)": -2.56
+      "Hisse Fiyatı": 19.09,
+      "Günlük Değişim (%)": -2.1
     },
     {
       "Hisse Kodu": "AVOD",
       "Hisse Adı": "A.V.O.D. KURUTULMUŞ GIDA VE TARIM ÜRÜNLERİ SANAYİ TİCARET A.Ş.",
-      "Hisse Fiyatı": 1.62,
-      "Günlük Değişim (%)": -2.41
+      "Hisse Fiyatı": 1.63,
+      "Günlük Değişim (%)": -1.81
     },
     {
       "Hisse Kodu": "VKING",
       "Hisse Adı": "VİKİNG KAĞIT VE SELÜLOZ A.Ş.",
-      "Hisse Fiyatı": 10.42,
-      "Günlük Değişim (%)": -2.16
+      "Hisse Fiyatı": 10.35,
+      "Günlük Değişim (%)": -2.82
     },
     {
       "Hisse Kodu": "SILVR",
@@ -8125,20 +8125,20 @@
     {
       "Hisse Kodu": "COSMO",
       "Hisse Adı": "COSMOS YATIRIM HOLDİNG A.Ş.",
-      "Hisse Fiyatı": 62,
-      "Günlük Değişim (%)": -2.13
+      "Hisse Fiyatı": 61.95,
+      "Günlük Değişim (%)": -2.21
     },
     {
       "Hisse Kodu": "ETYAT",
       "Hisse Adı": "EURO TREND YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 7.08,
-      "Günlük Değişim (%)": 0.71
+      "Hisse Fiyatı": 7.07,
+      "Günlük Değişim (%)": 0.57
     },
     {
       "Hisse Kodu": "YAYLA",
       "Hisse Adı": "YAYLA ENERJİ ÜRETİM TURİZM VE İNŞAAT TİCARET A.Ş.",
-      "Hisse Fiyatı": 8.22,
-      "Günlük Değişim (%)": -2.72
+      "Hisse Fiyatı": 8.25,
+      "Günlük Değişim (%)": -2.37
     },
     {
       "Hisse Kodu": "VKFYO",
@@ -8149,8 +8149,8 @@
     {
       "Hisse Kodu": "SKYLP",
       "Hisse Adı": "Skyalp Finansal Teknolojiler ve Danismanlik A.S",
-      "Hisse Fiyatı": 40.9,
-      "Günlük Değişim (%)": -1.64
+      "Hisse Fiyatı": 40.98,
+      "Günlük Değişim (%)": -1.44
     },
     {
       "Hisse Kodu": "YESIL",
@@ -8167,8 +8167,8 @@
     {
       "Hisse Kodu": "ICUGS",
       "Hisse Adı": "ICU Girisim Sermayesi Yatirim Ortakligi A.S.",
-      "Hisse Fiyatı": 1.11,
-      "Günlük Değişim (%)": -0.89
+      "Hisse Fiyatı": 1.1,
+      "Günlük Değişim (%)": -1.79
     },
     {
       "Hisse Kodu": "YONGA",
@@ -8179,14 +8179,14 @@
     {
       "Hisse Kodu": "IZINV",
       "Hisse Adı": "İZ YATIRIM HOLDİNG A.Ş.",
-      "Hisse Fiyatı": 21.96,
-      "Günlük Değişim (%)": -0.18
+      "Hisse Fiyatı": 21.9,
+      "Günlük Değişim (%)": -0.45
     },
     {
       "Hisse Kodu": "MZHLD",
       "Hisse Adı": "MAZHAR ZORLU HOLDİNG A.Ş.",
-      "Hisse Fiyatı": 3.39,
-      "Günlük Değişim (%)": -1.74
+      "Hisse Fiyatı": 3.3,
+      "Günlük Değişim (%)": -4.35
     },
     {
       "Hisse Kodu": "BRMEN",
@@ -8209,20 +8209,20 @@
     {
       "Hisse Kodu": "HATEK",
       "Hisse Adı": "HATEKS HATAY TEKSTİL İŞLETMELERİ A.Ş.",
-      "Hisse Fiyatı": 5.4,
-      "Günlük Değişim (%)": -2.7
+      "Hisse Fiyatı": 5.46,
+      "Günlük Değişim (%)": -1.62
     },
     {
       "Hisse Kodu": "AVTUR",
       "Hisse Adı": "AVRASYA PETROL VE TURİSTİK TESİSLER YATIRIMLAR A.Ş.",
-      "Hisse Fiyatı": 7.49,
-      "Günlük Değişim (%)": -0.93
+      "Hisse Fiyatı": 7.48,
+      "Günlük Değişim (%)": -1.06
     },
     {
       "Hisse Kodu": "SAMAT",
       "Hisse Adı": "SARAY MATBAACILIK KAĞITÇILIK KIRTASİYECİLİK TİCARET VE SANAYİ A.Ş.",
-      "Hisse Fiyatı": 3.04,
-      "Günlük Değişim (%)": 1.0
+      "Hisse Fiyatı": 3.09,
+      "Günlük Değişim (%)": 2.66
     },
     {
       "Hisse Kodu": "IHYAY",
@@ -8257,26 +8257,26 @@
     {
       "Hisse Kodu": "RODRG",
       "Hisse Adı": "RODRİGO TEKSTİL SANAYİ VE TİCARET A.Ş.",
-      "Hisse Fiyatı": 10.21,
-      "Günlük Değişim (%)": -1.92
+      "Hisse Fiyatı": 10.1,
+      "Günlük Değişim (%)": -2.98
     },
     {
       "Hisse Kodu": "TDGYO",
       "Hisse Adı": "TREND GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 4.59,
-      "Günlük Değişim (%)": 8.77
+      "Hisse Fiyatı": 4.49,
+      "Günlük Değişim (%)": 6.4
     },
     {
       "Hisse Kodu": "ATAGY",
       "Hisse Adı": "ATA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 5.9,
-      "Günlük Değişim (%)": 1.55
+      "Hisse Fiyatı": 5.88,
+      "Günlük Değişim (%)": 1.2
     },
     {
       "Hisse Kodu": "MTRYO",
       "Hisse Adı": "METRO YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 5.85,
-      "Günlük Değişim (%)": 0.0
+      "Hisse Fiyatı": 5.76,
+      "Günlük Değişim (%)": -1.54
     },
     {
       "Hisse Kodu": "ULAS",
@@ -8287,14 +8287,14 @@
     {
       "Hisse Kodu": "ATLAS",
       "Hisse Adı": "ATLAS MENKUL KIYMETLER YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 4,
-      "Günlük Değişim (%)": 1.78
+      "Hisse Fiyatı": 3.97,
+      "Günlük Değişim (%)": 1.02
     },
     {
       "Hisse Kodu": "GRNYO",
       "Hisse Adı": "GARANTİ YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 5.82,
-      "Günlük Değişim (%)": -3.0
+      "Hisse Fiyatı": 5.79,
+      "Günlük Değişim (%)": -3.5
     },
     {
       "Hisse Kodu": "MEGAP",
@@ -8311,8 +8311,8 @@
     {
       "Hisse Kodu": "EUYO",
       "Hisse Adı": "EURO MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.",
-      "Hisse Fiyatı": 2.74,
-      "Günlük Değişim (%)": -1.08
+      "Hisse Fiyatı": 2.73,
+      "Günlük Değişim (%)": -1.44
     },
     {
       "Hisse Kodu": "DIRIT",
@@ -8327,107 +8327,107 @@
       "Günlük Değişim (%)": -4.76
     },
     {
-      "Hisse Kodu": "EKIM",
-      "Hisse Adı": "EKİM TURİZM TİCARET VE SANAYİ A.Ş.",
-      "Hisse Fiyatı": 13.53,
-      "Günlük Değişim (%)": -1.96
+      "Hisse Kodu": "ALTIN",
+      "Hisse Adı": "DARPHANE ALTIN SERTİFİKASI",
+      "Hisse Fiyatı": 67.24,
+      "Günlük Değişim (%)": -0.41
     },
     {
       "Hisse Kodu": "BETAE",
       "Hisse Adı": "Beta Enerji ve Teknoloji AS",
-      "Hisse Fiyatı": 43.96,
-      "Günlük Değişim (%)": -2.4
+      "Hisse Fiyatı": 43.88,
+      "Günlük Değişim (%)": -2.58
     },
     {
-      "Hisse Kodu": "ALTIN",
-      "Hisse Adı": "DARPHANE ALTIN SERTİFİKASI",
-      "Hisse Fiyatı": 67.21,
-      "Günlük Değişim (%)": -0.46
-    },
-    {
-      "Hisse Kodu": "AAGYO",
-      "Hisse Adı": "Agaoglu Avrasya Gayrimenkul Yatirim Ortakligi AS",
-      "Hisse Fiyatı": 6.74,
-      "Günlük Değişim (%)": -0.88
+      "Hisse Kodu": "EKIM",
+      "Hisse Adı": "EKİM TURİZM TİCARET VE SANAYİ A.Ş.",
+      "Hisse Fiyatı": 13.45,
+      "Günlük Değişim (%)": -2.54
     },
     {
       "Hisse Kodu": "ORZAX",
       "Hisse Adı": "Orzaks Ilac ve Kimya Sanayi Ticaret A.S.",
-      "Hisse Fiyatı": 62.5,
-      "Günlük Değişim (%)": 0.0
+      "Hisse Fiyatı": 62.6,
+      "Günlük Değişim (%)": 0.16
     },
     {
       "Hisse Kodu": "ENPRA",
       "Hisse Adı": "Enpara Bank A.S.",
       "Hisse Fiyatı": 39.14,
       "Günlük Değişim (%)": 0.0
+    },
+    {
+      "Hisse Kodu": "AAGYO",
+      "Hisse Adı": "Agaoglu Avrasya Gayrimenkul Yatirim Ortakligi AS",
+      "Hisse Fiyatı": 6.75,
+      "Günlük Değişim (%)": -0.74
     }
   ],
   "doviz": [
     {
       "Sembol": "BIST 100",
-      "Fiyat": "10.758,81",
-      "Günlük Değişim (%)": -0.74
+      "Fiyat": "10.782,13",
+      "Günlük Değişim (%)": -0.53
     },
     {
       "Sembol": "Dolar",
-      "Fiyat": "51,2072",
-      "Günlük Değişim (%)": 0.21
+      "Fiyat": "51,2074",
+      "Günlük Değişim (%)": 0.22
     },
     {
       "Sembol": "Euro",
-      "Fiyat": "55,4852",
-      "Günlük Değişim (%)": 0.72
+      "Fiyat": "55,4228",
+      "Günlük Değişim (%)": 0.61
     },
     {
       "Sembol": "BTCUSD",
-      "Fiyat": "46,737",
-      "Günlük Değişim (%)": -3.09
+      "Fiyat": "46,731",
+      "Günlük Değişim (%)": -3.74
     },
     {
       "Sembol": "Tahvil",
-      "Fiyat": "39,770",
-      "Günlük Değişim (%)": -1.07
+      "Fiyat": "39,700",
+      "Günlük Değişim (%)": -1.24
     },
     {
       "Sembol": "Brent Petrol",
-      "Fiyat": "85,61",
-      "Günlük Değişim (%)": -5.07
+      "Fiyat": "85,21",
+      "Günlük Değişim (%)": -5.51
     },
     {
       "Sembol": "Gr Altın",
-      "Fiyat": "6.109,23",
-      "Günlük Değişim (%)": 0.69
+      "Fiyat": "6.144,92",
+      "Günlük Değişim (%)": 1.28
     },
     {
       "Sembol": "Çey.Altın",
-      "Fiyat": "10.083,00",
-      "Günlük Değişim (%)": 0.48
+      "Fiyat": "10.136,00",
+      "Günlük Değişim (%)": 1.01
     },
     {
       "Sembol": "Tam Altın",
-      "Fiyat": "40.176,00",
-      "Günlük Değişim (%)": 0.52
+      "Fiyat": "40.390,00",
+      "Günlük Değişim (%)": 1.05
     },
     {
       "Sembol": "14 Ayar Bilezik",
-      "Fiyat": "4.506,35",
-      "Günlük Değişim (%)": 0.52
+      "Fiyat": "4.527,68",
+      "Günlük Değişim (%)": 0.99
     },
     {
       "Sembol": "18 Ayar Bilezik",
-      "Fiyat": "4.930,00",
-      "Günlük Değişim (%)": 0.31
+      "Fiyat": "4.960,00",
+      "Günlük Değişim (%)": 0.92
     },
     {
       "Sembol": "22 Ayar Bilezik",
-      "Fiyat": "5.773,80",
-      "Günlük Değişim (%)": 0.59
+      "Fiyat": "5.804,64",
+      "Günlük Değişim (%)": 1.12
     },
     {
       "Sembol": "Ons Altın",
-      "Fiyat": "3.710,77",
-      "Günlük Değişim (%)": 0.48
+      "Fiyat": "3.732,42",
+      "Günlük Değişim (%)": 1.06
     }
   ]
 }
