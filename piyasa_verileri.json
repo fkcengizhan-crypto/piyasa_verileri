@@ -1,5 +1,5 @@
 {
-  "guncelleme_zamani": "2027-01-01T10:02:06.761374+03:00",
+  "guncelleme_zamani": "2027-01-01T10:32:13.310438+03:00",
   "fonlar": [
     {
       "Fon Kodu": "AAL",
@@ -8375,8 +8375,8 @@
     },
     {
       "Sembol": "BTCUSD",
-      "Fiyat": "49,379",
-      "Günlük Değişim (%)": -3.04
+      "Fiyat": "49,343",
+      "Günlük Değişim (%)": -3.63
     },
     {
       "Sembol": "Tahvil",
@@ -8390,7 +8390,7 @@
     },
     {
       "Sembol": "Gr Altın",
-      "Fiyat": "5.963,95",
+      "Fiyat": "5.963,92",
       "Günlük Değişim (%)": 0.21
     },
     {
@@ -8420,7 +8420,7 @@
     },
     {
       "Sembol": "Ons Altın",
-      "Fiyat": "3.578,52",
+      "Fiyat": "3.578,50",
       "Günlük Değişim (%)": 0.17
     }
   ]
